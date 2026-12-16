@@ -1,0 +1,374 @@
+# Tingets beslut per motion ur Protokoll fört Vid rikshemvärnsting 2021.pdf. Skapad av scripts/las_protokoll.py – rätta inte här,
+# utan i rattelser.yml.
+EK01:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+EK02A:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+EK02B:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: frivavtal i Hv'
+EK03:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+EK04:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+EK05:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+EK06A:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+EK06B:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+EK07:
+  beslut: Bifall
+  text: 'Rådets förslag: Avslag. Tingets beslut: Bifall. Tillägg: Viktig fraga bör utredas ytterligare. Då totalförsvarspliktiga Rikshemvärnsrådet statlig nämnd under Försvarsdepartementet är det rådet som kan utnyttja den kanalen för att hjälpa våra hemvärnssoldater.'
+EK08:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag.'
+EK09:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag.'
+MED01:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MED03:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+MED04A:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MED04B:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MED06:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad. Tillägg: ledning av förtroendemän'
+MED07:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: medaljer samt arbetssätt vad gäller nomineringar av medaljer till och inom Rikshemvärnsrådet'
+MED08:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR01:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR02:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+MTR03A:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR03B:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR04:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR05:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR06:
+  beslut: Bifall
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Bifall. Tillägg: Höjer tröskeleffekten, är prioriterat för RHvRåd att bevaka'
+MTR07A:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+MTR08:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR09:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+MTR10:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+MTR11:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR12B:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: Matericl'
+MTR12C:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR12D:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR13:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag. Tillägg: Matericl'
+MTR15:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR16:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: Matericl MTRI7A Tilldelning av radiorvggsäck för Insatsplut/Komp Bifalli Bifalli'
+MTR17B:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR18:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: Insatsplut/Komp'
+MTR19:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad. Tillägg: Utskottet tillägger i besvarandet att det idag finns ett befintligt system för att laga och/eller byta befintliga tält'
+MTR20A:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: Matericl'
+MTR20B:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR21:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR22:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR23:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: Matericl'
+MTR24:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: Matericl'
+MTR25:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR26:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+MTR27:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR28:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag. Tillägg: granatkastare i Hvbat'
+MTR29:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad. Tillägg: Organsations- och metodförsök (OMF) har genomförts och därför anses motionen besvarad.'
+MTR30:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: Matericl'
+MTR31:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad. Tillägg: Matericl'
+MTR32:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR33A:
+  beslut: Bifall
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Bifall.'
+MTR33B:
+  beslut: Bifall
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Bifall. Tillägg: Brandsäkerhetsfrågan förkommer i fler situationer än de som RiksHvradet lyft fram i sitt yttrande. Därför yrkar utskottet bifall till motionerna.'
+MTR34:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: Matericl'
+MTR35:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad. Tillägg: Matericl'
+MTR36:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+MTR37:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag. Tillägg: PN'
+MTR38:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR39:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR40:
+  beslut: Bifall
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Bifall. Tillägg: Materic!'
+MTR41:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+MTR42:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag.'
+MTR43A:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR43B:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+MTR44:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+ORG01:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+ORG02:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag.'
+ORG03:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag.'
+ORG04:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+ORG05B:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+ORG06B:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+ORG07:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad. Tillägg: Validering fungerar inte fullt ut, på alla utb. grupper. Sambandsgrupp till en specialistbefattning'
+ORG08:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+ORG09:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+ORG10:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag.'
+ORG11:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+ORG12:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: Icdningspluton.'
+ORG13:
+  beslut: Bifall
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Bifall.'
+ORG14A:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+ORG14B:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+ORG14C:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: kompanier och bataljonsstaber'
+ORG14D:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+ORG14E:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+ORG15:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag.'
+ORG16:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+ORG17:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag.'
+ORG18:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+ORG19:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+ORG20:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+ORG21:
+  beslut: Bifall
+  text: 'Rådets förslag: Avslag. Tingets beslut: Bifall. Tillägg: Rikshemvärnstinget hemställer åt Försvarsmakten att utreda och belysa den problematik som nämns i motionen.'
+ORG22:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+PERS01:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad. Tillägg: ('
+PERS02:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+PERS03A:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad. Tillägg: ('
+PERS03B:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag.'
+PERS04A:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+PERS04B:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+PERS05:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag.'
+PERS06:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+PERS07:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+PERS08A:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+PERS08B:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+PROP01:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: marnets medinflytandesyst'
+UTB01:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: Utskottet föreslår att en liknande utbildning även övervägs för pluton- och gruppchefer.'
+UTB02:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+UTB03A:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad. Tillägg: .'
+UTB03B:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+UTB03C:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad. Tillägg: egna publikationer'
+UTB04:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+UTB05:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: Att det även övervägs för instruktörsutbildning'
+UTB06:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag.'
+UTB07:
+  beslut: Besvarad
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Besvarad.'
+UTB09:
+  beslut: Bifall
+  text: 'Rådets förslag: Avslag. Tingets beslut: Bifall.'
+UTB10:
+  beslut: Bifall
+  text: 'Rådets förslag: Besvarad. Tingets beslut: Bifall. Tillägg: att utskottet anser det angeläget att utveckla befattnings- och hemvärnsspecifik utbildning för sjuksköterskor. Dock ci nödvändigtvis enbart Försvarsutbildarna.'
+UTB11:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+UTB12:
+  beslut: null
+  text: 'Rådets förslag: Besvarad. Tingets beslut: ?.'
+UTB13:
+  beslut: Besvarad
+  text: 'Rådets förslag: Bifall. Tingets beslut: Besvarad. Tillägg: Utskottets uppfattning är att motionen är undermåligt skriven. I sakfrågan anser vi att det är orimligt att HVSS tar över all utbildning. Vi instämmer i RHvR hemställan till Försvarsmakten att utöka kvalitetssäkring och uppföljning av samtlig utbildning riktad mot Hemvärnet.'
+ÖVR01:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag.'
+ÖVR02:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall.'
+ÖVR03:
+  beslut: Avslag
+  text: 'Rådets förslag: Avslag. Tingets beslut: Avslag.'
+ÖVR04:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: livsmedelsstrategin bör även gälla inom Hemvärnet.'
+ÖVR06:
+  beslut: Bifall
+  text: 'Rådets förslag: Bifall. Tingets beslut: Bifall. Tillägg: PN 2019 e:→®:- H'

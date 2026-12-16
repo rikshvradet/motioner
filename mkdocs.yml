@@ -1,0 +1,46 @@
+site_name: Motioner till Rikshemvärnstinget
+docs_dir: motioner
+site_dir: site
+use_directory_urls: false  # länkar till original.pdf bredvid motion.md fungerar då rakt av
+
+theme:
+  name: material
+  custom_dir: overrides  # noindex-taggen (overrides/main.html)
+  language: sv
+  font: false  # inga anrop till Google Fonts; sidan fungerar offline
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.highlight
+    - search.suggest
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle: {icon: material/weather-night, name: Mörkt läge}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle: {icon: material/weather-sunny, name: Ljust läge}
+
+plugins:
+  - search:
+      lang: sv
+  - tags
+
+hooks:
+  - scripts/webb.py  # årssidor, metadata överst på varje motion, taggar
+
+# Motionerna nås via årssidorna och sökningen, inte via menyn (som sätts i scripts/webb.py).
+not_in_nav: |
+  /*/*/motion.md
+  /sok.md
+
+extra_javascript:
+  - sok.js  # Enter i sökrutan visar alla träffar (scripts/sok.js)
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - tables
+
+extra:
+  noindex: true  # softlaunch: be sökmotorer låta bli. Ta bort vid lanseringen.

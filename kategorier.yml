@@ -1,0 +1,29 @@
+# Fast kategorilista. Grunden är motionsmallens rullista (3 § FFS 2007:3).
+# prefix    = början på kansliets beteckning (t.ex. MTR12A -> MTR). Gäller före motionärens val.
+# alias     = andra stavningar av samma kategori.
+# historisk = äldre kategorinamn (före 2021) som räknas hit; namnet sparas som tagg på motionen.
+
+Ekonomi:
+  prefix: [EK, ERS, E]  # E = Ersättning (före 2015)
+  historisk: [Ersättningar, Ersättning]
+Organisation:
+  prefix: [ORG, O]
+Personal:
+  prefix: [PER, PERS, P, IR, I]  # IR/I = Information och rekrytering (före 2015)
+  historisk: [Information och rekrytering]
+Utbildning:
+  prefix: [UTB, U]
+Fredsuppgifter:
+  prefix: [FRE, FRED, FRU]
+Materiel:
+  prefix: [MTR, M, MT]
+  alias: [Material]
+Lokaler:
+  prefix: [LOK]
+Medinflytande:
+  prefix: [MED, MI]
+Centrala Musikrådet (CMR):
+  prefix: [CMR]
+Övrigt:
+  prefix: [ÖVR, ADM]
+  historisk: [Administration]

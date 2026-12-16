@@ -1,0 +1,215 @@
+# Tingets beslut per motion ur Protokoll fört Vid rikshemvärnsting 2011.pdf. Skapad av scripts/las_protokoll.py – rätta inte här,
+# utan i rattelser.yml.
+E01A:
+  beslut: Avslag
+  text: Beslut enligt utskottet, avslag.
+E01B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+E02:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+E03:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+E04:
+  beslut: Avslag
+  text: 'Beslut enligt rådet och utskottet, avslag. (Yrkande om bifall av ombud från Skåne ledde till votering med rösträkning: Rådet/Utskottet avslag 47 röster, yrkande om bifall 35 röster)'
+E05:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+E06:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+E07:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+E09A:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+E09B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+E10:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+E11:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+IR01:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+IR02:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+IR03:
+  beslut: Avslag
+  text: Beslut enligt utskottet, avslag.
+IR04:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+IR05:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M02:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M03:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M04:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag. Med utskottets kommentar om vikten av kompetensen att hantera karta och kompass.
+M05:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M06:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag. Proposition att M 7.1-7.2 behandlas gemensamt, bifall.
+M07A:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M07B:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M08:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M09:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag. Proposition att M 10.1-10.3 behandlas gemensamt, bifall.
+M10A:
+  beslut: Besvarad
+  text: Beslut enligt utskottet, besvarade.
+M10B:
+  beslut: Besvarad
+  text: Beslut enligt utskottet, besvarade.
+M10C:
+  beslut: Besvarad
+  text: Beslut enligt utskottet, besvarade.
+M11:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+M12:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+M13:
+  beslut: Bifall
+  text: Beslut enligt rådet, bifall.
+M14:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M15:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M16:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M17:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M18:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M19:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M20:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+M21:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MI01:
+  beslut: Bifall
+  text: Beslut enligt rådet, bifall.
+MI02:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+O01:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+O02:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+O03:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+O04:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+O05:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+O06:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+P01:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+P02:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+P03:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+P04:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+P05:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+P06:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+U01:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad med utskottets kommentar att utvärderingen är av stor vikt.
+U02:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+U03:
+  beslut: Avslag
+  text: Beslut enligt rådet, avslag.
+U04:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+U05:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+U06A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad, med utskottets kommentar att utvärderingen av KFÖ-systemet är av stor vikt.
+U06B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+U06C:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+U06D:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall.
+U06E:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+U06F:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+U06G:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad med utskottets kommentar att SÖB ska ägnas åt övning/utbildning, ej övningsplanering.
+U06H:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+U06I:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+U07:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+U08:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall med utskottets kommentar att uppgiften ställs till rådet, ej till PROD RIKSHV.
+U09:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.

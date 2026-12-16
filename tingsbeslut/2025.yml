@@ -1,0 +1,731 @@
+# Tingets beslut per motion ur utfall motioner.xlsx (Excel från Slack). Skapad av scripts/las_excel.py – rätta inte här,
+# utan i rattelser.yml.
+EK01A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK01B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK02A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK03A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK03B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK03C:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK03D:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK03E:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK04:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK05A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK05B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK05C:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK05D:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK05E:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK06:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog avslag)
+EK07A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK07B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK08:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog avslag)
+EK09:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK10:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+EK11A:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog bifall)
+EK11B:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog bifall)
+EK12:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+EK13:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK14:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK15:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+EK16:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK17:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+EK18:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+EK19:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+PER01:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog avslag)
+PER02:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+PER03A:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+PER04:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+PER05:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog avslag)
+PER06:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+PER07:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+PER08:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+PER09:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+PER10:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+PER11:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+PER12:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+PER13:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+PER14:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR01A:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog avslag)
+MTR01B:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog avslag)
+MTR02A:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR02B:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR03:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR04A:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog avslag)
+MTR04B:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR05A:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR05B:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR05C:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog avslag)
+MTR05D:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR05E:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR06A:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR06B:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog avslag)
+MTR07:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR08:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR09:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR10:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR11:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR12:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR13A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR13B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR13C:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR14A:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR14B:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR15:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR16:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR17A:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR17B:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR18:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR19:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR20:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog avslag)
+MTR21:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR22:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog besvarad)
+MTR23:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR24:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR25:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR26A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog besvarad)
+MTR26B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog besvarad)
+MTR27:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR28:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog besvarad)
+MTR29:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR30:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR31:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR32:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR33:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog besvarad)
+MTR34:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR35:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog besvarad)
+MTR36:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR37:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR38:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog besvarad)
+MTR39:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR40:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR41:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR42:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR43:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR44:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR45:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR46:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR47:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR48:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR49:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog besvarad)
+MTR50:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR51:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR52:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR53:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR54:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR55:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR56:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR57:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR58:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR59:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR60:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR61:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR62A:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR62B:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR63:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR64:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR65:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR66:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR67:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR68A:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR68B:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR69:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR70:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR71A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR71B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR72:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR73:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR74:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog besvarad)
+MTR75:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR76:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR77:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR78:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR79:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR80:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog avslag)
+MTR81:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR82:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MTR83:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MTR84:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog besvarad)
+MTR85:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG01:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG02:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG03:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG04A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG04B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG04C:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG04D:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG04E:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG04F:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG05:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG06:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG07:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG08:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog avslag)
+ORG09:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog avslag)
+ORG10A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG10B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG10C:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG11A:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG11B:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG11C:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG11D:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG11E:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG12:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG13:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG14A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG14B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG14C:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG15:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG16A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG16B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG17:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG18:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG19:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG20:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG21:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG22:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog besvarad)
+ORG23:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog besvarad)
+ORG24:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG25:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG26:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG27:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG28:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG29:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG30:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG31:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG32:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG33:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ORG34A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ORG34B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MED01A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MED01B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MED01C:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MED01D:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MED02:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+MED03:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MED04:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MED05:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MED06:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MED07:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog besvarad)
+MED08:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+MED09:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog besvarad)
+FRE01:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+FRE02:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+FRE03:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+FRE04A:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+FRE04B:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+FRE05E:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+FRE06:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+FRE07:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+UTB01:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog besvarad)
+UTB02A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+UTB02B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+UTB02C:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+UTB03:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+UTB04:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+UTB05:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+UTB06:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+UTB07:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+UTB08A:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+UTB08B:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+UTB09:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+UTB10:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+UTB11:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+UTB12:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+UTB13:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+UTB14:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+UTB15:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+UTB16:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+UTB17:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+UTB18:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ÖVR01:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ÖVR02:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ÖVR03:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ÖVR04:
+  beslut: Bifall
+  text: Bifall (Rikshemvärnsrådet föreslog bifall)
+ÖVR05:
+  beslut: Avslag
+  text: Avslag (Rikshemvärnsrådet föreslog avslag)
+ÖVR06:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ÖVR07:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)
+ÖVR08:
+  beslut: Besvarad
+  text: Besvarad (Rikshemvärnsrådet föreslog besvarad)

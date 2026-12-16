@@ -1,0 +1,104 @@
+# Handrättningar som skriptet inte kan läsa ut själv. Läggs ovanpå det inlästa vid varje körning,
+# så de finns kvar även med --tvinga. Nyckel = motionens id; värdena ersätter fälten i motion.md.
+# Ange alltid varför i `granska` (eller i en kommentar om motionen inte längre behöver granskas).
+
+# Bifall-rutan under "Beslut enligt Rikshemvärnsrådet och utskottet" är ikryssad men svagt (avläst för hand, bekräftat 2026-11-27).
+2019-ORG11:
+  beslut: Bifall
+  granska: null  # se kommentaren ovan
+
+# Originalet har både "Bifall till Rikshemvärnsrådet för vidare beredning" och "Besvarad" ikryssade under
+# "Beslut enligt Rikshemvärnsrådet och utskottet"; rådet föreslog Besvarad. Bedömt som Besvarad 2026-11-27.
+2019-FRU01:
+  beslut: Besvarad
+  granska: null
+
+# Rubriken saknas i originalet; satt utifrån förslaget (godkänt 2026-11-27).
+2019-MTR25B:
+  rubrik: Lastgaller för Bv206
+  granska: null
+
+# Propositionen saknar kategori; handlar om att reformera medinflytandesystemet.
+2015-PRO01:
+  kategori: Medinflytande
+  granska: null
+
+# Rättelser av källfiler (ihopslagna PDF:er), per filnamn.
+_kallor:
+  # Sidorna 5–19 är en äldre utgåva av U 2–U 11 (utan beteckningar, "Insänd av" i fel sidfot) som
+  # finns i ren form på sidorna 20–41. Bara U 1 (s. 1–4) är unik i den äldre delen. Kontrollerat 2026-11-27.
+  2013 UTBILDNING.pdf:
+    hoppa_over_sidor: [5, 19]
+  # Tingsprotokollet publiceras på webbplatsen utan namnlistor (röstlängd, utskottsindelning) och utan
+  # verksamhetsberättelserna. Kvar: protokollet s. 1–5 och bilaga 3–4 (motioner) s. 23–30.
+  Protokoll fört Vid rikshemvärnsting 2021.pdf:
+    publicera_inte_sidor: [[6, 22], [31, 120]]
+
+# Förteckningen (2011 bilaga 5) säger avslag, tingsprotokollet besvarad.
+2011-E09B:
+  granska: [förteckningen säger avslag, tingsprotokollet besvarad – kontrollera]
+
+# 2019 Utbildning: UTB05 har kryss i "Bifall" under tingets beslut (kontrollerat mot originalet).
+2019-UTB05:
+  granska: null
+# UTB06: sista sidan saknar tingets kryss i textlagret, men originalet visar kryss i
+# "Bifall" under "Beslut enligt Rikshemvärnsrådet och utskottet". Saknas i tingsprotokollets lista.
+2019-UTB06:
+  beslut: Bifall
+  granska: null
+
+# PERS14B finns bara som förteckningspost (scripts/las_excel.py) och läses in separat från PERS14A,
+# så kopplingen mellan dem fylls inte i automatiskt.
+2019-PERS14A:
+  relaterade: [2019-PERS14B]
+2019-PERS14B:
+  relaterade: [2019-PERS14A]
+
+# 2007: Hallands blankett har tom ärendemeningsruta; rubriken står längst ner på sidan och i kansliets
+# sammanställning ("Smst motioner materiel", MT 3). Innehållet är Ra 180 till insatsplutonerna.
+2007-MT03:
+  rubrik: TS9000 kompatibelt hemvärn
+  granska: null
+# 2007: Södertörns blankett ("Motion till 2007 års RiksHvting") saknar rubrikruta; rubriken ur förslagsraden.
+2007-MT07:
+  rubrik: Tillförsel av fordon till bataljon- och kompanistab
+  forband: Hemvärnsrådet för Södertörnsgruppen
+  granska: null
+2007-P02:
+  rubrik: Vaccinering mot TBE för hemvärnssoldater inom särskilda riskområden
+  forband: Hemvärnsrådet för Södertörnsgruppen
+  granska: null
+2007-P03:
+  rubrik: Arbetsgrupp för att likställa hemvärnsbefäl med reservbefäl
+  forband: Hemvärnsrådet för Södertörnsgruppen
+  granska: null
+# 2011: förteckningen (bilaga 5) säger avslag, tingsprotokollet "Beslut enligt rådet och utskottet, besvarad".
+# Protokollet gäller (beslutat 2026-12-01).
+2011-E09B:
+  beslut: Besvarad
+  granska: null
+# 2009: rubriken lästes fel ur blanketten; rätt rubrik ur motionstexten och rådets rapport till tinget 2011 (bilaga 4).
+2009-E07:
+  rubrik: Ersättning till ungdomsledare
+2009-M18:
+  rubrik: Personlig utrustning för sjögående personal vid hemvärn med marina uppgifter
+  motionar: Kompanistämma 43. hvkomp Östgöta hemvärn, genom kompch Jan Sandberg. Tillstyrkt av bataljonsrådet Östgöta kustbataljon.
+# Hemadress i motionärsfältet visas inte.
+2019-MTR16A:
+  motionar: Tony Berglund
+# Motionären har skrivit hela förslaget som rubrik; kortad för listor och sökresultat. Samma motion lämnades in
+# igen 2025 (som PER04) av samma motionär – länkade som relaterade.
+2023-ÖVR01:
+  rubrik: Permission för förtroendevalda i frivilligorganisationers förbundsstyrelser
+  relaterade: [2025-PER04]
+2025-PER04:
+  rubrik: Permission för förtroendevalda i frivilligorganisationers förbundsstyrelser
+  relaterade: [2023-ÖVR01]
+# Bataljonen står först i fältet och rådet efter "Insänd av:"; kontaktuppgifterna visas inte.
+2007-P06:
+  motionar: Hvbat SYD Stabskompanis hvråd genom Irma Palm
+  forband: Hemvärnsbataljon Syd/Livgardesgruppen
+# Förbandsrutan fick med en mening ur blanketten ("…Dalarådet 2023-04-16, bifölls motionen sedan kom den inte med
+# i den vidare handläggningen inför rikshemvärnstinget"). Står kvar i originalet.
+2025-ORG03:
+  forband: 17.hvbat/Batstab

@@ -40,7 +40,7 @@ Mer om hur du kan bidra står i [CONTRIBUTING.md](https://github.com/rikshvradet
 ## Personuppgifter
 
 Motionärernas namn och förband visas som de står i motionerna. Telefonnummer visas inte i sammanfattningen
-överst på sidan, men kan finnas kvar i originalet. Vill du att något om dig tas bort, hör av dig.
+överst på sidan, men kan finnas kvar i originalet. Vill du att något om dig tas bort, hör av dig. Mer om hur vi hanterar personuppgifter står på sidan [Personuppgifter](integritet.md).
 
 ## Upphovsrätt
 

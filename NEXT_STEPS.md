@@ -67,6 +67,10 @@ Viktigast först: punkterna som påverkar sökningen.
 
 ## Lansering (motioner.medinflytande.se)
 - [ ] Kontaktuppgifter på sidan "Om arkivet" (`motioner/om.md`) – helst en funktionsadress hos rådet
+- [ ] Sidan Personuppgifter (`motioner/integritet.md`): rådet godkänner texten och den rättsliga grunden,
+      fyller i kontaktadress och datum. Rikshemvärnsrådet är personuppgiftsansvarigt.
+- [ ] Besöksstatistik (PR #4, GoatCounter): rådet avgör om den ska in och om den kräver samtycke
+      (lagen om elektronisk kommunikation 9 kap. 28 §). Kommer den in: lägg till ett avsnitt på sidan Personuppgifter.
 - [ ] Minst en ägare till i organisationen `rikshvradet`; ev. byte till företagsvillkoren när rådet tar över
 - [ ] Byt organisationens visningsnamn (nu "Motionsarkivet – Rikshemvärnstinget") till rådets när rådet tar över
 - [ ] Domänen: lägg in `motioner.medinflytande.se` under Settings → Pages → Custom domain, be DNS-ansvarig om

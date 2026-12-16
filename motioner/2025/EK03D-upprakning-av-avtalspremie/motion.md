@@ -33,6 +33,4 @@ Ersättningsfrågan är het inom Stridskraften Hemvärnet. De flesta som idag ä
 
 ## Lösning
 
-(Föreslå en lösning på problemet. Lämna om möjligt förslag på eventuella riktlinjer för genomförandet samt eventuella alternativa lösningar.)
-
 I syfte att bygga ett system som håller över tid, vars summor inte behöver revideras om ytterligare 10 år, föreslås att aktuellt ersättningssystem enligt FFS 2009:4 indexeras procentuellt mot gällande prisbasbelopp, vilket för 2025 är 58.800:-. En sådan indexering möjliggör att ersättningsnivåerna följer inflationen i samhället och bättre balanserar mot treenigheten inom Hemvärnet (arbetsliv, privatliv, hemvärn). Exempelvis skulle en utbildningspremie för soldat i ett insatskompani bli 16% av PBB, vilket då hade motsvarat 9408:- i 2025 års penningvärde. Eftersom ersättningsnivåerna regleras i en FFS behöver dessutom ingen justering av lag eller förordning göras, utan beslutet kan med förhållandevis snabb hantering fattas till fullo av Försvarsmakten.

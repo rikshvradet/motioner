@@ -22,11 +22,11 @@ original: original.pdf
 
 ## Förslag
 
-Att en central utredning ser över den beslutade tilldelningen av datorer, programvaror, kringutrust- ningar, utbildningsanordningar och utbildningsmetodik och ger förslag. Inriktningen bör vara att öka tilldelningen av datorer, radiosystem och övrig kringutrustning i syfte att effektivisera Hemvärnsför- bandens ledningsförmåga och på ett verkligt sätt ingå i det nätverksbaserade försvaret.
+Att en central utredning ser över den beslutade tilldelningen av datorer, programvaror, kringutrustningar, utbildningsanordningar och utbildningsmetodik och ger förslag. Inriktningen bör vara att öka tilldelningen av datorer, radiosystem och övrig kringutrustning i syfte att effektivisera Hemvärnsförbandens ledningsförmåga och på ett verkligt sätt ingå i det nätverksbaserade försvaret.
 
 ## Motiv
 
-I syfte att vara en del av det nätverksbaserade försvaret skall Hemvärnet vara en nod i denna med sin kompetens, sina förband, som verkar över stor yta. Därför har det tidigare beslutats om en viss datori- sering av hemvärnets staber. Jag tror dock inte att den beslutade tilldelningen håller med en dator per bataljon/kompani. Dessutom finns inga beslut på kringutrustning avseende skrivare, modem, nätverk, programvaror, radiosystem eller annan kringutrustning. Det finns inte heller programvaror utvecklade specifikt för att hemvärnet ska kunna ta emot och ge order samt rapportera uppåt och informera nedåt. Sist men inte minst finns inte effektiva utbildningsanordningar att bedriva centrala/regionala lednings- träningsövningar.
+I syfte att vara en del av det nätverksbaserade försvaret skall Hemvärnet vara en nod i denna med sin kompetens, sina förband, som verkar över stor yta. Därför har det tidigare beslutats om en viss datorisering av hemvärnets staber. Jag tror dock inte att den beslutade tilldelningen håller med en dator per bataljon/kompani. Dessutom finns inga beslut på kringutrustning avseende skrivare, modem, nätverk, programvaror, radiosystem eller annan kringutrustning. Det finns inte heller programvaror utvecklade specifikt för att hemvärnet ska kunna ta emot och ge order samt rapportera uppåt och informera nedåt. Sist men inte minst finns inte effektiva utbildningsanordningar att bedriva centrala/regionala ledningsträningsövningar.
 
 ## Hemvärnsrådets yttrande
 
@@ -34,4 +34,4 @@ Tinget beslutade bejaka motionen och att den skall sändas vidare.
 
 ## Rikshemvärnsrådets yttrande
 
-De förslag som motionären ställer kommer att återfinnas i den beslutade utvecklingsplanen HvUp. Arbetet har redan inletts vid RIKSHV. I planen kommer att återfinnas bl a utbildnings- materiel- organisations- och framtidsfrågor. HvUp arbetet kommer att kunna redovisas i de- lar för rikshemvärnsrådet under våren-sommaren 2006.
+De förslag som motionären ställer kommer att återfinnas i den beslutade utvecklingsplanen HvUp. Arbetet har redan inletts vid RIKSHV. I planen kommer att återfinnas bl a utbildningsmateriel- organisations- och framtidsfrågor. HvUp arbetet kommer att kunna redovisas i delar för rikshemvärnsrådet under våren-sommaren 2006.

@@ -32,4 +32,4 @@ MR M Hemvärnsråd Nord/Syd bifaller motionen och håller med motionsställaren 
 
 ## Rikshemvärnsrådets yttrande
 
-I arbetet med at modernisera Försvarsmaktens eldhandvapen ingår renovering och modernisering av AG90. Den nya versionen får beteckningen AG90D och är behovssat Ɵll Hemvärnet och bör även Ɵlldelas pionjärplutonerna.
+I arbetet med at modernisera Försvarsmaktens eldhandvapen ingår renovering och modernisering av AG90. Den nya versionen får beteckningen AG90D och är behovssat till Hemvärnet och bör även tilldelas pionjärplutonerna.

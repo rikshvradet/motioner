@@ -87,4 +87,10 @@ assert dela_motionar('Förslagställarens/rådets namn\n\n136 Bevakningskompani'
 assert dela_motionar('Hallandsgruppens hemvärnsråd\n\nFrågeschema vid rekrytering', None) == ('Hallandsgruppens hemvärnsråd', None)
 assert dela_motionar('Lars Wessel och Åke Johansson\n\nIng 2 NSG Hemvärnsråd', None) == ('Lars Wessel och Åke Johansson', 'Ing 2 NSG Hemvärnsråd')
 assert dela_motionar('Anna Berg', 'X') == ('Anna Berg', 'X')
+from importera import rensa_text
+assert rensa_text('MoƟonären vill Ɵlldela beﬁntliga hemvär- net möj- ligt') == 'Motionären vill tilldela befintliga hemvärnet möjligt'
+assert rensa_text('bataljon- och kompanistab, in- eller utlämning, HV- Rådet') == 'bataljon- och kompanistab, in- eller utlämning, HV- Rådet'
+assert rensa_text('Hem- värnet och Hv- insatsförbanden') == 'Hemvärnet och Hv- insatsförbanden'  # stor bokstav; Hv + ord är två egna ord
+assert rensa_text('Obligatorisk utbildning- digital') == 'Obligatorisk utbildning- digital'  # tankstreck: båda är egna ord
+assert rensa_text('(Föreslå en lösning på problemet. Lämna om möjligt förslag.)\n\nDet bör utredas.') == 'Det bör utredas.'
 print('ok')

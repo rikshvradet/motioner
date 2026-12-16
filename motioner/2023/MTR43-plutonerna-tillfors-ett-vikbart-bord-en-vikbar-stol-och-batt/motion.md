@@ -35,4 +35,4 @@ Vi anser att en översyn av förslaget bör vara relevant.
 
 ## Rikshemvärnsrådets yttrande
 
-Hemvärnsförbanden har en begränsad transporƞörmåga, och en avvägning av medförd utrustning bör ske med hänseende Ɵll den ställda uppgiŌen. SamƟdigt bör plutonens och plutonchefens rörliga gruppering tas med i beräkningen. Möjlighet at genomföra kompletering av eŌerfrågad utrustning via inköp/rekvisiƟon bör beaktas.
+Hemvärnsförbanden har en begränsad transporƞörmåga, och en avvägning av medförd utrustning bör ske med hänseende till den ställda uppgiŌen. Samtidigt bör plutonens och plutonchefens rörliga gruppering tas med i beräkningen. Möjlighet at genomföra kompletering av eŌerfrågad utrustning via inköp/rekvisition bör beaktas.

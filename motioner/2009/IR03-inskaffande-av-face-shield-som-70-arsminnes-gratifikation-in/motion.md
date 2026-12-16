@@ -46,7 +46,7 @@ Vi förordar därför denna motion.
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet anser att det är en kreativ och bra idé som bör övervägas. Detta är en arti- kel som mycket väl kan ingå i det urval av profilartiklar som finns inom hemvärnet. Rikshemvärnsrådet föreslår att frågan behandlas av genomförandegruppen för Hv 70 år. Vad som får bäras till uniformssystem 90 regleras i uniformsreglementet.
+Rikshemvärnsrådet anser att det är en kreativ och bra idé som bör övervägas. Detta är en artikel som mycket väl kan ingå i det urval av profilartiklar som finns inom hemvärnet. Rikshemvärnsrådet föreslår att frågan behandlas av genomförandegruppen för Hv 70 år. Vad som får bäras till uniformssystem 90 regleras i uniformsreglementet.
 
 ## Uppföljning
 

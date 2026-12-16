@@ -22,13 +22,13 @@ original: original.pdf
 
 ## Förslag
 
-Att Rikshemvärnstinget beslutar att Rikshemvärnsrådet ska uppvakta Försvarsmakten i syfte att så snart som möjligt få till en tilldelning av moderna kroppsskydd med hög skyddsklass till samtliga hemvärnssoldater. Företrädesvis samma skydd som övriga soldater inom För- svarsmakten har.
+Att Rikshemvärnstinget beslutar att Rikshemvärnsrådet ska uppvakta Försvarsmakten i syfte att så snart som möjligt få till en tilldelning av moderna kroppsskydd med hög skyddsklass till samtliga hemvärnssoldater. Företrädesvis samma skydd som övriga soldater inom Försvarsmakten har.
 
 ## Motiv
 
 Kroppsskydd m/90, som idag tilldelas hemvärnssoldater, är föråldrat och saknar förmåga att skydda mot finkalibrig eld. Många förband har en liten tilldelning kroppsskydd m/94 med skyddsplattor som kan lånas ut till exempelvis soldater i posttjänst. Tilldelningen av dessa, ganska gamla och slitna kroppsskydd, är liten.
 
-Vi är av uppfattningen att Försvarsmakten har samma arbetsmiljöansvar för hemvärnets personal under utbildning och under insats som man har för sin övriga personal. I de miljöer som Hemvärnet kan komma att sättas in vid insats kommer det, per definition, finnas en hotbild som inkluderar våld. Det finns även en latent risk för olyckor av olika slag, inklusive vapenolyckor. Därför utrustas i dagsläget hemvärnssoldaten bland annat med skjutvapen, hjälm, skyddsmask, aktiva hörselkåpor och knäskydd. Men alltså inget modernt kropps- skydd.
+Vi är av uppfattningen att Försvarsmakten har samma arbetsmiljöansvar för hemvärnets personal under utbildning och under insats som man har för sin övriga personal. I de miljöer som Hemvärnet kan komma att sättas in vid insats kommer det, per definition, finnas en hotbild som inkluderar våld. Det finns även en latent risk för olyckor av olika slag, inklusive vapenolyckor. Därför utrustas i dagsläget hemvärnssoldaten bland annat med skjutvapen, hjälm, skyddsmask, aktiva hörselkåpor och knäskydd. Men alltså inget modernt kroppsskydd.
 
 Det finns, enligt oss, inget skäl till att Försvarsmakten ska utrusta vissa soldater med moderna kroppsskydd och andra inte endast baserat på vilken del av Försvarsmakten soldaten är organiserad under.
 

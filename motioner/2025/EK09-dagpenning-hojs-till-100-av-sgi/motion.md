@@ -29,6 +29,4 @@ Dagens ersättningssystem innebär i realiteten att Hemvärnssoldater får betal
 
 ## Lösning
 
-(Föreslå en lösning på problemet. Lämna om möjligt förslag på eventuella riktlinjer för genomförandet samt eventuella alternativa lösningar.)
-
 För att ge bättre förutsättningar för Hemvärnssoldater till att inte förlora minst 10 % av sin inkomst vid tjänstgöring i Hemvärnet vid t.ex. fullgörande av avtal eller längre utbildningar bör Dagpenningen höjas till 100% av den sjukpenningsgrundande inkomsten (SGI).

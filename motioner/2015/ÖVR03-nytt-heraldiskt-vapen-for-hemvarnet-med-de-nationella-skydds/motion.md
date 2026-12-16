@@ -32,11 +32,11 @@ Hemvärnet bildades 1940 som ett förband bestående av värnplikta som, pga ål
 
 ## Rikshemvärnsrådets yttrande
 
-Motionären har rätt i att hemvärnet måste modernisera sig för att kunna fortsätta att växa. Detta gjordes senast 2010 i mycket stor omfattning i och med regeringens proposition. Även då fanns det motioner som gick ut på att ändra kragspeglarna.  Då resonerades det om en så- dan ändring av symbolen skulle vara en nackdel för Hemvärnets starka symbol.
+Motionären har rätt i att hemvärnet måste modernisera sig för att kunna fortsätta att växa. Detta gjordes senast 2010 i mycket stor omfattning i och med regeringens proposition. Även då fanns det motioner som gick ut på att ändra kragspeglarna.  Då resonerades det om en sådan ändring av symbolen skulle vara en nackdel för Hemvärnets starka symbol.
 
-Vi vet genom kontinuerliga mätningar att varumärket Hemvärnet är ett av landets starkaste varumärken. En viktig princip i marknadsföring är att slå vakt om symboler som är förknip- pande med varumärket. Förutom kostnadsaspekten är detta skälet till att företagen slår vakt om de symboler som förknippas med varumärket och ändrar ogärna i inkörda logotyper.
+Vi vet genom kontinuerliga mätningar att varumärket Hemvärnet är ett av landets starkaste varumärken. En viktig princip i marknadsföring är att slå vakt om symboler som är förknippande med varumärket. Förutom kostnadsaspekten är detta skälet till att företagen slår vakt om de symboler som förknippas med varumärket och ändrar ogärna i inkörda logotyper.
 
-Utöver detta kan Hemvärnet ses som en egen stridskraft och Hemvärnets symbol på kragspe- geln är både ett truppslagstecken inom markstridsfunktionen (armén) och vad som idag borde benämnas stridskraftstecken.
+Utöver detta kan Hemvärnet ses som en egen stridskraft och Hemvärnets symbol på kragspegeln är både ett truppslagstecken inom markstridsfunktionen (armén) och vad som idag borde benämnas stridskraftstecken.
 
 I FM är truppslagstecken för infanteri, idag brukat av förband bland annat vid Livgardet och I19. Vid ett byte till detta tecken skulle vi jämföras eller likställas med dessa förband.
 

@@ -24,7 +24,7 @@ Tillför varje hvgrupp en bildförstärkare GN1
 
 ## Motiv
 
-Hv plutonen skall kunna genomföra sin huvuduppgifter dygnet runt och utan fungerande mör- kerhjälpmedel är vi på efterhand. De flesta GU förband har idag modernare hjälpmedel så det bör fin- nas ett överskott GN1 att tilldela Hemvärnet. Motionen antagen på Attundalands Bataljonsråd 2009-04-16
+Hv plutonen skall kunna genomföra sin huvuduppgifter dygnet runt och utan fungerande mörkerhjälpmedel är vi på efterhand. De flesta GU förband har idag modernare hjälpmedel så det bör finnas ett överskott GN1 att tilldela Hemvärnet. Motionen antagen på Attundalands Bataljonsråd 2009-04-16
 
 Livgardesgruppens Hemvärnsråds yttrande och beslut:
 
@@ -34,4 +34,4 @@ Beslut: Hemvärnsrådet beslutar att bifalla motionen samt att överlämna den t
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet delar förslagsställarens bild av bristerna i hemvärnsförbandens mörker- förmåga. Med förändrade uppgifter och ökad ambitionsnivå följer även en modernisering av hemvärnets mörkermateriel. Det finns i gällande materielplan ekonomi för införandet av ny mörkermateriel på gruppnivå. Att precisera bildförstärkaren till den typ och montage som motionären föreslår, gör att Rikshemvärnsrådet inte kan ge motionen sitt bifall.
+Rikshemvärnsrådet delar förslagsställarens bild av bristerna i hemvärnsförbandens mörkerförmåga. Med förändrade uppgifter och ökad ambitionsnivå följer även en modernisering av hemvärnets mörkermateriel. Det finns i gällande materielplan ekonomi för införandet av ny mörkermateriel på gruppnivå. Att precisera bildförstärkaren till den typ och montage som motionären föreslår, gör att Rikshemvärnsrådet inte kan ge motionen sitt bifall.

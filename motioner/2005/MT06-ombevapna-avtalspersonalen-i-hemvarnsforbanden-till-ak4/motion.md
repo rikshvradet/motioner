@@ -37,4 +37,4 @@ Tinget beslutade bejaka motionen och att den skall sändas vidare.
 
 ## Rikshemvärnsrådets yttrande
 
-Ärendet stabsbearbetas för närvarande inom RIKSHV. Det krävs att ett flertal fak- torer/osäkerheter stabsbehandlas inom HKV innan slutligt beslut i denna fråga kan fattas.
+Ärendet stabsbearbetas för närvarande inom RIKSHV. Det krävs att ett flertal faktorer/osäkerheter stabsbehandlas inom HKV innan slutligt beslut i denna fråga kan fattas.

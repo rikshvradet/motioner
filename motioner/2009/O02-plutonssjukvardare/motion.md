@@ -58,7 +58,7 @@ Vi förordar därför denna motion.
 
 ## Rikshemvärnsrådets yttrande
 
-Motionären lyfter frågor runt den viktiga sjukvårdstjänsten. På RIKSHVs initiativ har startats ett arbete avseende organisation, uppgifter och materiel för hela hemvärnsorganisationen. Som en del i detta har Försvarsmedicincentrum fått uppgift att se över och föreslå sjukvårdskedjan från grupp till bataljon samt materiel för organisationen. Slutredovisning av uppdraget om sjukvårdskedjan sker 2010-04-01och bildar då ett underlag för kommande TOEM för organisationsår 2012. Motionen kommer att överlämnas till utred- ningen som ett underlag för fortsatt arbete.
+Motionären lyfter frågor runt den viktiga sjukvårdstjänsten. På RIKSHVs initiativ har startats ett arbete avseende organisation, uppgifter och materiel för hela hemvärnsorganisationen. Som en del i detta har Försvarsmedicincentrum fått uppgift att se över och föreslå sjukvårdskedjan från grupp till bataljon samt materiel för organisationen. Slutredovisning av uppdraget om sjukvårdskedjan sker 2010-04-01och bildar då ett underlag för kommande TOEM för organisationsår 2012. Motionen kommer att överlämnas till utredningen som ett underlag för fortsatt arbete.
 
 ## Uppföljning
 

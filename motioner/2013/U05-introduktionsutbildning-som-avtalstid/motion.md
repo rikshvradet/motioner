@@ -20,15 +20,15 @@ original: original.pdf
 
 ## Förslag
 
-Medge att introduktionsutbildning kan genomförs under 4 dygn och räknas som av- talstid.
+Medge att introduktionsutbildning kan genomförs under 4 dygn och räknas som avtalstid.
 
 ## Motiv
 
-Förslaget kommer att göra det mer motiverande att tidigt genomföra introduktionsut- bildning och medger att de som har 8-dygnsavtal (och gör intro på våren) kan fullfölja sitt avtal med eget förbandet under hösten. Personalen kommer snabbare in i sitt förband. Tjänst- göringen känns mer motiverande. Antalet hemvärnssoldater som genomfört avtal ökar.
+Förslaget kommer att göra det mer motiverande att tidigt genomföra introduktionsutbildning och medger att de som har 8-dygnsavtal (och gör intro på våren) kan fullfölja sitt avtal med eget förbandet under hösten. Personalen kommer snabbare in i sitt förband. Tjänstgöringen känns mer motiverande. Antalet hemvärnssoldater som genomfört avtal ökar.
 
 ## Hemvärnsrådets yttrande
 
-Förslaget utarbetat av Sörmlands hemvärns- råd.
+Förslaget utarbetat av Sörmlands hemvärnsråd.
 
 ## Rikshemvärnsrådets yttrande
 

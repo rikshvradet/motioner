@@ -21,10 +21,10 @@ original: original.pdf
 
 Jag föreslår att det tillförs en samverkansofficer flyg i bataljonstaben.
 
-Jag föreslår att det tillförs en samverkansofficer flyg, med placering i respektive (alla) hem- värnsbataljonsstab. Denna befattning är nödvändig med hänsyn till den utveckling som nu genomförs med hem- värnsunderrättelsekompanier. Befattningen bör finnas i alla bataljoner för att kunna/vara beredd leda flygtroppars verksam- het. Befattningshavaren skall kunna delta i planering, genomförande och uppföljning av den flygverk- samhet som skall genomföras av ”HvflygTo”
+Jag föreslår att det tillförs en samverkansofficer flyg, med placering i respektive (alla) hemvärnsbataljonsstab. Denna befattning är nödvändig med hänsyn till den utveckling som nu genomförs med hemvärnsunderrättelsekompanier. Befattningen bör finnas i alla bataljoner för att kunna/vara beredd leda flygtroppars verksamhet. Befattningshavaren skall kunna delta i planering, genomförande och uppföljning av den flygverksamhet som skall genomföras av ”HvflygTo”
 
 1. hvbatråd: Överlämnas till KRAG hemvärnsråd 2007-06-03.
 
 Blekinge Hemvärnsråds yttrande och beslut: Beslutades enligt bataljonsrådets förslag.
 
-Kalmar och Kronobergs Hemvärnsråds yttrande och beslut: Motionen sänds till rikshemvärn- stinget.
+Kalmar och Kronobergs Hemvärnsråds yttrande och beslut: Motionen sänds till rikshemvärnstinget.

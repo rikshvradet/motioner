@@ -24,7 +24,7 @@ Att plutonchef och stf i funktionsplutoner, såsom CBRN- Trafik- m.fl. plutoner 
 
 ## Motiv
 
-Som exempelvis trafikplutonchef förväntas att man har samma ansvar som en kompanichef avseende personal och mtrl. Du förväntas även (och med rätta) att delta i bataljonsmöten, etc. Funktionsplutonen är organisatoriskt upphängd på en bataljon, men med det tydligt uttalade att när Militärregionstaben kallar så kommer plutonen att med stor sannolikhet att få agera vid annan bataljon, förband eller enskilt. Detta ställer stora krav på plutonchefens förmåga att samverka, ordna med plutonen under samma förutsättningar som en kompanichef. De ytterli- gare avtalsdygnen är därför nödvändiga för att plutonchef skall kunna utbildas i tillräcklig nivå och upprätthålla förmågan.
+Som exempelvis trafikplutonchef förväntas att man har samma ansvar som en kompanichef avseende personal och mtrl. Du förväntas även (och med rätta) att delta i bataljonsmöten, etc. Funktionsplutonen är organisatoriskt upphängd på en bataljon, men med det tydligt uttalade att när Militärregionstaben kallar så kommer plutonen att med stor sannolikhet att få agera vid annan bataljon, förband eller enskilt. Detta ställer stora krav på plutonchefens förmåga att samverka, ordna med plutonen under samma förutsättningar som en kompanichef. De ytterligare avtalsdygnen är därför nödvändiga för att plutonchef skall kunna utbildas i tillräcklig nivå och upprätthålla förmågan.
 
 ## Hemvärnsrådets yttrande
 

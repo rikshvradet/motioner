@@ -36,7 +36,7 @@ Innebörden av motionen behandlades vid Rikshemvärnstinget 2013, motion O3:1 F�
 
 Rikshemvärnsrådet har förståelse för problemet med denna typ av frivillighet. Ett flertal personer skriver avtal med Hemvärnet och fullföljer sitt avtal under en tid. När personliga förutsättningar ändras kan avtalsuppfyllnaden bli lidande.
 
-Förslaget är en intressant lösning, men i dagens KFS (Krigs Förbands Specifikation) 14 med- ges inte möjlighet till blandade kompanier eller fristående stridande plutoner.
+Förslaget är en intressant lösning, men i dagens KFS (Krigs Förbands Specifikation) 14 medges inte möjlighet till blandade kompanier eller fristående stridande plutoner.
 
 En bataljon ska ha minst två insatskompanier och ett bevakningskompani. Det innebär att alla kan ha den avtalstid som personen kan hantera i befintlig bataljon. I vissa lägen kan soldaten
 

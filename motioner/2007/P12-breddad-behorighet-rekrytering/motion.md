@@ -18,7 +18,7 @@ original: original.pdf
 
 ## Förslag
 
-Behörighet för plutonchefer att genomföra rekryteringssamtal, bostadskontroll och vapenin- ventering..
+Behörighet för plutonchefer att genomföra rekryteringssamtal, bostadskontroll och vapeninventering..
 
 ## Motiv
 
@@ -26,7 +26,7 @@ Hemvärnsförbanden har nu stora rekryteringsbehov för att fylla de vakanser so
 
 Det är ett tidsödande arbete för dagens kompanichefer och ställföreträdare att genomföra alla rekryteringsintervjuer och dessutom åka runt för bostadskontroller inom vidsträckta områden.
 
-Dagens plutonchefer är tillräckligt kompetenta att kunna genomföra dessa uppgifter. Rekryte- ringsarbetet torde bli effektivare när det kan bedrivas på bred front utan att de som anmält intresse får vänta onödigt länge på att bli kontaktade.
+Dagens plutonchefer är tillräckligt kompetenta att kunna genomföra dessa uppgifter. Rekryteringsarbetet torde bli effektivare när det kan bedrivas på bred front utan att de som anmält intresse får vänta onödigt länge på att bli kontaktade.
 
 ## Hemvärnsrådets yttrande
 

@@ -58,7 +58,7 @@ original: original.pdf
 
 Att effektivisera stabsarbete och –metodik genom att anskaffa HÅRDVARA: =========
 
-- En serverdator med löstagbar hårddisk i bataljonsstaben. I denna lagras informat- ion samt kommunikation sker mot kompanierna.
+- En serverdator med löstagbar hårddisk i bataljonsstaben. I denna lagras information samt kommunikation sker mot kompanierna.
 
 - Ett antal klientdatorer (7 st?) av laptoptyp i en bataljonsstab.
 
@@ -68,7 +68,7 @@ Att effektivisera stabsarbete och –metodik genom att anskaffa HÅRDVARA: =====
 
 - Skrivare kan man om så önskas också koppla in i nätverket.
 
-Varken serverdator eller laptops är speciellt dyra idag, kraven på prestanda är tämligen be- gränsade så kostnaden borde inte bli högre än ca 4 000 SEK  +moms/dator. MJUKVARA: ========= Serverdatorn: Linux som operativsystem samt SQL-databas och webbservermjukvara. Allt detta är gratis. Det som kostar är utvecklingen av applikationen som skall köras. Viktigt här är att minimera den information som skickas via modem. Uppskattningsvis blir kostnaden 100- 200tkr. Utslaget på 60 bataljonsstaber är detta en MYCKET billigt!
+Varken serverdator eller laptops är speciellt dyra idag, kraven på prestanda är tämligen begränsade så kostnaden borde inte bli högre än ca 4 000 SEK  +moms/dator. MJUKVARA: ========= Serverdatorn: Linux som operativsystem samt SQL-databas och webbservermjukvara. Allt detta är gratis. Det som kostar är utvecklingen av applikationen som skall köras. Viktigt här är att minimera den information som skickas via modem. Uppskattningsvis blir kostnaden 100- 200tkr. Utslaget på 60 bataljonsstaber är detta en MYCKET billigt!
 
 - Klientdatorn: Operativsystem och webbläsare ingår i datorn vid köp.
 
@@ -78,11 +78,11 @@ Varken serverdator eller laptops är speciellt dyra idag, kraven på prestanda �
 
 - Serverdatorn har en modempool med lika många modem/telelinjer som kompanier.
 
-- En av klientdatorerna i kompanistaben ringer upp serverdatorn och sedan har alla da- torer i kompanistaben tillgång till informationen på servern.
+- En av klientdatorerna i kompanistaben ringer upp serverdatorn och sedan har alla datorer i kompanistaben tillgång till informationen på servern.
 
 - Inloggning/kryptering måste finnas för själva uppkopplingen mellan staberna.
 
-- På serverdatorn lagras informationen i en databas och presenteras via en webbserver. I klientdatorn används en webbläsare med krypterad inloggning för att komma åt in- formationen. Varje stabsmedlem har då egen inloggning så man kan spåra vem som gjort vad tidigare.
+- På serverdatorn lagras informationen i en databas och presenteras via en webbserver. I klientdatorn används en webbläsare med krypterad inloggning för att komma åt informationen. Varje stabsmedlem har då egen inloggning så man kan spåra vem som gjort vad tidigare.
 
 - Det bör eftersträvas att EXAKT samma klientdator används inom hela bataljonen, då kan en "disk image" göras av hårddisken när datorn är korrekt konfigurerad. Denna image kan sedan rutinmässigt ersätta innehållet på hårddisken t.ex. efter en övning, då är klientdatorn garanterat tom på information. (En sådan överskrivning tar mindre än 5 minuter).
 
@@ -104,7 +104,7 @@ De olika stabsmedlemmarna kan då ändra i informationen och VEM som ändrar reg
 
 Givetvis skall det också gå att ladda upp bilder från digitalkamera. Dessa bilder får då mycket lägre prioritet än t.ex. en order som gäller striden.
 
-Det finns här också utmärkta förutsättningar för att lägga upp automatiska inspel till stabsöv- ningar.
+Det finns här också utmärkta förutsättningar för att lägga upp automatiska inspel till stabsövningar.
 
 Man kan även tänka sig uppkoppling till övervakningskameror av webbtyp. Dessa kameror kan ställas så de endast skickar bilder när någonting ändras i bilden. Även denna information får relativt låg prioritet.
 

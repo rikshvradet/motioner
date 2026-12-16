@@ -34,4 +34,4 @@ Motiveringen att en sådan möjlighet till förberedelse förkortar anspännings
 
 ## Rikshemvärnsrådets yttrande
 
-Fordon Ɵll samtliga hemvärnsförband ﬁnns i Materielinförandeplanen inklusive släpkärror. Enligt planen ska två Lastbil NY 2-AXL SKÅP/LYFT Ɵllföras för tyngre transporter. Dessutom 1 st Personbil och 1 st typ PB8 samt Kylbil med förrådsskärra och dragbil Ɵll Kokvagn. En Pickup/Dubbelhyt Ɵll vatenrening samt 2 st sjukvårdstransporƞordon och 1 st Skåpbil 1T för sjukvårdsgruppen. Dessa fordon samt 3 släpkärror ingår samtliga i Stab o Trosstroppen.
+Fordon till samtliga hemvärnsförband finns i Materielinförandeplanen inklusive släpkärror. Enligt planen ska två Lastbil NY 2-AXL SKÅP/LYFT tillföras för tyngre transporter. Dessutom 1 st Personbil och 1 st typ PB8 samt Kylbil med förrådsskärra och dragbil till Kokvagn. En Pickup/Dubbelhyt till vatenrening samt 2 st sjukvårdstransporƞordon och 1 st Skåpbil 1T för sjukvårdsgruppen. Dessa fordon samt 3 släpkärror ingår samtliga i Stab o Trosstroppen.

@@ -93,7 +93,7 @@ original: original.pdf
 
 ## Motiv
 
-Ungdomsledare i hemvärnet har en utomordentligt viktig roll. Det gäller inte bara att ge- nomföra försvarsinformation och en meningsfull ungdomsverksamhet, utan minst lika mycket att rekrytera dessa ungdomar till att senare fortsätta till hemvärnsförbanden och även att ansöka till värnpliktsutbildning.
+Ungdomsledare i hemvärnet har en utomordentligt viktig roll. Det gäller inte bara att genomföra försvarsinformation och en meningsfull ungdomsverksamhet, utan minst lika mycket att rekrytera dessa ungdomar till att senare fortsätta till hemvärnsförbanden och även att ansöka till värnpliktsutbildning.
 
 Den ekonomiska ersättningen till ungdomsledare står för närvarande inte i någon som helst proportion till deras betydelse, arbetsinsatser och ansvar.
 

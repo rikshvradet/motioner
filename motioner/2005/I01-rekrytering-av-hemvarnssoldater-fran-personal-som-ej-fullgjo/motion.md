@@ -22,7 +22,7 @@ original: original.pdf
 
 ## Förslag
 
-FBU ges i uppgift/föreslås vara huvudman såsom övriga avtalsorganisationer för en rekrytering och utbildning som syftar till att bli hemvärnssoldat. Rekrytering sker bland de som fyllt 18 år men inte kommer att få möjligheten att genomföra värn- pliktstjänstgöring. FBU genomför en GU som övriga avtalsorganisationer men med inriktning bevak- ningssoldat motsvarande bevakningslottornas utbildning. Utbildningen kan vara utlagd under en längre tid. Därefter kan introduktionsutbildning genomföras och soldaten placeras i ett hemvärnsför- band
+FBU ges i uppgift/föreslås vara huvudman såsom övriga avtalsorganisationer för en rekrytering och utbildning som syftar till att bli hemvärnssoldat. Rekrytering sker bland de som fyllt 18 år men inte kommer att få möjligheten att genomföra värnpliktstjänstgöring. FBU genomför en GU som övriga avtalsorganisationer men med inriktning bevakningssoldat motsvarande bevakningslottornas utbildning. Utbildningen kan vara utlagd under en längre tid. Därefter kan introduktionsutbildning genomföras och soldaten placeras i ett hemvärnsförband
 
 ## Motiv
 
@@ -34,4 +34,4 @@ Tinget beslutade att bejaka motionen och att den skall sändas vidare med följa
 
 ## Rikshemvärnsrådets yttrande
 
-Personalförsörjningen av hemvärnsförbanden är en av de viktigaste faktorerna för att vid- makthålla hemvärnets förband och förmåga på lång sikt. Inom ramen för utredning ”Hem- värnet efter 2004” utarbetades alternativa utbildningsförslag till ordinarie vpl-utbildning. Aktuella förslag gavs dock ej utrymme i dåvarande FM-planeringsprocess. Efter detta har omstruktureringarna inom FM ytterligare accentuerat behovet av alternativa utbildningsfor- mer (färre vpl). Arbetet med dessa frågor har därmed återupptagits vid RIKSHV i kombinat- ion med en översyn av avtalsorganisationernas förmåga att personalförsörja enligt ställda utbildningsuppdrag.
+Personalförsörjningen av hemvärnsförbanden är en av de viktigaste faktorerna för att vidmakthålla hemvärnets förband och förmåga på lång sikt. Inom ramen för utredning ”Hemvärnet efter 2004” utarbetades alternativa utbildningsförslag till ordinarie vpl-utbildning. Aktuella förslag gavs dock ej utrymme i dåvarande FM-planeringsprocess. Efter detta har omstruktureringarna inom FM ytterligare accentuerat behovet av alternativa utbildningsformer (färre vpl). Arbetet med dessa frågor har därmed återupptagits vid RIKSHV i kombination med en översyn av avtalsorganisationernas förmåga att personalförsörja enligt ställda utbildningsuppdrag.

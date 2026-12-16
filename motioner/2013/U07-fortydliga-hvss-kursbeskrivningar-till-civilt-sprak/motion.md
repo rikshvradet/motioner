@@ -20,7 +20,7 @@ original: original.pdf
 
 ## Förslag
 
-Ge HVSS uppgift att i samverkan med civil Arbetsförmedling motsv. utveckla kurs- beskrivningarna till civilspråk i syfte att civila arbetsgivare bättre förstår vilken nytta de har av att sända sina anställda till HVSS befäls- och ledarskapskurser.
+Ge HVSS uppgift att i samverkan med civil Arbetsförmedling motsv. utveckla kursbeskrivningarna till civilspråk i syfte att civila arbetsgivare bättre förstår vilken nytta de har av att sända sina anställda till HVSS befäls- och ledarskapskurser.
 
 ## Motiv
 
@@ -40,4 +40,4 @@ Bifalles!
 
 ## Rikshemvärnsrådets yttrande
 
-Motionären tar upp frågan om hur den enskilde ska kunna känna att man får ett civilt använd- bart mervärde av sina militära kurser. I grunden gäller att militär nomenklatur måste användas för militär verksamhet. Det förhind- rar dock inte att man, som motionären menar, även förklarar utbildningen med ett civilt språkbruk. För närvarande pågår ett arbete med att skapa kursbevis/intyg med översiktlig beskrivning av kursinnehåll som eleven får efter genomförd kurs. Detta dokument ska formuleras så att ut- omstående förstår vilken utbildning som genomförts, framförallt avseende oberoende chefs- och ledarskapsinnehåll.
+Motionären tar upp frågan om hur den enskilde ska kunna känna att man får ett civilt användbart mervärde av sina militära kurser. I grunden gäller att militär nomenklatur måste användas för militär verksamhet. Det förhindrar dock inte att man, som motionären menar, även förklarar utbildningen med ett civilt språkbruk. För närvarande pågår ett arbete med att skapa kursbevis/intyg med översiktlig beskrivning av kursinnehåll som eleven får efter genomförd kurs. Detta dokument ska formuleras så att utomstående förstår vilken utbildning som genomförts, framförallt avseende oberoende chefs- och ledarskapsinnehåll.

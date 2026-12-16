@@ -17,6 +17,10 @@ original: original.pdf
 
 # E02 – Ersättning till Hvsoldat för fullgjort avtal
 
+## Förslag
+
+Minst 5000 kr per år vid fullgjort avtal till våra Hemvärnssoldater.
+
 ## Motiv
 
 Hemvärnssoldaterna får i dag två hundra kronor om de deltar minst 20 timmar per år samt reseersättning, mat och fria ”arbetskläder”. Vem offrar sin fritid i dag mot en så låg ersättning? Hemvärnet består i dag till stor del av en ny generation som vill ha betalt för sitt engagemang. Vi som växte upp i skuggan av det kalla kriget visste vad en militär hotbild innebar vilket gjorde oss mer införstådda i frivilligt engagemang i försvaret. Att satsa på ökat medinflytande tror bara en del av de redan frälsta på. Dagens hemvärnspersonal vill ha bra övningar, bra chefer och betalt i stället. Hemvärnet har aldrig haft så bra chefer och bra övningar som i dag men hemvärnssoldaterna kommer ändå inte till övningarna. Ge våra Hemvärnare minst 5000kr/år vid fullgjord tid i stället som tack, de är de värda. Det skulle få ”nollor” att återvända, vilande att vakna upp och inte minst en morot att ha med i rekryteringsarbetet. Alternativet är ett värnpliktigt Hemvärn. Dagens Hemvärn håller inte.

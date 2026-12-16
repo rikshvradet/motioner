@@ -37,4 +37,4 @@ I 19 hemvärnsråd nord bifaller motionen.
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet håller med motionären om att en översyn av utbildningspremien bör ske löpande. Dock borde inte inflation användas såsom indexreglering. Om premien blir indexbe- roende kan detta innebära att premien sänks. Det ställningstagande som gjordes då systemet upprättades var att ett fixerat system var bättre och mera flexibelt än indexreglerade ersättningar, då försvarsmakten själv äger beslutsrätten om justering. Den utredning som utfördes av Ryding-Bergh pekade även på att denna ersättning bör ses över.
+Rikshemvärnsrådet håller med motionären om att en översyn av utbildningspremien bör ske löpande. Dock borde inte inflation användas såsom indexreglering. Om premien blir indexberoende kan detta innebära att premien sänks. Det ställningstagande som gjordes då systemet upprättades var att ett fixerat system var bättre och mera flexibelt än indexreglerade ersättningar, då försvarsmakten själv äger beslutsrätten om justering. Den utredning som utfördes av Ryding-Bergh pekade även på att denna ersättning bör ses över.

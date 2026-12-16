@@ -30,7 +30,7 @@ Jag föreslår att bårmattor och patienttäcken i hela organisationen byts ut/k
 
 En skadad människa som förlorat stora mängder blod blir snabbt kall. Ju kallare kroppen blir desto svårare har blodet att koagulera, vilket gör att personen blöder mer. Därför är uppvärmning och förhindrande av nedkylning den viktigaste livräddande åtgärden efter blödningskontroll för stridsskadade soldater med cirkulationssvikt. Från skyttegruppen och hela vägen upp till kompani-/bataljonssamlingsplats används bårmatta och patienttäcke för enkel förflyttning av skadade samt skydd mot nedkylning. Dessa är rimligt slittåliga och gör jobbet bra. Dock börjar det bli brist på dem i organisationen så att hemvärnsförband fått lämna ifrån sig denna vitala utrustning för livräddning till andra enheter i FM. Utvecklingen av modernare utrustning har också gjort att dessa gamla trotjänare, förutom att vara en bristvara som ej går att ersätta när de förbrukats, även är onödigt otympliga att bära med sig som gruppmateriel då de tar rätt stor plats. Tvättning och torkning av använda patienttäcken på ett förband under längre insats är ett omfattande, omständligt, tids- och resurskrävande arbete. På den öppna marknaden finns modernare, smidigare varianter som är lättare att bära med sig i
 
-fält och där man får både värme och transportfunktion i samma produkt. Ett förslag på sådan lösning är: https://www.fernonorden.se/se/produkter/patienthantering/ergonomiska- hjalpmedel/varmefilt-hypotermi-actric-saana-multimover
+fält och där man får både värme och transportfunktion i samma produkt. Ett förslag på sådan lösning är: https://www.fernonorden.se/se/produkter/patienthantering/ergonomiskahjalpmedel/varmefilt-hypotermi-actric-saana-multimover
 
 ## Hemvärnsrådets yttrande
 

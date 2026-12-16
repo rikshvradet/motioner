@@ -36,7 +36,7 @@ Det finns också ett likabehandlingsperspektiv kopplat till detta om man relater
 
 Vid genomförandet av den mycket framgångsrika uniform på jobbet dagen kan det även vara så att viss hemvärnspersonal med hänsyn till det arbete som man har skulle dra fördel av att använda m87 istället för m90. I dag är det omöjligt för den enskilde Hemvärnssoldaten att få ut en m87 på kortlån så vida det inte föreligger mycket goda personliga kontakter med rätt personer vilket då av övriga närmast ses som godtyckligt.
 
-Motiv Slutsats För att uppnå en likabehandling samt stärka Hemvärnets betydelse och försvarsmaktens va- rumärke bör Hemvärnssoldaten likställas med de övriga stridskrafternas soldater i denna fråga.
+Motiv Slutsats För att uppnå en likabehandling samt stärka Hemvärnets betydelse och försvarsmaktens varumärke bör Hemvärnssoldaten likställas med de övriga stridskrafternas soldater i denna fråga.
 
 Lösning Jag vill motionera för att friviligpersonal tilldelas en m87 alternativt får tillgång till kortlån för att uppnå likabehandling.
 

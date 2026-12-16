@@ -15,9 +15,9 @@ original: original.pdf
 
 ## Förslag
 
-Att om gruppchef och stf lever upp till förväntningar enligt nedanstående punktsatser skall premie på 990 kr utöver ordinarie ersättning betalas ut per befattningshavare, som full- gjort sina uppgifter på ett förtjänstfullt sätt.
+Att om gruppchef och stf lever upp till förväntningar enligt nedanstående punktsatser skall premie på 990 kr utöver ordinarie ersättning betalas ut per befattningshavare, som fullgjort sina uppgifter på ett förtjänstfullt sätt.
 
-Förtjänstfullt sätt är: − Kontinuerlig kontakt med gruppen – minst en gång i månaden utöver kontakt inför öv- ningar. − Aktiv i egen och gruppens kompetensutveckling. − Minst 75 % skyddsvaktsutbildade i skyttegrupper el motsv.. − Minst 4 x 2 timmar i grupputvecklande syfte. − Kontraktsuppfyllnad för samtliga i gruppen. − Uppfyllnad av grupp enligt kri-org  minus 1 soldat
+Förtjänstfullt sätt är: − Kontinuerlig kontakt med gruppen – minst en gång i månaden utöver kontakt inför övningar. − Aktiv i egen och gruppens kompetensutveckling. − Minst 75 % skyddsvaktsutbildade i skyttegrupper el motsv.. − Minst 4 x 2 timmar i grupputvecklande syfte. − Kontraktsuppfyllnad för samtliga i gruppen. − Uppfyllnad av grupp enligt kri-org  minus 1 soldat
 
 ## Motiv
 

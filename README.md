@@ -143,7 +143,7 @@ Det här är en lokal kopia av webbplatsen; inget publiceras förrän du pushar 
 ```
 motioner/
   2023/
-    sammanstallning-beslut.pdf          tingets beslutslista (om den finns)
+    sammanstallning-beslut.pdf/.xlsx    tingets beslutslista (om den finns)
     tingsprotokoll.pdf                  tingsprotokollet, utan namnlistor (om det finns)
     MTR17B-mer-faltarbetsutrustning-till-plutoner/
       motion.md                         metadata + text, skapad av skriptet
@@ -192,6 +192,8 @@ eller tinget fyllt i något saknas `beslut` – Rikshemvärnsrådets *förslag* 
 ## Lägga in ett nytt tingsår
 
 Nya motioner läggs in av den som underhåller arkivet. Instruktionen, och var underlaget hittats tidigare, finns i [NYTT_TINGSAR.md](NYTT_TINGSAR.md).
+
+Hur man rapporterar fel, skickar in material eller själv ändrar i arkivet står i [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

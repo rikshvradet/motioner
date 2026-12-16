@@ -6,7 +6,7 @@ typ: motion
 rubrik: Införande av bevakningspluton vid insatskompani
 kategori: Organisation
 taggar: []
-motionar: Joachim Fryklund, C 362 BLG joachim.fryklund@gmail.com
+motionar: Joachim Fryklund, C 362 BLG
 beslut: Avslag
 beslutskedja:
   rikshemvarnsradet: AVSLAG

@@ -20,7 +20,7 @@ original: original.pdf
 
 ## Förslag
 
-Utb.grupperna ska ges möjlighet att besluta att enskild soldat skall kunna använda avtalsda- garna vid befattnings KFÖ år till kurser för kompetensutbildning.
+Utb.grupperna ska ges möjlighet att besluta att enskild soldat skall kunna använda avtalsdagarna vid befattnings KFÖ år till kurser för kompetensutbildning.
 
 ## Motiv
 
@@ -28,8 +28,8 @@ Det är svårt att få ledigt från arbetsgivare utöver sin ordinarie semester 
 
 ## Hemvärnsrådets yttrande
 
-Blekinge Hemvärnsråd bifaller motionen. Förslaget rimmar väl med genomförande av befattningsutbildning vid KFÖ Hv batC och kompC bör ges möjlighet att avgöra om tex kurs vid HVSS skulle ge rätt utveckling i befatt- ning och därmed räknas som avtalsdagar. Det måste säkerställas att avtalsdagar kan registre- ras vid kurs.
+Blekinge Hemvärnsråd bifaller motionen. Förslaget rimmar väl med genomförande av befattningsutbildning vid KFÖ Hv batC och kompC bör ges möjlighet att avgöra om tex kurs vid HVSS skulle ge rätt utveckling i befattning och därmed räknas som avtalsdagar. Det måste säkerställas att avtalsdagar kan registreras vid kurs.
 
 ## Rikshemvärnsrådets yttrande
 
-Hemvärnsavtalet och därtill kopplad avtalstid är, inom ramen för KFÖ-systemets målsättning, avsedd att skapa samövade förband. För att åstadkomma den målsättning som statsmakterna ställt på hemvärnet är det av stor vikt att övningssystemet genomförs som tänkt. Rikshem- värnsrådet gör den bedömningen att enstaka kortare befattningsutbildningar, t.ex. skyddsvakt, kan samordnas inom ramen för KFÖ-systemet. Övriga utbildningar är avsedda för att förbe- reda den enskilde att gå in i detta system och då tillämpas ”kurssystemet”. De genomförs ofta med kursförmåner. Kurser och utbildning ger ett mervärde för individen. Kurssystemet ger stora möjligheter till personlig utveckling.
+Hemvärnsavtalet och därtill kopplad avtalstid är, inom ramen för KFÖ-systemets målsättning, avsedd att skapa samövade förband. För att åstadkomma den målsättning som statsmakterna ställt på hemvärnet är det av stor vikt att övningssystemet genomförs som tänkt. Rikshemvärnsrådet gör den bedömningen att enstaka kortare befattningsutbildningar, t.ex. skyddsvakt, kan samordnas inom ramen för KFÖ-systemet. Övriga utbildningar är avsedda för att förbereda den enskilde att gå in i detta system och då tillämpas ”kurssystemet”. De genomförs ofta med kursförmåner. Kurser och utbildning ger ett mervärde för individen. Kurssystemet ger stora möjligheter till personlig utveckling.

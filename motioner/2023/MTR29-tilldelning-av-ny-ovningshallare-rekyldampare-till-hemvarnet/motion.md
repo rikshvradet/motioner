@@ -33,4 +33,4 @@ Denna motion har försökts lösas mellan utbildningsgruppen och AMF 1 samt 294 
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet förordar at även Hemvärnets stridsbåt 90H Ɵlldelas rekyldämpare 18 AMF Ɵll KSP 58/90.
+Rikshemvärnsrådet förordar at även Hemvärnets stridsbåt 90H tilldelas rekyldämpare 18 AMF till KSP 58/90.

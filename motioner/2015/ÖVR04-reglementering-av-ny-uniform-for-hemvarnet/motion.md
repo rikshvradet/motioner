@@ -38,6 +38,6 @@ Motionen tillstyrks och skickas till Rikshemvärnstinget.
 
 ## Rikshemvärnsrådets yttrande
 
-Vid 2013 års ting bifölls motion M35 ”Mässdräkt till Hemvärnet” som ska användas som säll- skapsdräkt. I dagsläget verkar detta vara en framgångsmotion för Hemvärnet och ett beslut väntas vara fattat till tinget. Detta borde tillgodose motionärens behov av sällskapsdräkt.
+Vid 2013 års ting bifölls motion M35 ”Mässdräkt till Hemvärnet” som ska användas som sällskapsdräkt. I dagsläget verkar detta vara en framgångsmotion för Hemvärnet och ett beslut väntas vara fattat till tinget. Detta borde tillgodose motionärens behov av sällskapsdräkt.
 
-Motionären föreslår även att den nyframtagna uniformen används som paraddräkt av i huvud- sak hemvärnets musikkår. Att förbättra det visuella intrycket vid Hemvärnsmusikens parad- och konsertframträdanden genom en ny paraduniform är värdefullt och eftersträvansvärt. Motionens förslag baserat på m/1886 uppfyller väl detta syfte. Men denna mer begränsade användning anses dock ur ekonomiska perspektiv inte vara försvarbart i dagens perspektiv.
+Motionären föreslår även att den nyframtagna uniformen används som paraddräkt av i huvudsak hemvärnets musikkår. Att förbättra det visuella intrycket vid Hemvärnsmusikens parad- och konsertframträdanden genom en ny paraduniform är värdefullt och eftersträvansvärt. Motionens förslag baserat på m/1886 uppfyller väl detta syfte. Men denna mer begränsade användning anses dock ur ekonomiska perspektiv inte vara försvarbart i dagens perspektiv.

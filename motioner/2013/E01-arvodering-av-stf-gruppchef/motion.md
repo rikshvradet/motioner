@@ -31,8 +31,8 @@ Som stf ska man alltid kunna gå in och ta över om chef inte kan fullfölja sin
 
 Idag ersätts gruppchef/stf gruppchef som följer:
 
-Då det i praktiken ställs samma krav på den som är gruppchef och stf gruppchef bör ersättning- arna harmoniseras så att glappet mellan ersättningsnivåerna minskar på samma sätt som det mellan plutonchef och stf plutonchef.
+Då det i praktiken ställs samma krav på den som är gruppchef och stf gruppchef bör ersättningarna harmoniseras så att glappet mellan ersättningsnivåerna minskar på samma sätt som det mellan plutonchef och stf plutonchef.
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet instämmer självfallet motionärens konstaterande att en ställföreträdare alltid skall kunna ta över chefens uppgifter även om den senare alltid är den formellt ansva- rige. Nuvarande ersättningssystem  som infördes 2010 förgicks av en omfattande analys. Den avvägning som gjordes beträffande de olika ersättningsnivåerna kopplades till de befatt- ningsbeskrivningar som ingår i systembeskrivningen för KFÖ systemet Det är rikshemvärnsrådets mening att det togs relevant hänsyn det ansvar och arbetsuppgifter som är gällande för de olika befattningarna och att därmed att nuvarande ersättningarna är tillfredsställande.
+Rikshemvärnsrådet instämmer självfallet motionärens konstaterande att en ställföreträdare alltid skall kunna ta över chefens uppgifter även om den senare alltid är den formellt ansvarige. Nuvarande ersättningssystem  som infördes 2010 förgicks av en omfattande analys. Den avvägning som gjordes beträffande de olika ersättningsnivåerna kopplades till de befattningsbeskrivningar som ingår i systembeskrivningen för KFÖ systemet Det är rikshemvärnsrådets mening att det togs relevant hänsyn det ansvar och arbetsuppgifter som är gällande för de olika befattningarna och att därmed att nuvarande ersättningarna är tillfredsställande.

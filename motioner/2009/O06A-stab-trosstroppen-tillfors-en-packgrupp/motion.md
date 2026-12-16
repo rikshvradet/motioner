@@ -23,11 +23,11 @@ original: original.pdf
 
 ## Förslag
 
-Att stab/trosstroppen tillförs en packgrupp med bilförare. Gruppen skall bestå av 6 befatt- ningar;1 chef 1 Stf 2 förare 2 (pack) soldater.
+Att stab/trosstroppen tillförs en packgrupp med bilförare. Gruppen skall bestå av 6 befattningar;1 chef 1 Stf 2 förare 2 (pack) soldater.
 
 ## Motiv
 
-Att det finns personal för dessa viktiga uppgifter, arbetet kan upprätthållas även vid omgruppe- ringar och att Uh tjänsten fungera med trp till kompaniets stridande plutoner. Motionen antagen vid Attund Hv kompani stämma Motionen antagen vid Attundalands Bataljonråd 2009-04-16
+Att det finns personal för dessa viktiga uppgifter, arbetet kan upprätthållas även vid omgrupperingar och att Uh tjänsten fungera med trp till kompaniets stridande plutoner. Motionen antagen vid Attund Hv kompani stämma Motionen antagen vid Attundalands Bataljonråd 2009-04-16
 
 Livgardesgruppens Hemvärnsråds yttrande och beslut:
 
@@ -37,7 +37,7 @@ Beslut: Hemvärnsrådet beslutar att bifalla motionen samt att överlämna den t
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet har tagit till sig förslagsställarens åsikt och ser behovet att se över hem- värnets organisation, då uppgifterna för hemvärnet kommer att förändras har RIKSHV startat en organisationsutredning som skall leda fram till nytt TOEM. I Skåne har det under ett par år pågått försök med ett stabs- och trosskompani inom bataljons- ram. Syftet med försöket var att effektivisera och kraftsamla logistikresurser. Resultatet av detta försök är i skrivande stund inte slutrapporterat.
+Rikshemvärnsrådet har tagit till sig förslagsställarens åsikt och ser behovet att se över hemvärnets organisation, då uppgifterna för hemvärnet kommer att förändras har RIKSHV startat en organisationsutredning som skall leda fram till nytt TOEM. I Skåne har det under ett par år pågått försök med ett stabs- och trosskompani inom bataljonsram. Syftet med försöket var att effektivisera och kraftsamla logistikresurser. Resultatet av detta försök är i skrivande stund inte slutrapporterat.
 
 Rikshemvärnsrådet föreslår att motionens innebörd tas med i det pågående TOEM-arbetet.
 

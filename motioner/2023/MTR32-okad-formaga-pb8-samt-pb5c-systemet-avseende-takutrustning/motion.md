@@ -36,4 +36,4 @@ HV rådet eniga med förslagsställaren
 
 ## Rikshemvärnsrådets yttrande
 
-Fordonen är höga och om takräcke skulle monteras får deta många andra negaƟva eﬀekter. Arbete på höga höjder ställer krav på fallskydd, gränsen är 2 m från marken. Takräcket, stegens vikt samt lasƞörmåga är starkt begränsande och måste dras av bilens totala lasƞörmåga. Då försämras köregenskaperna avsevärt. Försvarsmakten är i denna fråga enig.
+Fordonen är höga och om takräcke skulle monteras får deta många andra negativa effekter. Arbete på höga höjder ställer krav på fallskydd, gränsen är 2 m från marken. Takräcket, stegens vikt samt lasƞörmåga är starkt begränsande och måste dras av bilens totala lasƞörmåga. Då försämras köregenskaperna avsevärt. Försvarsmakten är i denna fråga enig.

@@ -32,7 +32,7 @@ Det är en gemensam uppfattning att införandet av baskrav är bra. Det är på 
 
 Om kravet på skjutning drivs i botten bedöms halva Östgöta hemvärn kassunförvara sina vapen i framtiden, med mycket stora konsekvenser för övrig verksamhet. Den enskilde kommer förmodligen inte att åka upp till 20 mil ToR för att hämta sitt vapen till en övning. Om gemensamma vapentransporter skall genomföras krävs eskortstyrkor med yrkesofficer.
 
-Rådet föreslår att delkravet på det praktiska skjutprovet: - Antingen anpassas till bestämmelserna i HSÄKVapAm (p 3.2.1-3.2.2) om behörighets- bevis, dvs ett absolut krav på genomförande minst vart 5:e år. Detta skulle även kunna vara ett krav för att vara kvar i hemvärnet. - Eller att baskravet bibehålls men att praktiskt skjutprov skall göras minst vartannat år.
+Rådet föreslår att delkravet på det praktiska skjutprovet: - Antingen anpassas till bestämmelserna i HSÄKVapAm (p 3.2.1-3.2.2) om behörighetsbevis, dvs ett absolut krav på genomförande minst vart 5:e år. Detta skulle även kunna vara ett krav för att vara kvar i hemvärnet. - Eller att baskravet bibehålls men att praktiskt skjutprov skall göras minst vartannat år.
 
 Denna motion är insänd av ett enhälligt Östgöta hemvärnsråd.
 

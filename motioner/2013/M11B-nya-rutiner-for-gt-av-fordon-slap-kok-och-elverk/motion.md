@@ -31,8 +31,8 @@ Att genomföra GT före/efter en KFÖ/SÖF en ggr/år för förbandets samtliga 
 
 ## Hemvärnsrådets yttrande
 
-Blekinge Hemvärnsråd bifaller motionen. Det är idag både tidskrävande och personalkrävande. Med ett nytt system skulle man kunna ex avsluta en övning med att köra fordonen till GT, som en del av den vård som ändå skall genomföras. Det undantag som finns idag, se bil FAGF 4:2, är inte tillämpbart annat än i un- dantagsfall. Därför bör det skrivas särskilda regler för Hemvärnet.
+Blekinge Hemvärnsråd bifaller motionen. Det är idag både tidskrävande och personalkrävande. Med ett nytt system skulle man kunna ex avsluta en övning med att köra fordonen till GT, som en del av den vård som ändå skall genomföras. Det undantag som finns idag, se bil FAGF 4:2, är inte tillämpbart annat än i undantagsfall. Därför bör det skrivas särskilda regler för Hemvärnet.
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet delar motionärens syn att materieltillsyn ska genomföras på ett så ration- ellt sätt som möjligt. Försvarsmakten har identifierat frågeställningen och kommer att ta fram ett logistikkoncept för Hemvärnet.
+Rikshemvärnsrådet delar motionärens syn att materieltillsyn ska genomföras på ett så rationellt sätt som möjligt. Försvarsmakten har identifierat frågeställningen och kommer att ta fram ett logistikkoncept för Hemvärnet.

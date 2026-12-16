@@ -12,6 +12,9 @@ eller Word) ligger längst upp på sidan.
 
 Texten är automatiskt utläst ur originalen. Skiljer de sig åt är det **originalet som gäller**.
 
+De äldre blanketterna, före 2017, hade ofta inga fält för datum och förband. Därför saknas de uppgifterna
+på många av de äldre motionerna.
+
 Tingets beslut kommer i första hand från tingets beslutslista eller tingsprotokoll, och i andra hand från
 motionen själv. *Besvarad* betyder att tinget ansåg frågan besvarad av Rikshemvärnsrådets yttrande.
 
@@ -29,7 +32,10 @@ motionen själv. *Besvarad* betyder att tinget ansåg frågan besvarad av Rikshe
 
 Har du motioner, protokoll eller bilagor som saknas här, eller ser du ett fel? Hör av dig.
 
-Kontaktuppgifter kommer.
+- **Med GitHub-konto:** öppna ett ärende under [Issues](https://github.com/rikshvradet/motioner/issues/new/choose).
+- **Utan konto:** kontaktuppgifter kommer.
+
+Mer om hur du kan bidra står i [CONTRIBUTING.md](https://github.com/rikshvradet/motioner/blob/main/CONTRIBUTING.md).
 
 ## Personuppgifter
 

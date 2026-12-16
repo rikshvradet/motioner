@@ -1,16 +1,18 @@
-# Bygger webbplatsen och publicerar den på GitHub Pages vid varje push till main.
+# Testar och bygger webbplatsen för varje pull request (kontroll före merge) och publicerar den på
+# GitHub Pages när ändringen kommit in på main.
 name: Publicera webbplatsen
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 permissions:
   contents: read
   pages: write
   id-token: write
 concurrency:
-  group: pages
-  cancel-in-progress: false
+  group: pages-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   bygg:
     runs-on: ubuntu-latest
@@ -26,9 +28,11 @@ jobs:
         env:
           NO_MKDOCS_2_WARNING: '1'
       - uses: actions/upload-pages-artifact@v5
+        if: github.event_name != 'pull_request'
         with:
           path: site
   publicera:
+    if: github.event_name != 'pull_request'
     needs: bygg
     runs-on: ubuntu-latest
     environment:

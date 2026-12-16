@@ -26,6 +26,6 @@ Att uppmuntra friskvårdstänkande i hemvärnet samt att på sikt öka den fysis
 
 ## Hemvärnsrådets yttrande
 
-Dalarnas hemvärnsting 2007 och Dalarnas hemvärnsförtroenderåd anser att det finns en aktu- ell trend i samhället som generellt lyfter värdet av fysisk träning och friskvård. Försvarsmak- ten i synnerhet sätter fysisk träning högt. Fysisk prestation kan direkt kopplas mot hemvärns- soldatens stridsduglighet och uthållighet. Frågan har ett övergripande nationellt intresse. Hur en provsituation eller vad en prestation bör/skall innehålla bör lämnas öppet för vidare dis- kussion. Arbetsgruppen tror att införandet av en medalj, ett märke eller en plakett som premi- erar fysisk träning kan ha en positiv effekt och tilltala många i hemvärnsförbanden.
+Dalarnas hemvärnsting 2007 och Dalarnas hemvärnsförtroenderåd anser att det finns en aktuell trend i samhället som generellt lyfter värdet av fysisk träning och friskvård. Försvarsmakten i synnerhet sätter fysisk träning högt. Fysisk prestation kan direkt kopplas mot hemvärnssoldatens stridsduglighet och uthållighet. Frågan har ett övergripande nationellt intresse. Hur en provsituation eller vad en prestation bör/skall innehålla bör lämnas öppet för vidare diskussion. Arbetsgruppen tror att införandet av en medalj, ett märke eller en plakett som premierar fysisk träning kan ha en positiv effekt och tilltala många i hemvärnsförbanden.
 
 Hemvärnsrådet i Dalarna tillstyrker motionen och överlämnar den härmed till Rikshemvärnsråd och ting för vidare handläggning och beredning.

@@ -18,13 +18,13 @@ original: original.pdf
 
 ## Förslag
 
-Idag borde Plusavtalspersonal kunna likställas med Insatsavtalspersonal. Jag vill därför att även Plus- avtalspersonal skall tilldelas likvärdig utrustning, samtidigt som Insatsavtalspersonal.
+Idag borde Plusavtalspersonal kunna likställas med Insatsavtalspersonal. Jag vill därför att även Plusavtalspersonal skall tilldelas likvärdig utrustning, samtidigt som Insatsavtalspersonal.
 
 ## Motiv
 
-I år 2005 skall Hjälm 90 börja tilldelas HV kompanier i Riket. Denna blygsamma start på materialupp- rustning, ses av majoriteten inom HV, som mycket positiv. Dock är det så att Insatskompanierna prioriteras och tilldelas mer utrustning, tidigare än Plus- och Grundavtalspersonal. Ny utrustning behövs för att Hemvärnet som organisation ska kunna lösa sin uppgift, på ett mer effek- tivt sätt. Delar av dagens materialtilldelning är väldigt gammal och mer eller mindre till ingen nytta.
+I år 2005 skall Hjälm 90 börja tilldelas HV kompanier i Riket. Denna blygsamma start på materialupprustning, ses av majoriteten inom HV, som mycket positiv. Dock är det så att Insatskompanierna prioriteras och tilldelas mer utrustning, tidigare än Plus- och Grundavtalspersonal. Ny utrustning behövs för att Hemvärnet som organisation ska kunna lösa sin uppgift, på ett mer effektivt sätt. Delar av dagens materialtilldelning är väldigt gammal och mer eller mindre till ingen nytta.
 
-Ny utrustning gör att personal ända ner till enskild soldat får ett ökat förtroende för försvarsmakten och kommer att känna en större stolthet som HV man / kvinna. Detta kommer att avspegla sig på mer uppfyllda avtal och ett större engagemang ute på  kompanierna Redan idag finns denna utrustning i försvarsmaktens försorg. En tanke med denna ”nya” utrustning kan vara den , endast tilldelas soldat när denne fullgjort sitt av- tal. Motiverad personal skall uppmuntras
+Ny utrustning gör att personal ända ner till enskild soldat får ett ökat förtroende för försvarsmakten och kommer att känna en större stolthet som HV man / kvinna. Detta kommer att avspegla sig på mer uppfyllda avtal och ett större engagemang ute på  kompanierna Redan idag finns denna utrustning i försvarsmaktens försorg. En tanke med denna ”nya” utrustning kan vara den , endast tilldelas soldat när denne fullgjort sitt avtal. Motiverad personal skall uppmuntras
 
 ## Hemvärnsrådets yttrande
 
@@ -40,7 +40,7 @@ MD-Grptingets yttrande och beslut : Motionen tillstyrks. Insänds till Rikshemv�
 
 ## Rikshemvärnsrådets yttrande
 
-Motionärens förslag har redan formaliserats i form av uppdrag till FM LOG. Levaranser har prioriterats med början till Insatsplutoner och därefter övriga Hv förband efter hand, detta bl a på grund av att ny materiel nyanskaffas (tillverkas).  För övrigt är det beslutat att hem- värnssoldaten skall inneha lika utrustning som övriga insatsförband förutom eldhandvapnet.
+Motionärens förslag har redan formaliserats i form av uppdrag till FM LOG. Levaranser har prioriterats med början till Insatsplutoner och därefter övriga Hv förband efter hand, detta bl a på grund av att ny materiel nyanskaffas (tillverkas).  För övrigt är det beslutat att hemvärnssoldaten skall inneha lika utrustning som övriga insatsförband förutom eldhandvapnet.
 
 Rikshemvärnsrådet  föreslår:
 

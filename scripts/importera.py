@@ -6,7 +6,7 @@ Varje motion blir motioner/<år>/<beteckning>-<rubrik>/ med motion.md (metadata 
 och originalfilen. En fil vars namn innehåller "sammanställning" läses som tingets
 beslutslista och används för fältet `beslut`.
 """
-import re, shutil, subprocess, sys, unicodedata, zipfile
+import collections, functools, re, shutil, subprocess, sys, unicodedata, zipfile
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -319,6 +319,36 @@ def utan_telefon(text):
     return ut + ')' * (ut.count('(') - ut.count(')'))  # "(KompC Jan Ågren 08/502 639 02)" -> "(KompC Jan Ågren)"
 
 
+# Typsnittsrester ur PDF/Word: Calibris "ti"-ligatur blir "Ɵ", Symbol-typsnittets punkt blir U+F0B7.
+LIGATURER = str.maketrans({'Ɵ': 'ti', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬀ': 'ff', 'ﬃ': 'ffi', 'ﬄ': 'ffl', '': '•'})
+# Avstavning vid radbrytning som blivit "hemvär- net". Inte "bataljon- och kompanistab".
+AVSTAVNING = re.compile(r'\b([A-ZÅÄÖa-zåäö][a-zåäö]+)- (?!(?:och|eller|samt|resp|respektive|som|till|men)\b)([a-zåäö]{2,})')
+
+
+# shortcut: ordförrådet växer med varje inläsning, så en ny inläsning kan rätta fler avstavningar i andra år;
+# läs in alla år två gånger om diffen ska vara stabil.
+@functools.cache
+def ordforrad():
+    """Alla ord i arkivets motioner, för att skilja avstavning ("innevå- nare") från tankstreck ("utbildning- digital")."""
+    return collections.Counter(w.lower() for f in (ROT / 'motioner').glob('*/*/motion.md')
+                               for w in re.findall(r'[A-Za-zÅÄÖåäö]+', f.read_text(encoding='utf-8')))
+
+
+def _avstavning(m):
+    ord_, a, b = ordforrad(), m[1].lower(), m[2]
+    if ord_[a + b] or not (ord_[a] > 1 and ord_[b] > 1):
+        return m[1] + m[2]
+    return m[0]  # båda delarna är egna ord men sammansättningen förekommer inte: troligen ett tankstreck
+
+
+# Mallens ledtext som blivit kvar i ett ifyllt fält (2025 års propositionsmall under "Lösning").
+LEDTEXT = re.compile(r'\(Föreslå en lösning på problemet\.[^)]*\)\s*')
+
+
+def rensa_text(text):
+    return AVSTAVNING.sub(_avstavning, LEDTEXT.sub('', text.translate(LIGATURER))).strip() if isinstance(text, str) else text
+
+
 MALLTEXT = re.compile(r'^\(?Förslags?ställarens/rådets nam\w*\s*', re.I)  # 2025 års mall: ledtexten följer med
 FORBANDSLIKT = re.compile(r'råd\b|komp|bat\b|bataljon|grupp|plut|NSG', re.I)
 
@@ -358,6 +388,9 @@ def skriv_ar(ar, motioner, varningar, beslutslista, tvinga):
             varningar.append(f'{mo["fil"].name}: beteckningen {b} finns redan (dubblett?) – hoppar över'); continue
         sett.add(b)
         rattelse = RATTELSER.get(f'{ar}-{b}', {})
+        # rattelser.yml kan rätta textavsnitt under nyckeln falt (t.ex. forslag som stod i en ruta inläsningen missade).
+        f = mo['falt'] = {k: rensa_text(v) for k, v in f.items()} | rattelse.get('falt', {})
+        mo['rubrik'] = rensa_text(mo['rubrik'])
         # Rubrikrutan kan ha fått med förslaget (2007, 2009): rubriken är första stycket, resten blir ingress.
         mo['rubrik'], _, ingress = (s.strip() for s in mo['rubrik'].partition('\n\n'))
         mo['rubrik'] = rattelse.get('rubrik', mo['rubrik'])
@@ -392,7 +425,7 @@ def skriv_ar(ar, motioner, varningar, beslutslista, tvinga):
             'original': 'original.' + mo['typ'],
             'granska': mo.get('granska') or None,  # skäl till att motionen bör granskas för hand
         }
-        meta = {k: v for k, v in (meta | rattelse).items() if v not in (None, {})}
+        meta = {k: v for k, v in (meta | rattelse).items() if v not in (None, {}) and k != 'falt'}
         kropp = [f'# {b} – {mo["rubrik"]}'] + ([mo['notis']] if mo.get('notis') else []) + ([ingress] if ingress else []) + [x for k, rub in RUBRIKER.items() if f.get(k) for x in (f'## {rub}', f[k])]
         if upp:
             kropp += ['## Uppföljning', (f'Arbetsläge {upp["arbetslage"]} %' if 'arbetslage' in upp else upp['text'])

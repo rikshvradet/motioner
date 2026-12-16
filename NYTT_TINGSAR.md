@@ -70,6 +70,7 @@ fattas motionsfiler – leta upp dem.
 
 **Finns tingets beslut bara i Excel** (som 2025): `.venv/bin/python scripts/las_excel.py beslut 2025 "<fil>.xlsx" EK02=EK02A` ger
 `tingsbeslut/<år>.yml`; avvikande beteckningar mappas med `GAMMAL=NY`. Läs sedan in året med `--tvinga`.
+Lägg också Excel-filen som `motioner/<år>/sammanstallning-beslut.xlsx`, så länkas den från start- och årssidan.
 
 **Saknas motionerna helt** men tinget har en förteckning (beteckning, rubrik, beslut, råd – som 2011 bilaga 5)
 kan året läggas in som förteckning, utan motionstext. Hittas motionerna senare läses de in som vanligt med
@@ -103,6 +104,8 @@ Skriptet skriver ut en sammanfattning:
 - **Stämmer antalet** med beslutslistan eller med hur många motioner du laddade ner?
 - **`utan beslut`** – väntat om du saknar beslutslistan och motionerna inte är behandlade. Annars: titta på dem.
 - **`⚠`-rader** – läs dem. Dubbletter och utkast som hoppas över är normalt.
+- **Ändrades motioner från andra år?** Avstavningar ("hemvär- net") slås ihop med hjälp av orden i hela arkivet,
+  så ett nytt år kan göra att några fler rättas i äldre motioner. Det är väntat, men titta på dem.
 - **Öppna webbplatsen** ([Visa webbplatsen](README.md#visa-webbplatsen)) och titta på några motioner: stämmer rubrik,
   motionär och beslut med originalet?
 
@@ -124,14 +127,18 @@ Motioner som skriptet tycker behöver ses över för hand har fältet `granska` 
 
 ### 6. Spara och publicera
 
+Arbeta i en egen gren (se [CONTRIBUTING.md](CONTRIBUTING.md)):
+
 ```sh
+git switch -c tinget-2027        # en gång, innan du börjar
 git add -A
 git commit -m "Läs in tinget 2027"
-git push
+git push -u origin tinget-2027
 ```
 
-Efter `git push` byggs webbplatsen om och publiceras automatiskt, efter några minuter. Om något gick fel
-syns det under fliken *Actions* på GitHub (röd markering), och då är den gamla versionen kvar.
+Öppna sedan en pull request mot `main` på GitHub och beskriv vad som lagts in och vad som saknas.
+Testerna och bygget körs automatiskt. När PR:en slagits ihop publiceras webbplatsen efter några minuter;
+gick något fel syns det under fliken *Actions* (röd markering), och då är den gamla versionen kvar.
 
 Uppdatera **Innehåll nu** överst i [README.md](README.md) och bocka av i [NEXT_STEPS.md](NEXT_STEPS.md).
 

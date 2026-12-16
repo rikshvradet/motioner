@@ -34,4 +34,4 @@ Motionen har behandlats på Södra Skånska gruppens Hemvärnsting 2005-04-02, v
 
 ## Rikshemvärnsrådets yttrande
 
-Aktuell fråga har tidigare diskuterats och ett brett stabsarbete krävs för att nå en ensad syn. Aktuell fråga bereds för närvarande  i samråd mellan RIKSHV, FRIV och avtalsorganisation- er till hemvärnet. I närtid prioriteras utvärdering av avtalsorganisationernas förmåga att personalförsörja hemvärnsförbanden med personal enligt ställda uppdrag.
+Aktuell fråga har tidigare diskuterats och ett brett stabsarbete krävs för att nå en ensad syn. Aktuell fråga bereds för närvarande  i samråd mellan RIKSHV, FRIV och avtalsorganisationer till hemvärnet. I närtid prioriteras utvärdering av avtalsorganisationernas förmåga att personalförsörja hemvärnsförbanden med personal enligt ställda uppdrag.

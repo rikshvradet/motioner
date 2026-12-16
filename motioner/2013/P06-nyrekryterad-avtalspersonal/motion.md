@@ -10,7 +10,7 @@ motionar: Birger Eriksson
 beslut: Besvarad
 beslutskedja:
   rikshemvarnsradet: Att motionen med detta yttrande skall anses vara besvarad.
-  tinget: 'Beslut enligt utskottet, besvarad med följande tillägg: rikshemvärnsrådet uppdras att arbeta för att ta fram ett kontrakt som medger placering på hemvärnsförband under befattningsut- bildning.'
+  tinget: 'Beslut enligt utskottet, besvarad med följande tillägg: rikshemvärnsrådet uppdras att arbeta för att ta fram ett kontrakt som medger placering på hemvärnsförband under befattningsutbildning.'
   tingsprotokollet: 'Beslut enligt utskottet, besvarad med följande tillägg: rikshemvärnsrådet uppdras att arbeta för att ta fram ett kontrakt som medger placering på hemvärnsförband under befattningsutbildning.'
 relaterade: []
 original: original.pdf
@@ -24,9 +24,9 @@ Nyrekryterad avtalspersonal kontrakteras och placeras i hemvärnsförband i samb
 
 ## Motiv
 
-Nyrekryterad avtalspersonal skall enligt dagens regler genomgå allmänmilitär utbildning (GUF) och befattningsutbildning före placering i hemvärnsförband. Detta tar ofta 1-2 år i an- språk och under tiden har dessa personer ingen kontakt med hemvärnet, vilket ibland leder till att man tappar motivationen, innan man kommer in i verksamheten.
+Nyrekryterad avtalspersonal skall enligt dagens regler genomgå allmänmilitär utbildning (GUF) och befattningsutbildning före placering i hemvärnsförband. Detta tar ofta 1-2 år i anspråk och under tiden har dessa personer ingen kontakt med hemvärnet, vilket ibland leder till att man tappar motivationen, innan man kommer in i verksamheten.
 
-I vissa fall tappas den rekryterade bort helt i den byråkrati, som kan uppstå mellan rekryterare, förbandschef, utbildningsgrupp, avtalsorganisation och utbildningsanordnare. Därför bör avtalspersonal direkt knytas till det hemvärnsförband de rekryterats för och redan från början beredas tillfälle att på lämpligt sätt delta i hemvärnets verksamhet. Det ger också förbandschefen ett övergripande ansvar och rimlig möjlighet att påverka introduktionsproces- sen.
+I vissa fall tappas den rekryterade bort helt i den byråkrati, som kan uppstå mellan rekryterare, förbandschef, utbildningsgrupp, avtalsorganisation och utbildningsanordnare. Därför bör avtalspersonal direkt knytas till det hemvärnsförband de rekryterats för och redan från början beredas tillfälle att på lämpligt sätt delta i hemvärnets verksamhet. Det ger också förbandschefen ett övergripande ansvar och rimlig möjlighet att påverka introduktionsprocessen.
 
 ## Hemvärnsrådets yttrande
 
@@ -34,8 +34,8 @@ Blekinge Hemvärnsråd bifaller motionen. Vid BLG finns befintligt PRAO-avtal so
 
 ## Rikshemvärnsrådets yttrande
 
-Motionären tar upp risken med att avtalspersonal ”tappas bort” på vägen in i Hemvärnet. En tidig kontakt med den rekryterade avtalspersonen från Hemvärnets sida är naturligtvis av stor betydelse. Försök med lokal antagningsprövning (LPA) genomförs för närvarande och me- ningen är att tillämpning ska ske under 2014.
+Motionären tar upp risken med att avtalspersonal ”tappas bort” på vägen in i Hemvärnet. En tidig kontakt med den rekryterade avtalspersonen från Hemvärnets sida är naturligtvis av stor betydelse. Försök med lokal antagningsprövning (LPA) genomförs för närvarande och meningen är att tillämpning ska ske under 2014.
 
-Möjligheten att genomföra praktik (PRAO) i förband är genomförbart och regleras i HvH. Aktuell person deltar då som åskådare vid viss verksamhet, dock ej vid övning som genom- förs vid exempelvis skyddsobjekt. Praktikanten skall tillhöra en avtalsorganisation så organi- sationens kollektiva olycksfallsförsäkring gäller under PRAO-tiden.
+Möjligheten att genomföra praktik (PRAO) i förband är genomförbart och regleras i HvH. Aktuell person deltar då som åskådare vid viss verksamhet, dock ej vid övning som genomförs vid exempelvis skyddsobjekt. Praktikanten skall tillhöra en avtalsorganisation så organisationens kollektiva olycksfallsförsäkring gäller under PRAO-tiden.
 
 Ingen personal kan dock placeras på befattning i Hemvärnet utan säkerhetsprövning.

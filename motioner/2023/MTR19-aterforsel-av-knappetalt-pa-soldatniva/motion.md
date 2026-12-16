@@ -3,7 +3,7 @@ id: 2023-MTR19
 ar: 2023
 beteckning: MTR19
 typ: motion
-rubrik: ÅTERFÖRSEL AV KNÄPPETÄLT PÅ SOLDATNIVÅ
+rubrik: Återförsel av knäppetält på soldatnivå
 kategori: Materiel
 taggar: []
 motionar: Hans Johansson
@@ -17,7 +17,7 @@ relaterade: []
 original: original.pdf
 ---
 
-# MTR19 – ÅTERFÖRSEL AV KNÄPPETÄLT PÅ SOLDATNIVÅ
+# MTR19 – Återförsel av knäppetält på soldatnivå
 
 ## Förslag
 

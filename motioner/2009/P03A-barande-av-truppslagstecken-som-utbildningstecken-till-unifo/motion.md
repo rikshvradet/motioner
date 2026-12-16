@@ -10,7 +10,7 @@ motionar: Lt. Rickard Eklund. C11.komp/611 HvBat I19
 beslut: Avslag
 beslutskedja:
   rikshemvarnsradet: Avslag.
-  tinget: enligt utskottet, besvarad. Rikshemvärnsrådet bevakar kom- mande revidering av UniBestFM.
+  tinget: enligt utskottet, besvarad. Rikshemvärnsrådet bevakar kommande revidering av UniBestFM.
   tingsprotokollet: 'Utskottets yttrande: Beslut:AV'
 relaterade:
 - 2009-P03B
@@ -80,6 +80,6 @@ Vi förordar därför denna motion.
 
 ## Rikshemvärnsrådets yttrande
 
-De motioner som inkommit om olika tecken och märken tjänar inte på att avgöras genom att beslut fattas var för sig i varje enskild fråga. Här måste en helhetssyn läggas på de olika för- slagen och stämmas av med gällande UniBestFM.
+De motioner som inkommit om olika tecken och märken tjänar inte på att avgöras genom att beslut fattas var för sig i varje enskild fråga. Här måste en helhetssyn läggas på de olika förslagen och stämmas av med gällande UniBestFM.
 
-Uniformsbestämmelserna för Försvarsmakten fastställs av ÖB och det är i dagsläget inte ak- tuellt att göra några justeringar i befintligt regelverket. Rikshemvärnsrådets bedömning är att förslaget därför inte kommer att kunna realiseras inom den kommande mandatperioden. Motionen behålls inför framtida revidering av UniBestFM.
+Uniformsbestämmelserna för Försvarsmakten fastställs av ÖB och det är i dagsläget inte aktuellt att göra några justeringar i befintligt regelverket. Rikshemvärnsrådets bedömning är att förslaget därför inte kommer att kunna realiseras inom den kommande mandatperioden. Motionen behålls inför framtida revidering av UniBestFM.

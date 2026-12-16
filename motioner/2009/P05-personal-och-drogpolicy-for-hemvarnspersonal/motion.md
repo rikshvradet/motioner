@@ -10,7 +10,7 @@ motionar: Kompanistämma 43. hvkomp Östgöta hemvärn, genom kompch Jan Sandber
 beslut: Bifall
 beslutskedja:
   rikshemvarnsradet: Bifall
-  tinget: enligt rådet och utskottet, bifall. Förslag utarbetas av rikshem- värnsrådet i enlighet med sitt eget yttrande.
+  tinget: enligt rådet och utskottet, bifall. Förslag utarbetas av rikshemvärnsrådet i enlighet med sitt eget yttrande.
   tingsprotokollet: 'Utskottets yttrande: Bifall Beslut: B'
 uppfoljning:
   redovisad: Rikshemvärnstinget 2011, bilaga 4
@@ -30,13 +30,13 @@ Försvarsmakten har en fastställd och omfattande värdegrund, som bör finnas i
 
 Motsvarande gäller för drogpolicy. De som finns (enligt vår kunskap) är skrivna i första hand för anställd personal (med FM arbetsgivaransvar) samt värnpliktiga och är inte helt tillämpbara på frivilliga.
 
-Östgöta Hemvärnsråds yttrande och beslut: Hemvärnsrådet bifaller motionen med motivering att det föreligger ett behov av att skapa en anpassad policy för Hemvärnets personal. Policyn ska utgöra ett tydligt rättesnöre för all per- sonal och vara till hjälp för chefer för att skapa en god förbandsanda och för att öka säkerhet- en vid verksamheter i Hemvärnets regi.
+Östgöta Hemvärnsråds yttrande och beslut: Hemvärnsrådet bifaller motionen med motivering att det föreligger ett behov av att skapa en anpassad policy för Hemvärnets personal. Policyn ska utgöra ett tydligt rättesnöre för all personal och vara till hjälp för chefer för att skapa en god förbandsanda och för att öka säkerheten vid verksamheter i Hemvärnets regi.
 
-Hemvärnsrådet i Östergötland anser det också lämpligt att Rikshemvärnsavdelningen utarbe- tar denna policy att gälla senast från juni 2010.
+Hemvärnsrådet i Östergötland anser det också lämpligt att Rikshemvärnsavdelningen utarbetar denna policy att gälla senast från juni 2010.
 
 ## Rikshemvärnsrådets yttrande
 
-Frågan har väckts vid ett flertal tidigare tillfällen. I första hand åvilar ansvaret för dessa frågor Chef för utbildningsförband (Regemente, Flottilj, Bas). FM policydokument är för närvarande ej tillgängligt eller tillämpbart för alla chefer i Hemvärnet och låter sig inte bara kopieras för användning i Hemvärnet. Frågorna i motionen är en del av FM värdegrund. FM värdegrund gäller även för Hemvärnet, såsom varande en del av FM. FM värdegrund utövas inom Hem- värnet främst genom medinflytandesystemet i enlighet med FFS 2007:3. Emellertid är alla delar av FM värdegrund inte direkt tillämpbara på ett system med frivillig personal. Detta kan t.ex. gälla sådant avsnitt som arbetsgivarens ansvar etc. Det är Rikshemvärnsrådets uppfatt- ning att ett arbete med en sådan anpassning måste ske. Framförallt då FM har ett annat an- svarsförhållande till hemvänssoldaterna är mot anställd personal.
+Frågan har väckts vid ett flertal tidigare tillfällen. I första hand åvilar ansvaret för dessa frågor Chef för utbildningsförband (Regemente, Flottilj, Bas). FM policydokument är för närvarande ej tillgängligt eller tillämpbart för alla chefer i Hemvärnet och låter sig inte bara kopieras för användning i Hemvärnet. Frågorna i motionen är en del av FM värdegrund. FM värdegrund gäller även för Hemvärnet, såsom varande en del av FM. FM värdegrund utövas inom Hemvärnet främst genom medinflytandesystemet i enlighet med FFS 2007:3. Emellertid är alla delar av FM värdegrund inte direkt tillämpbara på ett system med frivillig personal. Detta kan t.ex. gälla sådant avsnitt som arbetsgivarens ansvar etc. Det är Rikshemvärnsrådets uppfattning att ett arbete med en sådan anpassning måste ske. Framförallt då FM har ett annat ansvarsförhållande till hemvänssoldaterna är mot anställd personal.
 
 Det bör åvila Rikshemvärnsrådet att lämna förslag till hur FM värdegrund vad avses olika policys skall tillämpas inom Hemvärnet.
 

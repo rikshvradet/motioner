@@ -26,7 +26,7 @@ Att trafikpostutrustning samt varningstält för trafiksoldat fastställs att om
 
 Från vänster: Trafikpost i utrustning. Trafikväst framsida. Trafikväst baksida. Trafikdamasker och manschetter. Tresidigt trafiktält.
 
-Den trafikpostutrustning som tilldelas idag är av varierande utseende och i vissa fall undermålig kvalité på grund av åldersskäl. Enligt det regelverk som gäller så är vanlig varningstriangel fullgod för att förvarna vid trafikdirigering. Men med den högre trafik- intensitet som finns vid vissa trafiksituationer där trafiksoldater ur hemvärnstrafikplutonen avses verka är en sådan varningstriangel tämligen verkningslös. Den typ av varningstält som föreslås är av samma modell som polisen använder och har en betydligt större signalverkan.
+Den trafikpostutrustning som tilldelas idag är av varierande utseende och i vissa fall undermålig kvalité på grund av åldersskäl. Enligt det regelverk som gäller så är vanlig varningstriangel fullgod för att förvarna vid trafikdirigering. Men med den högre trafikintensitet som finns vid vissa trafiksituationer där trafiksoldater ur hemvärnstrafikplutonen avses verka är en sådan varningstriangel tämligen verkningslös. Den typ av varningstält som föreslås är av samma modell som polisen använder och har en betydligt större signalverkan.
 
 ## Hemvärnsrådets yttrande
 

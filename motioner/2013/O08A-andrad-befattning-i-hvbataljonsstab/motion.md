@@ -25,7 +25,7 @@ Att ett av STRI/SAMVERKAN eller STRI/CBRN befälen på bataljonsstab ersätts av
 
 ## Motiv
 
-Det finns flera uppgifter i en bataljonsstab som kräver de kompetenser ett fältarbetsbe- fäl känner ansvar för och som på ett effektivt sätt med sin tjänst kan öka förmågan hos hela bataljonen. De skarpa uppgifter som hemvärnet nu fått, kräver ökad kompetens inom området. I övriga uppgifter i KFS finns det behov av kompetens för att lösa vissa typer av uppgifter. Kunskaper om lagar och bestämmelser för fältarbeten osv är begränsad kunskap så som sta- ben är formad år 2013. Fler uppgifter för farb befälet kan vara:
+Det finns flera uppgifter i en bataljonsstab som kräver de kompetenser ett fältarbetsbefäl känner ansvar för och som på ett effektivt sätt med sin tjänst kan öka förmågan hos hela bataljonen. De skarpa uppgifter som hemvärnet nu fått, kräver ökad kompetens inom området. I övriga uppgifter i KFS finns det behov av kompetens för att lösa vissa typer av uppgifter. Kunskaper om lagar och bestämmelser för fältarbeten osv är begränsad kunskap så som staben är formad år 2013. Fler uppgifter för farb befälet kan vara:
 
 - Karttjänst
 
@@ -39,12 +39,12 @@ Därför föreslår jag att en av de två befattningarna av STRI/CBRN eller STRI
 
 ## Hemvärnsrådets yttrande
 
-Blekinge Hemvärnsråd bifaller motionen. Med ökade uppgifter för hemvärnet har det visat sig att fältarbete är viktigt område, där an- svar saknas på bataljonsnivå idag. Med en fältarbetsansvarig i bataljonen finns en specialist som driver detta viktiga område.
+Blekinge Hemvärnsråd bifaller motionen. Med ökade uppgifter för hemvärnet har det visat sig att fältarbete är viktigt område, där ansvar saknas på bataljonsnivå idag. Med en fältarbetsansvarig i bataljonen finns en specialist som driver detta viktiga område.
 
 ## Rikshemvärnsrådets yttrande
 
 Rikshemvärnsrådet uppskattar att motionären visar på att nya uppgifter för förbanden kan kräva omvärdering av bataljonsstabers indelning.
 
-I nu liggande KFS, som är en avvägd bedömning av de behov som finns hos krigsförbanden, har behovet av FARB-befäl inte bedömts som nödvändigt. Inför nästa omarbetning av KFS efter kommande försvarsbeslut kommer ny värdering av bataljonsstabens samtliga befattning- ar att genomföras. Då kan nya behov utifrån nya krigsuppgifter beaktas.
+I nu liggande KFS, som är en avvägd bedömning av de behov som finns hos krigsförbanden, har behovet av FARB-befäl inte bedömts som nödvändigt. Inför nästa omarbetning av KFS efter kommande försvarsbeslut kommer ny värdering av bataljonsstabens samtliga befattningar att genomföras. Då kan nya behov utifrån nya krigsuppgifter beaktas.
 
-Rikshemvärnsrådet vill dock påtala att varje stabschef äger indela sin stab så att så nödvän- diga uppgifter löses. Detta kan exempelvis regleras i stående stabsorder.
+Rikshemvärnsrådet vill dock påtala att varje stabschef äger indela sin stab så att så nödvändiga uppgifter löses. Detta kan exempelvis regleras i stående stabsorder.

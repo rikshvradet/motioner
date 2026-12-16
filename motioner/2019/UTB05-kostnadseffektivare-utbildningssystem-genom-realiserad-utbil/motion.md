@@ -40,7 +40,7 @@ Motionen fyller sitt syfte och Hemvärnsrådet gör följande tillägg. En kursk
 
 Motionären föreslår att hemvärnet centralt upprättar en gemensam kurskatalog för hela hemvärnets organisation på årlig basis.
 
-Rådet driver frågan vidare. För att underlätta för individen att kombinera hemvärnet med ar- bete och familj, i linje med synpunkter som framkom under operation soldatvärde. Slutligen ska det leda till ökad operativ effekt.
+Rådet driver frågan vidare. För att underlätta för individen att kombinera hemvärnet med arbete och familj, i linje med synpunkter som framkom under operation soldatvärde. Slutligen ska det leda till ökad operativ effekt.
 
 ## Uppföljning
 

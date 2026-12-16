@@ -22,7 +22,7 @@ Att kompanistab tillförs RA180
 
 ## Motiv
 
-För att säkerställa god och säker kommunikation över större ytor, anser jag att kompanistaber bör för- ses med RA180. Särskilt viktigt känns detta när kompanierna blir färre och färre men inriktningen på bland annat ytövervakning kvarstår.
+För att säkerställa god och säker kommunikation över större ytor, anser jag att kompanistaber bör förses med RA180. Särskilt viktigt känns detta när kompanierna blir färre och färre men inriktningen på bland annat ytövervakning kvarstår.
 
 ## Hemvärnsrådets yttrande
 

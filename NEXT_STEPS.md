@@ -1,8 +1,9 @@
 # Nästa steg
 
-Saker vi inte får glömma. Bocka av när de är klara.
+Saker vi inte får glömma. Bocka av när de är klara. Hittar du ett fel i en enskild motion, se [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Läge 2026-12-01: 1 161 motioner inlästa från 2005–2025. 2011 är bara en förteckning (76 motioner utan motionstext), liksom 2019 EK01A–EK07, MED01–02 och PERS14B (ur Excel).
+Läge 2026-12-16: 1 161 motioner från tingen 2005–2025, publicerade på [rikshvradet.github.io/motioner](https://rikshvradet.github.io/motioner/)
+(softlaunch). 2011 är bara en förteckning (76 motioner utan motionstext), liksom 2019 EK01A–EK07, MED01–02 och PERS14B (ur Excel).
 
 ## Underlag att samla in
 - [ ] Hämta **2003** (och ev. äldre) från den andra datorn
@@ -38,12 +39,35 @@ Läge 2026-12-01: 1 161 motioner inlästa från 2005–2025. 2011 är bara en f�
 - [ ] 2009 – protokollet skriver "B" för både bifall och besvarad; där gäller motionens egen kryssruta.
 - Rättelser görs i `rattelser.yml`.
 
+## Granskning av webbplatsen 2026-12-16
+Viktigast först: punkterna som påverkar sökningen.
+- [x] **Årtal i motionernas rubrik** – sökträffar och taggsidan visar "MTR12 – …" utan år, och samma beteckning finns flera år
+- [x] **Sökningen visar årssidor och taggsidan som träffar** (de innehåller alla rubriker) – undanta dem från sökindexet
+- [x] **"Ej beslutad" → "Beslut saknas"** – för 2007 (42 motioner) fattade tinget beslut, men arkivet saknar dem
+- [x] **Avstavningsrester ur PDF:erna** ("hemvär- net", "möj- ligt"): 669 förekomster i 203 motioner, mest 2005–2015.
+      Orden hittas inte av sökningen. Rättas i inläsningen (`rensa_text`); ett tankstreck som "utbildning- digital" lämnas,
+      eftersom båda delarna är egna ord men sammansättningen inte förekommer i arkivet.
+- [x] **Teckenfel** i 7 motioner 2023–2025: "Ɵ" för "ti", "ﬁ"-ligaturer och punktsymbolen U+F0B7. Rätta i inläsningen.
+- [x] **Taggsidan "Kategorier och beslut"** blandar kategorier, beslut och gamla kategorinamn (Ersättning/Ersättningar,
+      Administration, Information och rekrytering). Gamla namn visas nu vid kategorin ("Ekonomi (ursprungligen Ersättningar)").
+- [x] **Länkförhandsvisning**: sätt `site_description` och `site_url` i `mkdocs.yml` (blir tom i Slack/mejl annars)
+- [x] **Startsidan**: "1161" → "1 161", märk 2021 som ofullständigt i tabellen, källa för 2025 års beslut
+- [x] **Sidfoten**: kontaktlänk och "Om arkivet" i stället för bara "Made with Material for MkDocs"
+- [ ] Logga och flikikon (rådets logga kräver rådets tillåtelse)
+- [x] Rubriker att rätta för hand i `rattelser.yml`: 6 i versaler, 2 kortare än 6 tecken; 7 motioner saknar avsnittet *Förslag*
+      (2025-EK04, 2025-MTR09, 2007-E02, 2007-P01, 2009-M15A, 2009-E02, 2019-ORG08B). Förkortningar (IGR, PSG 90, AG-90) behållna;
+      M15A, ORG08B och MTR09 har tomt förslagsfält i originalet; 2009-E02 fick förslaget via `falt` i rattelser.yml.
+- [x] 2013: e-postadress i motionärsfältet (resten av fältet hålls fritt från kontaktuppgifter)
+- [x] "Om arkivet": nämn att äldre blanketter (före 2017) ofta saknar datum och förband
+- [x] Skydda `main`: PR och grönt bygge krävs, även för administratörer (2026-12-16). Kräv godkännande när fler får skrivrätt.
+
 ## Lansering (motioner.medinflytande.se)
 - [ ] Kontaktuppgifter på sidan "Om arkivet" (`motioner/om.md`) – helst en funktionsadress hos rådet
 - [ ] Minst en ägare till i organisationen `rikshvradet`; ev. byte till företagsvillkoren när rådet tar över
 - [ ] Domänen: lägg in `motioner.medinflytande.se` under Settings → Pages → Custom domain, be DNS-ansvarig om
       CNAME `motioner` → `rikshvradet.github.io`, slå sedan på *Enforce HTTPS*
 - [ ] Ta bort `noindex: true` i `mkdocs.yml` så att sökmotorer hittar sidan
+- [ ] Byt `site_url` i `mkdocs.yml` till `https://motioner.medinflytande.se/`
 - [ ] Länk från rådets sida "Motioner & protokoll"
 - [ ] Lämna över `underlag/` (fullständiga protokoll med bilagor, ca 140 MB) till rådet
 

@@ -34,4 +34,4 @@ Blekinge Hemvärnsråd tillstyrker med motiv att idag har personalen hemvärnsf�
 
 ## Rikshemvärnsrådets yttrande
 
-Rådet uppskattar motionsställarens omtanke om möjligheten för enskild soldat att enklare få med sig sin utrustning i ytterligare en bärsäck. Trots att detta ställer ökade krav på transport- kedjan, då ytterligare bärsäck blir skrymmande och ökar lastvolymen för ett kompani, överstiger nyttan med en ytterligare bärsäck den ökade lastvolymen. Därutöver underlättar det för den enskilde soldaten att transportera med sig all utrustning till och från övningar samt vid larm med en extra bärsäck.
+Rådet uppskattar motionsställarens omtanke om möjligheten för enskild soldat att enklare få med sig sin utrustning i ytterligare en bärsäck. Trots att detta ställer ökade krav på transportkedjan, då ytterligare bärsäck blir skrymmande och ökar lastvolymen för ett kompani, överstiger nyttan med en ytterligare bärsäck den ökade lastvolymen. Därutöver underlättar det för den enskilde soldaten att transportera med sig all utrustning till och från övningar samt vid larm med en extra bärsäck.

@@ -34,4 +34,4 @@ HV rådet eniga med förslagsställaren
 
 ## Rikshemvärnsrådets yttrande
 
-Det pågår en omfatande översyn av Militär regionernas ledningsbehov och målsätningen är at modiﬁera och Ɵllföra ledningssystem även på hemvärnsbataljonerna med direkt underställda chefer. MoƟonären framför en bra synpunkt angående sambandet. Rikshemvärnsrådet vill at moƟonärens intension beaktas i beredning av ledsystem för Hemvärnet.
+Det pågår en omfatande översyn av Militär regionernas ledningsbehov och målsätningen är at modifiera och tillföra ledningssystem även på hemvärnsbataljonerna med direkt underställda chefer. Motionären framför en bra synpunkt angående sambandet. Rikshemvärnsrådet vill at motionärens intension beaktas i beredning av ledsystem för Hemvärnet.

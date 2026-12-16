@@ -42,7 +42,7 @@ Det är av yttersta vikt för hela hemvärnet och det frivilliga engagemanget at
 
 Motionären menar att skiftarbetande riskerar att förlorar ekonomiskt eftersom ersättningen inte tar hänsyn till att skiftarbetsdagen är/kan vara längre än ersättningsmodellen för förlorad arbetsinkomst. Motionens syfte är en översyn av ersättningen för förlorad arbetsinkomst så man inte går minus ekonomiskt utan i balans.
 
-Bestämmelser om ersättningar och förmåner för frivillig försvarsutbildning återfinns i två för- ordningar: • Förordning (1997:147) om förmåner till hemvärnsmän (förmånsförordningen) • Förordning (1994:523) om förmåner till frivilliga (frivilligförordningen)
+Bestämmelser om ersättningar och förmåner för frivillig försvarsutbildning återfinns i två förordningar: • Förordning (1997:147) om förmåner till hemvärnsmän (förmånsförordningen) • Förordning (1994:523) om förmåner till frivilliga (frivilligförordningen)
 
 Tillämpningen beskrivs i HvH 2018 del 1 kap 10 mom 10.2 Dagersättning, dagpenning och ersättning för förlorad arbetsinkomst och är kopplad till de belopp som motsvarar vad en totalförsvarspliktig får enligt förordning (1995:239) om förmåner till totalförsvarspliktiga. Ersättningen baseras på hemvärnssoldatens sjukpenningsgrundande inkomst (SGI). Vid beräkningen av dagpenning tas därmed inte hänsyn till inkomster som överstiger basbeloppstaket (2010:110 Socialförsäkringsbalken, 25 och 26 kapitlet).
 

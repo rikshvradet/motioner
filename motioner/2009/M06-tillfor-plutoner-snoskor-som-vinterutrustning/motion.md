@@ -10,7 +10,7 @@ motionar: Fk. Lennart Fjellman, Romeo Lima, Vildmannabat. I19
 beslut: Bifall
 beslutskedja:
   rikshemvarnsradet: Avslag
-  tinget: enligt utskottet, bifall. Rådet bör verka för att RIKSHV i sam- arbete med FM-vinterenhet utreder typ av utrustning och det antal som hemvärnet kan be- höva.
+  tinget: enligt utskottet, bifall. Rådet bör verka för att RIKSHV i samarbete med FM-vinterenhet utreder typ av utrustning och det antal som hemvärnet kan behöva.
   tingsprotokollet: 'Utskottets yttrande: ändras till bifall med kommentar Beslut:  B enl utskott'
 uppfoljning:
   redovisad: Rikshemvärnstinget 2011, bilaga 4
@@ -54,7 +54,7 @@ Vi förordar därför denna motion.
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet inser att speciella behov kan föreligga för vissa förband. Generella erfa- renheter säger att skidor är att föredra framför snöskor. Rikshemvärnsrådet har förståelse för att snöskor kan vara ”bra att ha” i vissa lägen, men att ett införande av snöskor i U-listorna är svårt att motivera med de uppgifter som hemvärnet har vid sina skyddsobjekt.
+Rikshemvärnsrådet inser att speciella behov kan föreligga för vissa förband. Generella erfarenheter säger att skidor är att föredra framför snöskor. Rikshemvärnsrådet har förståelse för att snöskor kan vara ”bra att ha” i vissa lägen, men att ett införande av snöskor i U-listorna är svårt att motivera med de uppgifter som hemvärnet har vid sina skyddsobjekt.
 
 ## Uppföljning
 

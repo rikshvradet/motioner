@@ -40,4 +40,4 @@ I ett av FM utarbetat förändringsförslag baserat på FB (försvarsbeslut) 201
 
 Hur detta kommer att se ut kan ett kommande KFS 18 ge besked om. Rikshemvärnsrådet beaktar motionen i samband med arbetet med KFS 18.
 
-Liknande fråga fanns i motion O11 vid tinget 2013. Motionen fick utslaget Avslag. Detta pga. att kommande KFS 18 kan komma att genomlysa bataljonstabens sammansättning och upp- gifter. Vidare pekar Rikshemvärnsrådet på att utbildning kan ge ökade möjligheter till rutinarbeten. Vidare vill Rikshemvärnsrådet påpeka att de som har befattningspeng ska utföra vissa arbeten utöver avtalstiden.
+Liknande fråga fanns i motion O11 vid tinget 2013. Motionen fick utslaget Avslag. Detta pga. att kommande KFS 18 kan komma att genomlysa bataljonstabens sammansättning och uppgifter. Vidare pekar Rikshemvärnsrådet på att utbildning kan ge ökade möjligheter till rutinarbeten. Vidare vill Rikshemvärnsrådet påpeka att de som har befattningspeng ska utföra vissa arbeten utöver avtalstiden.

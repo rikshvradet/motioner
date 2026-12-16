@@ -24,11 +24,11 @@ original: original.pdf
 
 ## Motiv
 
-Vi upplever idag att det finns en negativ bild av benämningen signalist, vilket bland annat påverkar möjligheterna till rekrytering – men framför allt att ”signalister” i vissa fall själva blivit utsatta som ett ”nödvändigt ont” med låg status på förbanden. Det behövs en attitydför- ändring i kombination med andra åtgärder, varav detta är en åtgärd – med ett budskap som sänds ut om hur viktig sambandsfunktionen är för ledningsförmågan, inom ramen för ett hemvärnsförband.
+Vi upplever idag att det finns en negativ bild av benämningen signalist, vilket bland annat påverkar möjligheterna till rekrytering – men framför allt att ”signalister” i vissa fall själva blivit utsatta som ett ”nödvändigt ont” med låg status på förbanden. Det behövs en attitydförändring i kombination med andra åtgärder, varav detta är en åtgärd – med ett budskap som sänds ut om hur viktig sambandsfunktionen är för ledningsförmågan, inom ramen för ett hemvärnsförband.
 
 För att förtydliga uppgiften för sambandspersonalen och sin roll i systemet samt tydliggöra för chefer på hemvärnsförbanden att sambandspersonal bidrar med ledningsstöd.
 
-Öka rekryteringsfaktorn till sambandsbefattningar vid kompani- och bataljonsstab. Plutons- signalist påverkas inte nämnvärt av detta då det har en annan status. Ledningssystemoperatör är dessutom en mer rättvis benämning, eftersom ledningsförmågan idag omfattar telefoni-, rakel-, radio-, krypto- och IT-system. Alla är olika ledningssystem eller samverkansmedel. Antalet materielsystem har ökat drastiskt och krävs en simultanförmåga för att lösa uppgiften. Dessutom blir det rätt nomenklatur från ledningssystemsektionen S6, ledningssystembefäl, ledningssystemoperatör.
+Öka rekryteringsfaktorn till sambandsbefattningar vid kompani- och bataljonsstab. Plutonssignalist påverkas inte nämnvärt av detta då det har en annan status. Ledningssystemoperatör är dessutom en mer rättvis benämning, eftersom ledningsförmågan idag omfattar telefoni-, rakel-, radio-, krypto- och IT-system. Alla är olika ledningssystem eller samverkansmedel. Antalet materielsystem har ökat drastiskt och krävs en simultanförmåga för att lösa uppgiften. Dessutom blir det rätt nomenklatur från ledningssystemsektionen S6, ledningssystembefäl, ledningssystemoperatör.
 
 Vi har testat att rekrytera signalister och ledningssystemoperatörer med ökat resultat när man använt den senare nomenklaturen. Vi vill därför att det officiellt ändras till det senare
 
@@ -46,7 +46,7 @@ Rikshemvärnsrådet anser att befattningsnamn eller benämningar ska vara samma 
 
 Sektion S6 och signalisterna har olika förbandstillhörighet och måste inte ligga inom samma nomenklatur. Befattningar inom S6 ligger inom Bataljonstaben och signalister ligger under Ledningsplutonen.
 
-Med införandet av ISHV (Informations System Hemvärn) som kommer att införas 2017-2018 beroende på när förbandet har sin LTÖ. I och med införandet av nya system bör befattnings- namnet signalist ses över.
+Med införandet av ISHV (Informations System Hemvärn) som kommer att införas 2017-2018 beroende på när förbandet har sin LTÖ. I och med införandet av nya system bör befattningsnamnet signalist ses över.
 
 I arbetet med KFS (Krigs Förbands Specifikation) 18 bör befattningarna Bataljonsstabsassistent och Bataljonsstabssignalist ses över. Vad avser övriga signalister inom Hemvärnet bör givetvis också befattningsnamnet ses över.
 

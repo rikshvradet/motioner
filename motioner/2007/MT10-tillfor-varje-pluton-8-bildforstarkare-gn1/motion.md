@@ -19,7 +19,7 @@ Tillför varje pluton 8 bildförstärkare GN1
 
 ## Motiv
 
-Hemvärnets möjligheter att lösa uppgifter i mörker är för nuvarande starkt begränsade. Vi har få bildförstärkare och dessa är av lite äldre modell. Nu när armén byter till bildförstärkare av modell monoVAR och monoT borde tillräckligt antal med GN1 finnas för att kunna förse varje grupp inom hemvärnet med två stycken. Detta skulle, förutom en rejäl höjning av mörkerkapaciteten på plu- tons nivå, medföra att man inom plutonen skulle kunna tillfälligt koncentrera bildförstärkarna till en grupp för att genomföra t.ex. ett spaningsuppdrag.
+Hemvärnets möjligheter att lösa uppgifter i mörker är för nuvarande starkt begränsade. Vi har få bildförstärkare och dessa är av lite äldre modell. Nu när armén byter till bildförstärkare av modell monoVAR och monoT borde tillräckligt antal med GN1 finnas för att kunna förse varje grupp inom hemvärnet med två stycken. Detta skulle, förutom en rejäl höjning av mörkerkapaciteten på plutons nivå, medföra att man inom plutonen skulle kunna tillfälligt koncentrera bildförstärkarna till en grupp för att genomföra t.ex. ett spaningsuppdrag.
 
 ## Hemvärnsrådets yttrande
 

@@ -36,4 +36,4 @@ Idag är skarpskyttesystemet i princip användbart under dygnets ljusa timmar. E
 
 ## Rikshemvärnsrådets yttrande
 
-Motionärens förslag om mörkerriktmedel till PSG är vällovligt för att öka förbandens mörker- kapacitet. Befintlig materiel Simrad, är emellertid inte tillräckligt bra då den endast ger en ytterst marginell effektökning. Således ger tillgängliga mörkerriktmedel inte tillräcklig effekt för att motivera ett införande. Rådet anser det rimligt att väcka frågan när möjlighet ges att införa tillräckligt effektiva och moderna mörkerriktmedel.
+Motionärens förslag om mörkerriktmedel till PSG är vällovligt för att öka förbandens mörkerkapacitet. Befintlig materiel Simrad, är emellertid inte tillräckligt bra då den endast ger en ytterst marginell effektökning. Således ger tillgängliga mörkerriktmedel inte tillräcklig effekt för att motivera ett införande. Rådet anser det rimligt att väcka frågan när möjlighet ges att införa tillräckligt effektiva och moderna mörkerriktmedel.

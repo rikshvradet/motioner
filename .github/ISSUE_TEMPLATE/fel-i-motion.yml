@@ -1,0 +1,27 @@
+name: Fel i en motion
+description: Fel rubrik, beslut, motionär, kategori eller text i en motion
+labels: [rättelse]
+body:
+  - type: input
+    id: motion
+    attributes:
+      label: Vilken motion?
+      description: Tingsår och beteckning, eller länken till motionen på webbplatsen
+      placeholder: "2023 MTR12, eller https://rikshvradet.github.io/motioner/..."
+    validations:
+      required: true
+  - type: textarea
+    id: fel
+    attributes:
+      label: Vad är fel, och vad borde det vara?
+      placeholder: "Beslutet står som Avslag, men enligt tingsprotokollet sid 12 blev det Bifall."
+    validations:
+      required: true
+  - type: textarea
+    id: kalla
+    attributes:
+      label: Var kommer uppgiften ifrån?
+      description: Till exempel originalet, tingsprotokollet eller egen kännedom
+  - type: markdown
+    attributes:
+      value: "Skriv inte personnummer, hemadresser eller annat känsligt här: ärenden är publika."

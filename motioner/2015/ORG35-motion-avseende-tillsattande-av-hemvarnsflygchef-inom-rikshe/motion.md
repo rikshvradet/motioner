@@ -42,7 +42,7 @@ Hemvärnsflygförbanden flyger idag ca 6000 flygtimmar per år, däribland delar
 
 ## Hemvärnsrådets yttrande
 
-BIFALL, flyggrupperna saknar någon som ställer krav på dem och någon som driver deras sak. Bara på mängden motioner de senaste tingen kan vi se att detta är något som behövs. Motionerna har i många fall behandlat rena basförnödenheter. Vi har även fått rådet att "inte väcka den björn som sover", med avseende på special regler och annat som gäller för hv- flyget. Bara detta tycker vi är en anledning att driva frågan vidare.
+BIFALL, flyggrupperna saknar någon som ställer krav på dem och någon som driver deras sak. Bara på mängden motioner de senaste tingen kan vi se att detta är något som behövs. Motionerna har i många fall behandlat rena basförnödenheter. Vi har även fått rådet att "inte väcka den björn som sover", med avseende på special regler och annat som gäller för hvflyget. Bara detta tycker vi är en anledning att driva frågan vidare.
 
 ## Rikshemvärnsrådets yttrande
 

@@ -27,7 +27,7 @@ original: original.pdf
 
 ## Förslag
 
-Jag föreslår att: Möjligheten att utöka antalet kontraktsdagar för Hv bataljonsstabs personal, förutom batal- jonsledning, utreds.
+Jag föreslår att: Möjligheten att utöka antalet kontraktsdagar för Hv bataljonsstabs personal, förutom bataljonsledning, utreds.
 
 ## Motiv
 
@@ -37,7 +37,7 @@ Detta innebär att under en tvåårs period samövar hela bataljonen endast vid 
 
 Att träffa soldaterna ute på bataljonen för ett relationsbyggande ingår i uppgifterna för personal på S1, men då vi endast har möjlighet att träffas vid ett tillfälle vart annat år blir den kontakten mycket sporadisk och bristfällig. Uppkomna personalärenden måste också lösas vid andra tid-punkter, oftast utan ersättning.
 
-Den kontrakterade tid på åtta dagar som personal på bataljonsstab innehar, förutom bataljons- ledning som har femton dagar, bör utökas till att minst likställas insatskompaniernas
+Den kontrakterade tid på åtta dagar som personal på bataljonsstab innehar, förutom bataljonsledning som har femton dagar, bör utökas till att minst likställas insatskompaniernas
 
 plutonchefer på tio dagar. Bataljonsstabens funktion är att leda bataljonen, då bör vi också få rimliga förutsättningar att samöva med bataljonen.
 

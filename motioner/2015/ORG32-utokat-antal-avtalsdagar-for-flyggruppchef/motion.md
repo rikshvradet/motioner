@@ -44,7 +44,7 @@ Blekinge Hemvärnsråd tillstyrker motionen, med motiveringen att förslagsstäl
 
 Motionären efterfrågar utökad tid för att kunna utföra sin tjänst. Hemvärnets positiva utveckling med uppdrag, materiel etc. ger i vissa fall nya möjligheter och i vissa fall merarbete.
 
-Den befattningsbeskrivning som gäller from 2014-12-04  regleras gruppchefens uppgifter. I vissa av de uppräknade uppgifterna kan ingå sådant som ska ligga på föreningstid inom FFK. I avtalet mellan FFK och FM gäller att FFK tillhandahåller den utrustning och materiel som behövs för flyguppdrag. Civila regler gäller vid flygning för FFK-personal. I ersättning för att förhyra flygplan ingår viss utrustning och t ex vård  av materiel som levere- ras av FFK.
+Den befattningsbeskrivning som gäller from 2014-12-04  regleras gruppchefens uppgifter. I vissa av de uppräknade uppgifterna kan ingå sådant som ska ligga på föreningstid inom FFK. I avtalet mellan FFK och FM gäller att FFK tillhandahåller den utrustning och materiel som behövs för flyguppdrag. Civila regler gäller vid flygning för FFK-personal. I ersättning för att förhyra flygplan ingår viss utrustning och t ex vård  av materiel som levereras av FFK.
 
 HKV har inte för avsikt att i grunden förändra Hemvärnets utbildningssystem, tvärtom är det HKV uppfattning att Hemvärnets utbildningssystem tjänar hemvärnsförbandens utveckling väl.
 
@@ -52,4 +52,4 @@ Befattningsbeskrivningen bör gås igenom om motionären anser att arbetsuppgift
 
 Generellt i Hemvärnet anses att avtalstiden inte räcker för de uppgifter vi ska utföra. I chefsrollen ligger en befattningspeng som ska täcka den tid som läggs ner på b la planering utöver avtalstid. Avtalstid och tid för befattning måste särskiljas.
 
-Rikshemvärnsrådet kommer attbeakta motionen i samband med arbete med KFS (Krigs För- bands Specifikation) 18.
+Rikshemvärnsrådet kommer attbeakta motionen i samband med arbete med KFS (Krigs Förbands Specifikation) 18.

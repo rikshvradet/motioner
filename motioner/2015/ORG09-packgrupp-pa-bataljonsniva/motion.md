@@ -24,7 +24,7 @@ Utred packgrupp på bataljonsnivå.
 
 ## Motiv
 
-Det finns stort behov inom ledningsplutonen att genomföra förberedelser för mobilisering såsom lasta och packa bataljonsstabens utrustning och dess hantering. Vid förbandsövningar har vi märkt att det åtgår mycket materialtransporter inom bataljonsstaben. Dels vid normalt läge då vi är grupperade, men även vid omgrupperingar. Detta har lösts genom att stabschefen eller BatKVM får avdela stabsmedlemmar som genomför transporterna och det är ingen bra lösning,  då ledningen av bataljonen blir lidande. För att lösa dessa normaltransporter vore det önskvärt att det i nästa KFS inarbetas en pack- grupp på bataljonsnivå. Jag tänker mig 4-5 soldater (inte bilkårister) och 1-2 pickuper som ingår som en grupp i ledningspluton. I KFS 2014 finns förvisso ett par bilkårister och en FLB 10T MT,  men ingen packgrupp. Jag vill att möjligheten och nyttan i att införa packgrupper på bataljonstabsnivå, samt dessa packgruppers organisation, sammansättning och materiel utreds.
+Det finns stort behov inom ledningsplutonen att genomföra förberedelser för mobilisering såsom lasta och packa bataljonsstabens utrustning och dess hantering. Vid förbandsövningar har vi märkt att det åtgår mycket materialtransporter inom bataljonsstaben. Dels vid normalt läge då vi är grupperade, men även vid omgrupperingar. Detta har lösts genom att stabschefen eller BatKVM får avdela stabsmedlemmar som genomför transporterna och det är ingen bra lösning,  då ledningen av bataljonen blir lidande. För att lösa dessa normaltransporter vore det önskvärt att det i nästa KFS inarbetas en packgrupp på bataljonsnivå. Jag tänker mig 4-5 soldater (inte bilkårister) och 1-2 pickuper som ingår som en grupp i ledningspluton. I KFS 2014 finns förvisso ett par bilkårister och en FLB 10T MT,  men ingen packgrupp. Jag vill att möjligheten och nyttan i att införa packgrupper på bataljonstabsnivå, samt dessa packgruppers organisation, sammansättning och materiel utreds.
 
 ## Hemvärnsrådets yttrande
 
@@ -36,7 +36,7 @@ Motionären vill med denna motion förändra Ledningsplutonen organisation till 
 
 I Försvarsmakten och även i Hemvärnet finns dock inga Bilkårister, alla är soldater med skrivet kontrakt.
 
-Rikshemvärnsrådet anser att det finns skäl för motionen. En del i nuvarande organisationsupp- byggnad följer inte riktigt med i den positiva utvecklingen av Hemvärnet. Det ställs högre krav på förbanden med införandet av skyddsobjekt.
+Rikshemvärnsrådet anser att det finns skäl för motionen. En del i nuvarande organisationsuppbyggnad följer inte riktigt med i den positiva utvecklingen av Hemvärnet. Det ställs högre krav på förbanden med införandet av skyddsobjekt.
 
 Den problematik som belyses borde dock kunna hanteras av bataljonstab och ledningspluton. Det finns 45 befattningar inom bataljonstaben och ledningsplutonen. Vid etablering av ny stabsplats måste en del av stabspersonalen följa med i en första omgång för att kunna börja verka innan avvecklingen av den befintliga stabsplatsen sker. Detta innebär att all materiel och utrustning inte måste följa med i den första transportomgången. I teorin borde ca hälften
 

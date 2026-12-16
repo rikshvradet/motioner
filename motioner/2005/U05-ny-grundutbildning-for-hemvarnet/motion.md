@@ -30,8 +30,8 @@ Grundutbildningen av soldater räcker inte till för att fylla Hemvärnets perso
 
 ## Hemvärnsrådets yttrande
 
-Motionen kommer från Skånska Dragongruppens hemvärnsting. Då Skånska Dragongruppen går upp i Södra Skånska gruppen har motionen på uppdrag av Södra Skånska Gruppens Hem- värnsting behandlats på Södra Skånska gruppens Hemvärnsråd  2005-06-12, varvid beslut fattades att tillstyrka motionen och att skicka in den till Rikshemvärnstinget.
+Motionen kommer från Skånska Dragongruppens hemvärnsting. Då Skånska Dragongruppen går upp i Södra Skånska gruppen har motionen på uppdrag av Södra Skånska Gruppens Hemvärnsting behandlats på Södra Skånska gruppens Hemvärnsråd  2005-06-12, varvid beslut fattades att tillstyrka motionen och att skicka in den till Rikshemvärnstinget.
 
 ## Rikshemvärnsrådets yttrande
 
-Personalförsörjningen av hemvärnsförbanden är en av de viktigaste faktorerna för att vid- makthålla hemvärnets förband och förmåga på lång sikt. Inom ramen för utredning ”Hem- värnet efter 2004” utarbetades alternativa utbildningsförslag till ordinarie vpl-utbildning. Aktuella förslag gavs dock ej utrymme i dåvarande FM-planeringsprocess. Efter detta har omstruktureringarna inom FM ytterligare accentuerat behovet av alternativa utbildningsfor- mer (färre vpl). Arbetet med dessa frågor har därmed återupptagits vid RIKSHV i kombinat- ion med en översyn av avtalsorganisationernas förmåga att personalförsörja enligt ställda utbildningsuppdrag.
+Personalförsörjningen av hemvärnsförbanden är en av de viktigaste faktorerna för att vidmakthålla hemvärnets förband och förmåga på lång sikt. Inom ramen för utredning ”Hemvärnet efter 2004” utarbetades alternativa utbildningsförslag till ordinarie vpl-utbildning. Aktuella förslag gavs dock ej utrymme i dåvarande FM-planeringsprocess. Efter detta har omstruktureringarna inom FM ytterligare accentuerat behovet av alternativa utbildningsformer (färre vpl). Arbetet med dessa frågor har därmed återupptagits vid RIKSHV i kombination med en översyn av avtalsorganisationernas förmåga att personalförsörja enligt ställda utbildningsuppdrag.

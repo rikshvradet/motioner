@@ -10,7 +10,7 @@ motionar: Dennis Wihlstrand
 beslut: Avslag
 beslutskedja:
   rikshemvarnsradet: AVSLAG
-  tinget: Beslut enligt rådet och utskottet, avslag med tillägget att utskottet vill trycka på sista mening- en i rådets yttrande att frågan bör vara vägledande i kommande utredningar.
+  tinget: Beslut enligt rådet och utskottet, avslag med tillägget att utskottet vill trycka på sista meningen i rådets yttrande att frågan bör vara vägledande i kommande utredningar.
   tingsprotokollet: Beslut enligt rådet och utskottet, avslag med tillägget att utskottet vill trycka på sista meningen i rådets yttrande att frågan bör vara vägledande i kommande utredningar.
 relaterade: []
 original: original.pdf
@@ -20,7 +20,7 @@ original: original.pdf
 
 ## Förslag
 
-Likställ Typinsatserna för hela försvarsmakten, så att ”typinsats 5” är samma för Försvars- makten i övrigt som för ett Hemvärnsförband
+Likställ Typinsatserna för hela försvarsmakten, så att ”typinsats 5” är samma för Försvarsmakten i övrigt som för ett Hemvärnsförband
 
 ## Motiv
 
@@ -34,8 +34,8 @@ Blekinge Hemvärnsråd bifaller motionen. Hemvärnet samverkar i större utsträ
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet uppskattar det engagemang som motionären nedlagt i frågan, men konsta- terar att den inte är en fråga som enligt rikshemvärnsrådets bedömning är ett problem för för- banden.
+Rikshemvärnsrådet uppskattar det engagemang som motionären nedlagt i frågan, men konstaterar att den inte är en fråga som enligt rikshemvärnsrådets bedömning är ett problem för förbanden.
 
-Varje krigsförbands typinsatser är unika och det finns ingen försvarsmaktsgemensam katalog eller motsvarande där typinsatserna är standardiserade. Ett arbete för att nå det motionären yrkar skulle medföra ett omfattande teoretiskt arbete som skulle kräva deltagande av hela För- svarsmakten.
+Varje krigsförbands typinsatser är unika och det finns ingen försvarsmaktsgemensam katalog eller motsvarande där typinsatserna är standardiserade. Ett arbete för att nå det motionären yrkar skulle medföra ett omfattande teoretiskt arbete som skulle kräva deltagande av hela Försvarsmakten.
 
-Rikshemvärnsrådet anser inte att detta är en fråga som har betydelse i den vardagliga verk- samheten på förbandsnivå. Dock är det en fråga som bör beaktas inför arbetet med kommande KFS 18. Där bör frågan vara vägledande när hemvärnets typinsatser behandlas.
+Rikshemvärnsrådet anser inte att detta är en fråga som har betydelse i den vardagliga verksamheten på förbandsnivå. Dock är det en fråga som bör beaktas inför arbetet med kommande KFS 18. Där bör frågan vara vägledande när hemvärnets typinsatser behandlas.

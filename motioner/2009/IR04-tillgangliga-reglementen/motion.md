@@ -24,9 +24,9 @@ original: original.pdf
 
 Allt som oftast förekommer diskussioner på förbandsgemensamma övningar om hur ett visst moment ska genomföras. Det visar sig inte sällan att olika reglementen eller användandet olika instruktörer gör att olika metoder lärs ut vid olika tillfällen. Detta gör naturligtvis att övningarna tappar flyt men det finns också säkerhetsrisker förknippade med skillnaderna. I skarpa lägen kan olika metoder kollidera vilket kan leda till missförstånd, skador eller rentutav livsfara.
 
-Det är naturligtvis omöjligt att använda samma instruktörer på landets alla övningar. En enklare åtgärd vore att upprätta ett tillgängligt bibliotek där alla gällande reglementen och handböcker finns tillgäng- liga för så många som möjligt. Övningar leds av allt från gruppchefsnivå och uppåt vilket gör att reg- lementena borde vara tillgängliga för alla befäl. För att minska riskerna för att upphovsrättsskyddade eller känsliga dokument läcker till allmänheten kan verken förslagsvis lösenordsskyddas på hemvar- net.se eller liknande.
+Det är naturligtvis omöjligt att använda samma instruktörer på landets alla övningar. En enklare åtgärd vore att upprätta ett tillgängligt bibliotek där alla gällande reglementen och handböcker finns tillgängliga för så många som möjligt. Övningar leds av allt från gruppchefsnivå och uppåt vilket gör att reglementena borde vara tillgängliga för alla befäl. För att minska riskerna för att upphovsrättsskyddade eller känsliga dokument läcker till allmänheten kan verken förslagsvis lösenordsskyddas på hemvarnet.se eller liknande.
 
-Motionärerna föreslår att Försvarets reglementen, handböcker och andra utbildningsdokument som berör Hemvärnet läggs upp i pdf-format på en gemensam portal, att dessa görs tillgängliga för hemvärnsbefäl från gruppchefs/stf nivå och uppåt; exempelvis lö- senordsskyddat på hemvarnet.se, att tillse att denna samling hela tiden hålls uppdaterad med de mest aktuella dokumenten
+Motionärerna föreslår att Försvarets reglementen, handböcker och andra utbildningsdokument som berör Hemvärnet läggs upp i pdf-format på en gemensam portal, att dessa görs tillgängliga för hemvärnsbefäl från gruppchefs/stf nivå och uppåt; exempelvis lösenordsskyddat på hemvarnet.se, att tillse att denna samling hela tiden hålls uppdaterad med de mest aktuella dokumenten
 
 samt att Bataljonsstaber upprättar ett tillgängligt fysiskt bibliotek med aktuella reglementen.
 
@@ -40,7 +40,7 @@ Hv-rådet ställer sig positivt till förslaget och insänder detta till RiksHvr
 
 ## Rikshemvärnsrådets yttrande
 
-Att styrande dokument och gällande regelverk finns tillgängliga för utbildningar och liknande är fundamentalt. HvSS kommer att styra upp vilka reglementen, eller delar av dessa, samt andra anvisningar som ska tillämpas inom Hemvärnet. Försvarsmakten studerar just nu möj- ligheterna till utvecklad kommunikation via nytt/kompletterat intranät. Projektnamnet är ”en ingång”. Målsättningarna med systemet är bl.a. åtkomst från Internet och åtkomst till Internet. I en sådan miljö som föreslås i studien är möjligheterna att tillgodose det som motionen tar upp stora. Enligt uppgift från FM HKV beräknas redan under 2010 en pilotinstallation av de- lar kunna ske. Rikshemvärnsrådet anser att om inte detta kan lösas genom ovanstående modell inom rimlig tid skall dessa behov tillgodoses på annat sätt.
+Att styrande dokument och gällande regelverk finns tillgängliga för utbildningar och liknande är fundamentalt. HvSS kommer att styra upp vilka reglementen, eller delar av dessa, samt andra anvisningar som ska tillämpas inom Hemvärnet. Försvarsmakten studerar just nu möjligheterna till utvecklad kommunikation via nytt/kompletterat intranät. Projektnamnet är ”en ingång”. Målsättningarna med systemet är bl.a. åtkomst från Internet och åtkomst till Internet. I en sådan miljö som föreslås i studien är möjligheterna att tillgodose det som motionen tar upp stora. Enligt uppgift från FM HKV beräknas redan under 2010 en pilotinstallation av delar kunna ske. Rikshemvärnsrådet anser att om inte detta kan lösas genom ovanstående modell inom rimlig tid skall dessa behov tillgodoses på annat sätt.
 
 ## Uppföljning
 

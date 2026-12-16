@@ -32,7 +32,7 @@ I 19 hemvärnsråd Nord ger medhåll i förslagsställarens motiv. I 19 hemvärn
 
 ## Rikshemvärnsrådets yttrande
 
-Motionären tar upp en positiv bild av rekryteringen av hundar till Hemvärnet. Det är framsynt att planera för hundarnas omsättning. En successionsordning för befattningar bör finnas, även för hundar. Hemvärnet har ca 22.000 befattningar varav ett antal befattningar är som hundförare. Antalet hundar i Hemvärnet är dimensionerat för de uppgifter som beskrivs i KFS (Krigs För- bands Specifikationen).
+Motionären tar upp en positiv bild av rekryteringen av hundar till Hemvärnet. Det är framsynt att planera för hundarnas omsättning. En successionsordning för befattningar bör finnas, även för hundar. Hemvärnet har ca 22.000 befattningar varav ett antal befattningar är som hundförare. Antalet hundar i Hemvärnet är dimensionerat för de uppgifter som beskrivs i KFS (Krigs Förbands Specifikationen).
 
 Att koppla en hund till en individ i PRIO är helt godkänt att göra, detta för att kunna ha med hunden på övning, insats etc. I personalreserven finns ingen koppling till vilken befattning som individen förväntas ingå, i och mede detta går det inte att tilldela ersättning för en hund i reserven.
 

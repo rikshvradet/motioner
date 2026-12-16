@@ -67,10 +67,10 @@ Viktigast först: punkterna som påverkar sökningen.
 
 ## Lansering (motioner.medinflytande.se)
 - [ ] Kontaktuppgifter på sidan "Om arkivet" (`motioner/om.md`) – helst en funktionsadress hos rådet
-- [ ] Sidan Personuppgifter (`motioner/integritet.md`): rådet godkänner texten och den rättsliga grunden,
-      fyller i kontaktadress och datum. Rikshemvärnsrådet är personuppgiftsansvarigt.
-- [ ] Besöksstatistik (PR #4, GoatCounter): rådet avgör om den ska in och om den kräver samtycke
-      (lagen om elektronisk kommunikation 9 kap. 28 §). Kommer den in: lägg till ett avsnitt på sidan Personuppgifter.
+- [ ] Sidan Personuppgifter (`motioner/integritet.md`): Försvarsmaktens dataskyddsombud bekräftar vem som är
+      personuppgiftsansvarig (Försvarsmakten eller rådet; rådet förvaltar arkivet), den rättsliga grunden (förslag: 6.1 e)
+      och att arkivet får ligga hos GitHub. Rådet fyller i kontaktadress och datum. Bekräfta att GitHub finns i
+      Data Privacy Framework (dataprivacyframework.gov).
 - [ ] Minst en ägare till i organisationen `rikshvradet`; ev. byte till företagsvillkoren när rådet tar över
 - [ ] Byt organisationens visningsnamn (nu "Motionsarkivet – Rikshemvärnstinget") till rådets när rådet tar över
 - [ ] Domänen: lägg in `motioner.medinflytande.se` under Settings → Pages → Custom domain, be DNS-ansvarig om
@@ -83,6 +83,9 @@ Viktigast först: punkterna som påverkar sökningen.
 - [ ] Lämna över `underlag/` (fullständiga protokoll med bilagor, ca 140 MB) till rådet
 
 ## Att bygga senare
+- Besöksstatistik: ingen tills vidare (beslut 2026-12-17). Statistik som körs i webbläsaren, även kakfri som GoatCounter,
+  kräver sannolikt samtycke enligt lagen om elektronisk kommunikation (9 kap. 28 §). Blir aktuellt först med
+  serverbaserad statistik, om sidan flyttar till en egen server. Se PR #4 (stängd).
 - [ ] Koppla motioner över år (`relaterade`) – samma fråga som återkommer ting efter ting
 - [ ] Taggar per motion
 - [ ] MkDocs Material når end of life 2027-05-05 – efterföljaren Zensical ska kunna läsa samma `mkdocs.yml` (ej provat)

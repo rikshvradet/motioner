@@ -5,7 +5,8 @@ Här beskriver vi vilka personuppgifter arkivet innehåller, varför, och vad du
 
 ## Vem som ansvarar
 
-Rikshemvärnsrådet är personuppgiftsansvarigt för arkivet. Du når oss på **[KONTAKTADRESS]**.
+Rikshemvärnsrådet förvaltar arkivet. Personuppgiftsansvarig är **[Försvarsmakten / Rikshemvärnsrådet – ATT BEKRÄFTA]**.
+Du når oss på **[KONTAKTADRESS]**.
 
 ## Vilka personuppgifter arkivet innehåller
 
@@ -25,14 +26,15 @@ Rikshemvärnstinget är hemvärnets högsta medinflytandeorgan. Arkivet ska gör
 som tagits upp, av vem, och vad tinget beslutade, så att frågor kan följas över tid och medinflytandet blir
 öppet och spårbart. Vem som har lagt en motion är en del av det.
 
-Den rättsliga grunden är **[berättigat intresse (artikel 6.1 f i dataskyddsförordningen) – ATT BEKRÄFTA]**:
-intresset av ett öppet och sökbart medinflytande väger enligt vår bedömning tyngre än intrånget, eftersom
-uppgifterna lämnades för att behandlas öppet på tinget.
+Den rättsliga grunden är **[uppgift av allmänt intresse (artikel 6.1 e i dataskyddsförordningen) – ATT BEKRÄFTA]**.
+Enligt hemvärnsförordningen (1997:146) utövar Rikshemvärnstinget och Rikshemvärnsrådet medinflytandet inom
+hemvärnet. Att göra tingets motioner och beslut tillgängliga är en del av den uppgiften. Uppgifterna lämnades
+för att behandlas öppet på tinget.
 
 ## Var uppgifterna finns
 
 Webbplatsen och dess källfiler ligger hos **GitHub** (GitHub Inc., ett dotterbolag till Microsoft, USA).
-GitHub omfattas av EU:s och USA:s ramverk för dataskydd (Data Privacy Framework). Allt innehåll finns också
+**[GitHub omfattas av EU:s och USA:s ramverk för dataskydd (Data Privacy Framework) – ATT BEKRÄFTA]**. Allt innehåll finns också
 öppet i repot [rikshvradet/motioner](https://github.com/rikshvradet/motioner), där vem som helst kan ladda ner det.
 
 ## Hur länge
@@ -53,10 +55,11 @@ Om du anser att vi behandlar dina uppgifter fel kan du klaga hos
 
 ## När du besöker webbplatsen
 
-- Webbplatsen använder **inga kakor** och ingen besöksstatistik.
+- Webbplatsen använder **inga kakor** och för **ingen besöksstatistik**.
 - Sökningen körs i din webbläsare. Det du söker på skickas inte någonstans.
-- Som alla webbservrar ser GitHub din IP-adress när du besöker sidan, och sparar den en tid av säkerhetsskäl.
-  Det regleras av [GitHubs integritetspolicy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+- GitHub, som driver servern, loggar din IP-adress av säkerhetsskäl när du besöker sidan. Det gör GitHub på
+  alla sådana webbplatser, och vi kan inte stänga av det eller se loggarna. Det regleras av
+  [GitHubs integritetspolicy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 - Uppgifterna om källkoden uppe till höger (antal stjärnor och kopior) hämtas från GitHub av din webbläsare.
 
 *Senast uppdaterad: [DATUM]*

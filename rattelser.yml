@@ -102,3 +102,21 @@ _kallor:
 # i den vidare handläggningen inför rikshemvärnstinget"). Står kvar i originalet.
 2025-ORG03:
   forband: 17.hvbat/Batstab
+# Rubriker skrivna med versaler i originalet. Förkortningar (IGR, PSG 90, AG-90) behålls.
+2005-MI01:
+  rubrik: Högvakt
+2007-MI02:
+  rubrik: Handläggning av Gustaf Petri-medaljer
+2023-MTR19:
+  rubrik: Återförsel av knäppetält på soldatnivå
+# Förslaget står i en ruta längre ner på sidan, som inläsningen inte fångade.
+2009-E02:
+  falt:
+    forslag: Minst 5000 kr per år vid fullgjort avtal till våra Hemvärnssoldater.
+# Motionärsfältet fick med förbandet och början på rubriken.
+2009-M15A:
+  motionar: Bengt Karlsson
+  forband: 1510 HV-insatskompani
+# Kontaktuppgifter hålls utanför motionärsfältet; e-postadressen står kvar i originalet.
+2013-O03B:
+  motionar: Joachim Fryklund, C 362 BLG

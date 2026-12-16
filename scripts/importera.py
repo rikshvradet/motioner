@@ -339,8 +339,12 @@ def _avstavning(m):
     return m[0]  # båda delarna är egna ord men sammansättningen förekommer inte: troligen ett tankstreck
 
 
+# Mallens ledtext som blivit kvar i ett ifyllt fält (2025 års propositionsmall under "Lösning").
+LEDTEXT = re.compile(r'\(Föreslå en lösning på problemet\.[^)]*\)\s*')
+
+
 def rensa_text(text):
-    return AVSTAVNING.sub(_avstavning, text.translate(LIGATURER)) if isinstance(text, str) else text
+    return AVSTAVNING.sub(_avstavning, LEDTEXT.sub('', text.translate(LIGATURER))).strip() if isinstance(text, str) else text
 
 
 MALLTEXT = re.compile(r'^\(?Förslags?ställarens/rådets nam\w*\s*', re.I)  # 2025 års mall: ledtexten följer med
@@ -381,7 +385,8 @@ def skriv_ar(ar, motioner, varningar, beslutslista, tvinga):
         if b in sett:
             varningar.append(f'{mo["fil"].name}: beteckningen {b} finns redan (dubblett?) – hoppar över'); continue
         sett.add(b)
-        f = mo['falt'] = {k: rensa_text(v) for k, v in f.items()}
+        # rattelser.yml kan rätta textavsnitt under nyckeln falt (t.ex. forslag som stod i en ruta inläsningen missade).
+        f = mo['falt'] = {k: rensa_text(v) for k, v in f.items()} | RATTELSER.get(f'{ar}-{b}', {}).get('falt', {})
         mo['rubrik'] = rensa_text(mo['rubrik'])
         rattelse = RATTELSER.get(f'{ar}-{b}', {})
         # Rubrikrutan kan ha fått med förslaget (2007, 2009): rubriken är första stycket, resten blir ingress.
@@ -418,7 +423,7 @@ def skriv_ar(ar, motioner, varningar, beslutslista, tvinga):
             'original': 'original.' + mo['typ'],
             'granska': mo.get('granska') or None,  # skäl till att motionen bör granskas för hand
         }
-        meta = {k: v for k, v in (meta | rattelse).items() if v not in (None, {})}
+        meta = {k: v for k, v in (meta | rattelse).items() if v not in (None, {}) and k != 'falt'}
         kropp = [f'# {b} – {mo["rubrik"]}'] + ([mo['notis']] if mo.get('notis') else []) + ([ingress] if ingress else []) + [x for k, rub in RUBRIKER.items() if f.get(k) for x in (f'## {rub}', f[k])]
         if upp:
             kropp += ['## Uppföljning', (f'Arbetsläge {upp["arbetslage"]} %' if 'arbetslage' in upp else upp['text'])

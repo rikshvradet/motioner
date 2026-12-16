@@ -12,6 +12,9 @@ eller Word) ligger längst upp på sidan.
 
 Texten är automatiskt utläst ur originalen. Skiljer de sig åt är det **originalet som gäller**.
 
+De äldre blanketterna, före 2017, hade ofta inga fält för datum och förband. Därför saknas de uppgifterna
+på många av de äldre motionerna.
+
 Tingets beslut kommer i första hand från tingets beslutslista eller tingsprotokoll, och i andra hand från
 motionen själv. *Besvarad* betyder att tinget ansåg frågan besvarad av Rikshemvärnsrådets yttrande.
 

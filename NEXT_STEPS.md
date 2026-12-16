@@ -48,17 +48,18 @@ Viktigast först: punkterna som påverkar sökningen.
       Orden hittas inte av sökningen. Rättas i inläsningen (`rensa_text`); ett tankstreck som "utbildning- digital" lämnas,
       eftersom båda delarna är egna ord men sammansättningen inte förekommer i arkivet.
 - [x] **Teckenfel** i 7 motioner 2023–2025: "Ɵ" för "ti", "ﬁ"-ligaturer och punktsymbolen U+F0B7. Rätta i inläsningen.
-- [ ] **Taggsidan "Kategorier och beslut"** blandar kategorier, beslut och gamla kategorinamn (Ersättning/Ersättningar,
-      Administration, Information och rekrytering). Städa taggarna, eller ersätt sidan med en tabell med år och filter.
-- [ ] **Länkförhandsvisning**: sätt `site_description` och `site_url` i `mkdocs.yml` (blir tom i Slack/mejl annars)
-- [ ] **Startsidan**: "1161" → "1 161", märk 2021 som ofullständigt i tabellen, källa för 2025 års beslut
-- [ ] **Sidfoten**: kontaktlänk och "Om arkivet" i stället för bara "Made with Material for MkDocs"
+- [x] **Taggsidan "Kategorier och beslut"** blandar kategorier, beslut och gamla kategorinamn (Ersättning/Ersättningar,
+      Administration, Information och rekrytering). Gamla namn visas nu vid kategorin ("Ekonomi (ursprungligen Ersättningar)").
+- [x] **Länkförhandsvisning**: sätt `site_description` och `site_url` i `mkdocs.yml` (blir tom i Slack/mejl annars)
+- [x] **Startsidan**: "1161" → "1 161", märk 2021 som ofullständigt i tabellen, källa för 2025 års beslut
+- [x] **Sidfoten**: kontaktlänk och "Om arkivet" i stället för bara "Made with Material for MkDocs"
 - [ ] Logga och flikikon (rådets logga kräver rådets tillåtelse)
-- [ ] Rubriker att rätta för hand i `rattelser.yml`: 6 i versaler, 2 kortare än 6 tecken; 7 motioner saknar avsnittet *Förslag*
-      (2025-EK04, 2025-MTR09, 2007-E02, 2007-P01, 2009-M15A, 2009-E02, 2019-ORG08B)
-- [ ] 2013: e-postadress i motionärsfältet (resten av fältet hålls fritt från kontaktuppgifter)
-- [ ] "Om arkivet": nämn att äldre blanketter (före 2017) ofta saknar datum och förband
-- [ ] Skydda `main` och kräv pull request med granskning när fler får skrivrätt
+- [x] Rubriker att rätta för hand i `rattelser.yml`: 6 i versaler, 2 kortare än 6 tecken; 7 motioner saknar avsnittet *Förslag*
+      (2025-EK04, 2025-MTR09, 2007-E02, 2007-P01, 2009-M15A, 2009-E02, 2019-ORG08B). Förkortningar (IGR, PSG 90, AG-90) behållna;
+      M15A, ORG08B och MTR09 har tomt förslagsfält i originalet; 2009-E02 fick förslaget via `falt` i rattelser.yml.
+- [x] 2013: e-postadress i motionärsfältet (resten av fältet hålls fritt från kontaktuppgifter)
+- [x] "Om arkivet": nämn att äldre blanketter (före 2017) ofta saknar datum och förband
+- [x] Skydda `main`: PR och grönt bygge krävs, även för administratörer (2026-12-16). Kräv godkännande när fler får skrivrätt.
 
 ## Lansering (motioner.medinflytande.se)
 - [ ] Kontaktuppgifter på sidan "Om arkivet" (`motioner/om.md`) – helst en funktionsadress hos rådet
@@ -66,6 +67,7 @@ Viktigast först: punkterna som påverkar sökningen.
 - [ ] Domänen: lägg in `motioner.medinflytande.se` under Settings → Pages → Custom domain, be DNS-ansvarig om
       CNAME `motioner` → `rikshvradet.github.io`, slå sedan på *Enforce HTTPS*
 - [ ] Ta bort `noindex: true` i `mkdocs.yml` så att sökmotorer hittar sidan
+- [ ] Byt `site_url` i `mkdocs.yml` till `https://motioner.medinflytande.se/`
 - [ ] Länk från rådets sida "Motioner & protokoll"
 - [ ] Lämna över `underlag/` (fullständiga protokoll med bilagor, ca 140 MB) till rådet
 

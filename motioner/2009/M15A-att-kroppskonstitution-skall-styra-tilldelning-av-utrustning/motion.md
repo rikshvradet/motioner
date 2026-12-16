@@ -6,7 +6,8 @@ typ: motion
 rubrik: Att kroppskonstitution skall styra tilldelning av utrustning och inte bara befattning
 kategori: Materiel
 taggar: []
-motionar: Bengt Karlsson 1510 HV-insatskompani Tilldelning av utrustning utifrån personliga förutsättningar Motion
+motionar: Bengt Karlsson
+forband: 1510 HV-insatskompani
 beslut: Besvarad
 beslutskedja:
   rikshemvarnsradet: Att motionen därmed skall anses vara besvarad

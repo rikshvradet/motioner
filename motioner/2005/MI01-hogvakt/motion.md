@@ -3,7 +3,7 @@ id: 2005-MI01
 ar: 2005
 beteckning: MI01
 typ: motion
-rubrik: HÖGVAKT
+rubrik: Högvakt
 kategori: Medinflytande
 taggar: []
 motionar: Dalarnas Militärdistriktsgruppting 2005
@@ -18,7 +18,7 @@ relaterade: []
 original: original.pdf
 ---
 
-# MI01 – HÖGVAKT
+# MI01 – Högvakt
 
 ## Förslag
 

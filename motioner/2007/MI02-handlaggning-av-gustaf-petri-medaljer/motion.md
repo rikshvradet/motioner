@@ -3,7 +3,7 @@ id: 2007-MI02
 ar: 2007
 beteckning: MI02
 typ: motion
-rubrik: HANDLÄGGNING AV GUSTAF-PETRIMEDALJER
+rubrik: Handläggning av Gustaf Petri-medaljer
 kategori: Medinflytande
 taggar: []
 motionar: Jerry Borg, Kalmar-Kronobergsgruppen
@@ -14,7 +14,7 @@ relaterade: []
 original: original.pdf
 ---
 
-# MI02 – HANDLÄGGNING AV GUSTAF-PETRIMEDALJER
+# MI02 – Handläggning av Gustaf Petri-medaljer
 
 ## Förslag
 

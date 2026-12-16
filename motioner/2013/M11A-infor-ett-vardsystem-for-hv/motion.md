@@ -29,7 +29,7 @@ Det är väldigt tidskrävande och oekonomiskt att genomföra GT enligt nu gäll
 
 Ex en kikare som finns i ett Hvförråd blir inte trasig när den ligger på hyllan. Om den går sönder så lämnas den in enligt de bestämmelser som då finns på FUS/motsv. Idag skickas den på GT med jämna mellanrum trots att den kanske inte ens lämnat hyllan sedan förra GT.
 
-Ett vårdsystem för ”materiel sällan i bruk” kan innebära att GT-intervallerna förlängs. Under perioder- na vårdas mtrl av brukarna med stöd av materielvårdsscheman. Detta sparar in den tid som idag läggs på att årligen förbereda, lasta, skicka, återfå, och packa upp.
+Ett vårdsystem för ”materiel sällan i bruk” kan innebära att GT-intervallerna förlängs. Under perioderna vårdas mtrl av brukarna med stöd av materielvårdsscheman. Detta sparar in den tid som idag läggs på att årligen förbereda, lasta, skicka, återfå, och packa upp.
 
 Med ett nytt system har vi mer tid över för annat och en ökad tillgänglighet på materielen.
 

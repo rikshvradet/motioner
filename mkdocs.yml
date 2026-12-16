@@ -1,4 +1,10 @@
 site_name: Motioner till Rikshemvärnstinget
+site_description: >-
+  Sökbart arkiv över motioner och propositioner till Rikshemvärnstinget sedan 2005, med tingets beslut och originalhandlingar.
+site_url: https://rikshvradet.github.io/motioner/  # byts mot https://motioner.medinflytande.se/ vid lanseringen
+repo_url: https://github.com/rikshvradet/motioner
+repo_name: rikshvradet/motioner
+edit_uri: ''  # ingen "redigera"-knapp: motion.md skrivs av inläsningen, rättelser görs i rattelser.yml
 docs_dir: motioner
 site_dir: site
 use_directory_urls: false  # länkar till original.pdf bredvid motion.md fungerar då rakt av

@@ -70,6 +70,7 @@ fattas motionsfiler – leta upp dem.
 
 **Finns tingets beslut bara i Excel** (som 2025): `.venv/bin/python scripts/las_excel.py beslut 2025 "<fil>.xlsx" EK02=EK02A` ger
 `tingsbeslut/<år>.yml`; avvikande beteckningar mappas med `GAMMAL=NY`. Läs sedan in året med `--tvinga`.
+Lägg också Excel-filen som `motioner/<år>/sammanstallning-beslut.xlsx`, så länkas den från start- och årssidan.
 
 **Saknas motionerna helt** men tinget har en förteckning (beteckning, rubrik, beslut, råd – som 2011 bilaga 5)
 kan året läggas in som förteckning, utan motionstext. Hittas motionerna senare läses de in som vanligt med

@@ -27,8 +27,6 @@ För hemvärnssoldater finns flera typer av uppgifter som tar mindre tid i anspr
 
 ## Lösning
 
-(Föreslå en lösning på problemet. Lämna om möjligt förslag på eventuella riktlinjer för genomförandet samt eventuella alternativa lösningar.)
-
 Det bör utredas hur ersättning eller anställningsform kan utformas för tjänstgöring kortare tid än 6 timmar.
 
 ## Rikshemvärnstingets yttrande

@@ -8,7 +8,15 @@ from mkdocs.plugins import event_priority
 from mkdocs.structure.files import File
 
 MOTIONER = {}  # id -> (src_uri, meta)
-NOTISER = Path(__file__).parent.parent / 'arsnotiser.yml'  # luckor i underlaget, visas på årssidan
+ROT = Path(__file__).parent.parent
+NOTISER = ROT / 'arsnotiser.yml'  # luckor i underlaget, visas på årssidan
+# Äldre kategorinamn (kategorier.yml, "historisk") visas vid kategorin i stället för som egna taggar.
+HISTORISKA = {n for v in yaml.safe_load((ROT / 'kategorier.yml').read_text(encoding='utf-8')).values()
+              for n in v.get('historisk', [])}
+# Tingets beslutsunderlag per år, om filen finns i motioner/<år>/: (fil, kort namn, lång text).
+BESLUTSFILER = [('tingsprotokoll.pdf', 'Tingsprotokoll', 'Tingsprotokollet (PDF)'),
+                ('sammanstallning-beslut.pdf', 'Sammanställning', 'Tingets sammanställning av beslut (PDF)'),
+                ('sammanstallning-beslut.xlsx', 'Sammanställning (Excel)', 'Tingets sammanställning av beslut (Excel)')]
 # Årssidorna och taggsidan innehåller alla rubriker och skulle annars ge dubbla träffar i sökningen.
 UTAN_SOK = '---\nsearch:\n  exclude: true\n---\n\n'
 BESLUT_ORDNING = ['Bifall', 'Avslag', 'Besvarad', 'Överlämnad', None]
@@ -53,6 +61,14 @@ def sammanfattning(motioner):
     return ', '.join(f'{beslut_text(b)} {c[b]}' for b in BESLUT_ORDNING if c[b])
 
 
+def antal(n):
+    return f'{n:,}'.replace(',', '\u00a0')  # 1 161 med hårt mellanslag
+
+
+def notiser():
+    return yaml.safe_load(NOTISER.read_text(encoding='utf-8')) or {}
+
+
 def cell(text):
     return str(text or '').replace('|', '\\|').replace('\n', ' ')
 
@@ -61,12 +77,11 @@ def arssida(ar, docs_dir):
     rader = sorted(((uri, m) for uri, m in MOTIONER.values() if m['ar'] == ar), key=lambda x: x[1]['beteckning'])
     ut = [UTAN_SOK + f'# Rikshemvärnstinget {ar}', '',
           f'{len(rader)} motioner och propositioner. {sammanfattning([m for _, m in rader])}.', '']
-    if notis := (yaml.safe_load(NOTISER.read_text(encoding='utf-8')) or {}).get(ar):
+    if notis := notiser().get(ar):
         ut += ['!!! warning "Luckor i underlaget"', f'    {notis}', '']
-    if (Path(docs_dir) / str(ar) / 'sammanstallning-beslut.pdf').exists():
-        ut += ['[Tingets sammanställning av beslut (PDF)](sammanstallning-beslut.pdf)', '']
-    if (Path(docs_dir) / str(ar) / 'tingsprotokoll.pdf').exists():
-        ut += ['[Tingsprotokollet (PDF)](tingsprotokoll.pdf)', '']
+    for fil, _, text in BESLUTSFILER:
+        if (Path(docs_dir) / str(ar) / fil).exists():
+            ut += [f'[{text}]({fil})', '']
     per_kategori = collections.defaultdict(list)
     for uri, m in rader:
         per_kategori[m.get('kategori') or 'Okänd kategori'].append((uri, m))
@@ -82,14 +97,14 @@ def arssida(ar, docs_dir):
 def startsida(ar_lista, docs_dir):
     alla = [m for _, m in MOTIONER.values()]
     ut = ['# Motioner till Rikshemvärnstinget', '',
-          f'Arkiv med {len(alla)} motioner och propositioner. Sök med rutan uppe till höger, '
+          f'Arkiv med {antal(len(alla))} motioner och propositioner. Sök med rutan uppe till höger, '
           'eller bläddra per tingsår och per [kategori och beslut](taggar.md).', '',
           '| Tingsår | Antal | Beslut | Tingets beslut |', '|---|---|---|---|']
     for a in ar_lista:
         m = [x for x in alla if x['ar'] == a]
-        pdf = ', '.join(f'[{namn}]({a}/{fil})' for fil, namn in (('tingsprotokoll.pdf', 'Tingsprotokoll'),
-                        ('sammanstallning-beslut.pdf', 'Sammanställning')) if (Path(docs_dir) / str(a) / fil).exists())
-        ut.append(f'| [{a}]({a}/index.md) | {len(m)} | {sammanfattning(m)} | {pdf} |')
+        filer = ', '.join(f'[{namn}]({a}/{fil})' for fil, namn, _ in BESLUTSFILER if (Path(docs_dir) / str(a) / fil).exists())
+        ofullst = ' [*(ofullständigt)*]({}/index.md)'.format(a) if a in notiser() else ''
+        ut.append(f'| [{a}]({a}/index.md) | {antal(len(m))}{ofullst} | {sammanfattning(m)} | {filer} |')
     return '\n'.join(ut) + '\n'
 
 
@@ -98,7 +113,9 @@ def on_page_markdown(markdown, page, config, files):
     meta = page.meta
     if not meta.get('id'):
         return markdown
-    page.meta['tags'] = [t for t in (meta.get('kategori'), beslut_text(meta.get('beslut')), *meta.get('taggar', [])) if t]
+    historisk = [t for t in meta.get('taggar', []) if t in HISTORISKA]
+    page.meta['tags'] = [t for t in (meta.get('kategori'), beslut_text(meta.get('beslut')), *meta.get('taggar', []))
+                         if t and t not in HISTORISKA]
     har = posixpath.dirname(page.file.src_uri)
     kedja = meta.get('beslutskedja', {})
     namn = {'hemvarnsradet': 'Hemvärnsrådet', 'rikshemvarnsradet': 'Rikshemvärnsrådet', 'utskottet': 'Utskottet',
@@ -108,7 +125,7 @@ def on_page_markdown(markdown, page, config, files):
     info = [
         ('Tingsår', f'[{meta["ar"]}]({posixpath.relpath(f"{meta["ar"]}/index.md", har)})'),
         ('Typ', 'Proposition' if meta.get('typ') == 'proposition' else None),
-        ('Kategori', meta.get('kategori')),
+        ('Kategori', meta.get('kategori', '') + ''.join(f' (ursprungligen {h})' for h in historisk)),
         ('Beslut', beslut_text(meta.get('beslut'))),
         ('Motionär', meta.get('motionar')),
         ('Förband/råd', meta.get('forband')),

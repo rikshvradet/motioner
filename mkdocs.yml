@@ -39,6 +39,7 @@ hooks:
 not_in_nav: |
   /*/*/motion.md
   /sok.md
+  /integritet.md
 
 extra_javascript:
   - sok.js  # Enter i sökrutan visar alla träffar (scripts/sok.js)

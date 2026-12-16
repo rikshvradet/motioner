@@ -38,4 +38,4 @@ I 19 hemvärnsråd tar den som sin motion och ger Bifall.
 
 ## Rikshemvärnsrådets yttrande
 
-Försvarsmakten har i uppgift att genomföra sin verksamhet på ett rättsäkert sätt i enlighet med lagar och förordningar. Ersättning för förlorad arbetsförtjänst skall baseras på sjukpenning- grundande inkomst (SGI). Uträkningen av vad som ingår i SGI är förvaltningsmässigt lika för alla löntagare. Försvarsmakten kan inte ha ett eget system, baserat på annan beräkningsgrund. Detta riskerar att bli rättsosäkert och föremål för godtycke. Ett kompensationssystem är generellt och tar hänsyn till de flesta, men kan inte ta hänsyn till alla.
+Försvarsmakten har i uppgift att genomföra sin verksamhet på ett rättsäkert sätt i enlighet med lagar och förordningar. Ersättning för förlorad arbetsförtjänst skall baseras på sjukpenninggrundande inkomst (SGI). Uträkningen av vad som ingår i SGI är förvaltningsmässigt lika för alla löntagare. Försvarsmakten kan inte ha ett eget system, baserat på annan beräkningsgrund. Detta riskerar att bli rättsosäkert och föremål för godtycke. Ett kompensationssystem är generellt och tar hänsyn till de flesta, men kan inte ta hänsyn till alla.

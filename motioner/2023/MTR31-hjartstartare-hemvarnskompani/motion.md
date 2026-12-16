@@ -49,4 +49,4 @@ En viktig del i kompaniets sjukvårdsarsenal. Hv rådet eniga med motionären
 
 ## Rikshemvärnsrådets yttrande
 
-MoƟonären tar upp en vikƟg fråga som handlar om at snabbt kunna rädda liv. Det pågår en översyn av försvarsmedicinskförmåga inom hemvärnet, i deta arbete övervägs at införa hjärtstatare på kompaninivå. Rikshemvärnsrådet vill at frågan lyŌs in i det kommande arbetet.
+Motionären tar upp en viktig fråga som handlar om at snabbt kunna rädda liv. Det pågår en översyn av försvarsmedicinskförmåga inom hemvärnet, i deta arbete övervägs at införa hjärtstatare på kompaninivå. Rikshemvärnsrådet vill at frågan lyŌs in i det kommande arbetet.

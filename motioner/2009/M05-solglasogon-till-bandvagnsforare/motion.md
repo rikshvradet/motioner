@@ -10,7 +10,7 @@ motionar: Ulla Sydberg. Insatsplutonen Lapplandsjägargruppen
 beslut: Bifall
 beslutskedja:
   rikshemvarnsradet: Avslag
-  tinget: enligt utskottet, bifall. Materiel enligt motionen påförs utrust- ningslistan för bandvagnar i nuvarande materielplan i en omfattning och takt som motsvarar de ekonomiska förutsättningarna.
+  tinget: enligt utskottet, bifall. Materiel enligt motionen påförs utrustningslistan för bandvagnar i nuvarande materielplan i en omfattning och takt som motsvarar de ekonomiska förutsättningarna.
   tingsprotokollet: 'Utskottets yttrande: bifalles med kommentar Beslut:B utskott'
 uppfoljning:
   redovisad: Rikshemvärnstinget 2011, bilaga 4
@@ -26,7 +26,7 @@ Utrusta insatskompaniernas bandvagnsförare med UV-skydande solglasögon.
 
 ## Motiv
 
-Miljöer med starkt solljus är den ända kända faktorn som påskyndar utveckling av grå- starr. Det är därför av största vikt att bandvagnsförare kan förses med solglasögon som skyddar och även är försedda med skydd mot ljusinsläpp från sidorna. Vi som bland annat kör i fjäll- miljö är extra utsatta eftersom solen reflekteras mot snön.
+Miljöer med starkt solljus är den ända kända faktorn som påskyndar utveckling av gråstarr. Det är därför av största vikt att bandvagnsförare kan förses med solglasögon som skyddar och även är försedda med skydd mot ljusinsläpp från sidorna. Vi som bland annat kör i fjällmiljö är extra utsatta eftersom solen reflekteras mot snön.
 
 Hvrådets (yttrande och beslut :
 
@@ -34,7 +34,7 @@ Hemvärnsrådet bifaller mottionen vid rådsmöte. 2009-05-05.
 
 ## Rikshemvärnsrådets yttrande
 
-Det är riktigt som motionären framför i sin motion att snöblindhet kan drabba personal som finns i subarktisk miljö. Rikshemvärnsrådet anser att det är viktigt att hemvärnssoldaterna har rätt utrustning i förhållande till de klimatförhållanden som gäller, men anser också att proble- met fått för stor dimension då solglasögon bedöms finnas i allas ägo inom de områden som nämns.
+Det är riktigt som motionären framför i sin motion att snöblindhet kan drabba personal som finns i subarktisk miljö. Rikshemvärnsrådet anser att det är viktigt att hemvärnssoldaterna har rätt utrustning i förhållande till de klimatförhållanden som gäller, men anser också att problemet fått för stor dimension då solglasögon bedöms finnas i allas ägo inom de områden som nämns.
 
 ## Uppföljning
 

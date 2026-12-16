@@ -22,7 +22,7 @@ original: original.pdf
 
 ## Bakgrund
 
-Hemvärnet har från grundandet 1940 fram till första hälften av 1990-talet haft yttranderätt vid tillsät- tande av personal till Hemvärns- och frivilligavdelningar. Syftet har varit att hemvärns- och frivillig- personal skall ha möjlighet att påverka tillsättningar.
+Hemvärnet har från grundandet 1940 fram till första hälften av 1990-talet haft yttranderätt vid tillsättande av personal till Hemvärns- och frivilligavdelningar. Syftet har varit att hemvärns- och frivilligpersonal skall ha möjlighet att påverka tillsättningar.
 
 Efter FB 00 har FM ensam, och utan möjlighet för de frivilliga att påverka, tillsatt personal vid MD- grupperna.
 

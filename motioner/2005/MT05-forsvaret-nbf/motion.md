@@ -34,4 +34,4 @@ Motionen kommer från Skånska Dragongruppens hemvärnsting. Då Skånska Dragon
 
 ## Rikshemvärnsrådets yttrande
 
-Hemvärnsinsatskompaniledningar är sedan organisationsår 06 behovssatta med det Tetraba- serade Rakelsystemet i syfte att kunna kommunicera med ”blåljusmyndigheter”. Behov/önskemål att förse övriga förband (hemvärnsbataljoner- kompanier) kan inte priorite- ras medhänsyn till nuvarande tillgängliga medel för materiell förnyelse.
+Hemvärnsinsatskompaniledningar är sedan organisationsår 06 behovssatta med det Tetraba- serade Rakelsystemet i syfte att kunna kommunicera med ”blåljusmyndigheter”. Behov/önskemål att förse övriga förband (hemvärnsbataljoner- kompanier) kan inte prioriteras medhänsyn till nuvarande tillgängliga medel för materiell förnyelse.

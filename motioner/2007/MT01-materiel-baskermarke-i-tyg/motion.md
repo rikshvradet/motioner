@@ -21,10 +21,10 @@ Införande av ett baskermärke i tyg
 
 ## Motiv
 
-Motionen föreslår att ersätta baskermärket i metall med ett märke i tyg med motivet att me- tallmärket fastnar och lossnar i olika rörelser.
+Motionen föreslår att ersätta baskermärket i metall med ett märke i tyg med motivet att metallmärket fastnar och lossnar i olika rörelser.
 
 ## Hemvärnsrådets yttrande
 
-Huruvida baskermärken i tyg redan finns för andra förband har inte Dalarnas hemvärnsting eller råd inte forskat i. Att ett tygmärke förmodligen är mer praktiskt framförallt under fältför- hållande ifrågasätts därför inte.
+Huruvida baskermärken i tyg redan finns för andra förband har inte Dalarnas hemvärnsting eller råd inte forskat i. Att ett tygmärke förmodligen är mer praktiskt framförallt under fältförhållande ifrågasätts därför inte.
 
 Dalarnas hemvärnsting 2007 och Dalarnas hemvärnsförtroenderåd tillstyrker motionen och överlämnar den härmed till Rikshemvärnsråd och ting för vidare handläggning.

@@ -32,10 +32,10 @@ Enligt KFS 14 ska stab och trosstroppen ha några pansarskott 86. Om krigsförba
 
 ## Hemvärnsrådets yttrande
 
-I 19 hemvärnsråd Nord anser att denna motion visar på behov att överse organisationsklossar- na samt utrustningslistorna på hemvärnsförbanden. Därför kommer denna motion att sändas vidare till rikshemvärnstinget.
+I 19 hemvärnsråd Nord anser att denna motion visar på behov att överse organisationsklossarna samt utrustningslistorna på hemvärnsförbanden. Därför kommer denna motion att sändas vidare till rikshemvärnstinget.
 
 I 19 hemvärnsråd nord bifaller motionen.
 
 ## Rikshemvärnsrådets yttrande
 
-Rådet anser liksom motionären att närskyddet av staben i ett hemvärnskompani är nödvän- digt. Rådet anser vidare att om ksp58 ska införas i stab-och trosstroppen måste vapnen an- skaffas och särskild befattningshavare utbildas och organiseras. Särskild ksp-skytt i stab- och trosstropp finns inte behovssatt i organisationen f.n. Ksp- utbildad personal finns i skytteplutonerna. Delar av, eller hel skyttepluton, bör kunna samgrupperas med kompanistaben för att utgöra ett effektivt närskydd. Rådet anser därför att samgrupperingstanken är den mest framgångsrika lösningen för att skydda stabsfunktionerna.
+Rådet anser liksom motionären att närskyddet av staben i ett hemvärnskompani är nödvändigt. Rådet anser vidare att om ksp58 ska införas i stab-och trosstroppen måste vapnen anskaffas och särskild befattningshavare utbildas och organiseras. Särskild ksp-skytt i stab- och trosstropp finns inte behovssatt i organisationen f.n. Ksp- utbildad personal finns i skytteplutonerna. Delar av, eller hel skyttepluton, bör kunna samgrupperas med kompanistaben för att utgöra ett effektivt närskydd. Rådet anser därför att samgrupperingstanken är den mest framgångsrika lösningen för att skydda stabsfunktionerna.

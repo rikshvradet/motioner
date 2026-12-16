@@ -38,7 +38,7 @@ En annan faktor som kommer påverka Hemvärnet framöver är att tillväxt i ant
 
 samhällsanknuten ersättning som reflekterar arbetsmarknadens värdering av individens insats, är i mina ögon viktigt. Detta är också avgörande för att i framtiden rekrytera mer tekniskt utbildad personal.
 
-En ny beräkningsmetod för premie bör utgå ifrån följande punkter:  Korrelation mellan kompetens och ersättning  En tydlig förankring i samhället  Ett positivt incitament att engagera sig
+En ny beräkningsmetod för premie bör utgå ifrån följande punkter: • Korrelation mellan kompetens och ersättning • En tydlig förankring i samhället • Ett positivt incitament att engagera sig
 
 Ett likartat system finns tex. i Schweiz, och har vissa underliggande likheter med indelningsverket.
 

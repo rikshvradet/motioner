@@ -33,4 +33,4 @@ För att utöka förmågan i Hemvärnet så rekommenderar Hemvärnsrådet att pl
 
 ## Rikshemvärnsrådets yttrande
 
-Hemvärnet kommer i närƟd at Ɵlldelas nyt skarpskytegevär som ersäter Psg90.
+Hemvärnet kommer i närtid at tilldelas nyt skarpskytegevär som ersäter Psg90.

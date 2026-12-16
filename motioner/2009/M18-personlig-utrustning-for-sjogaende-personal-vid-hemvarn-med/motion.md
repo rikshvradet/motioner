@@ -10,7 +10,7 @@ motionar: Kompanistämma 43. hvkomp Östgöta hemvärn, genom kompch Jan Sandber
 beslut: Bifall
 beslutskedja:
   rikshemvarnsradet: Avslag
-  tinget: enligt utskottet, bifall. Utskottets kommentar, främst säkerhetsaspekterna avgör att hemvärnets sjögående personal skall ha den för sjötjänsten speciellt utvecklade utrustningen och därmed tillföras sjöstridsuni- form m/93 och sjöstridskänga 93 i den takt och omfattning som de ekonomiska ramarna med- ger.
+  tinget: enligt utskottet, bifall. Utskottets kommentar, främst säkerhetsaspekterna avgör att hemvärnets sjögående personal skall ha den för sjötjänsten speciellt utvecklade utrustningen och därmed tillföras sjöstridsuniform m/93 och sjöstridskänga 93 i den takt och omfattning som de ekonomiska ramarna medger.
   tingsprotokollet: 'Utskottets yttrande: B med kommentar Beslut: enl utskott'
 uppfoljning:
   redovisad: Rikshemvärnstinget 2011, bilaga 4
@@ -22,7 +22,7 @@ original: original.pdf
 
 ## Förslag
 
-Sjögående personal som är placerad på båtar/fartyg inom hemvärnet bör ha likvärdig person- lig skydds- och säkerhetsutrustning som anställda och värnpliktiga.
+Sjögående personal som är placerad på båtar/fartyg inom hemvärnet bör ha likvärdig personlig skydds- och säkerhetsutrustning som anställda och värnpliktiga.
 
 Personalen bör utrustas med sjöstridsdräkt, varvid sjöstridskänga tillförs i ett första steg.
 
@@ -34,7 +34,7 @@ All personal som är mönstrad ombord Försvarsmaktens fartyg och båtar skall h
 
 Östgöta Hemvärnsråds yttrande och beslut:
 
-Östgöta Hemvärnsråd bifaller motionen. Ur säkerhetsaspekt anser rådet det vara mycket vik- tigt att även Hemvärnets sjögående personal utrustas med den bästa tillgängliga säkerhets- och skyddsutrustning FM kan uppbringa. Detta för att ingen ska tvivla över att den personliga säkerheten alltid sätts främst inom Hemvärnets verksamhet.
+Östgöta Hemvärnsråd bifaller motionen. Ur säkerhetsaspekt anser rådet det vara mycket viktigt att även Hemvärnets sjögående personal utrustas med den bästa tillgängliga säkerhets- och skyddsutrustning FM kan uppbringa. Detta för att ingen ska tvivla över att den personliga säkerheten alltid sätts främst inom Hemvärnets verksamhet.
 
 Hemvärnsrådet uttalar också angelägenheten av att Sjöstridsdräkten tillförs nämnda förband skyndsamt och utan tidsutdräkt.
 

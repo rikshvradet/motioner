@@ -20,7 +20,7 @@ original: original.pdf
 
 ## Förslag
 
-Ändra bestämmelserna i HvH 2010 angående beslutsnivå för utdelning av bronsme- dalj till att gälla för bataljonsråd.
+Ändra bestämmelserna i HvH 2010 angående beslutsnivå för utdelning av bronsmedalj till att gälla för bataljonsråd.
 
 ## Motiv
 
@@ -28,10 +28,10 @@ Hemvärnsråd hanterar ofta flera bataljoners medaljförslag och där processen 
 
 ## Hemvärnsrådets yttrande
 
-Förslaget utarbetat av Sörmlands hemvärns- råd.
+Förslaget utarbetat av Sörmlands hemvärnsråd.
 
 ## Rikshemvärnsrådets yttrande
 
-Hemvärnets utmärkelser som finns till vårt medinflytandes förfogande har vid ett flertal till- fällen varit föremål för översyn. Nu gällande anvisningar togs fram så sent som 2009 och in- nebar att utmärkelsesystemet genomarbetades helt. Nuvarande anvisningar är baserade på ett omfattande arbete och bygger på erfarenheter från tidigare tillämpning.
+Hemvärnets utmärkelser som finns till vårt medinflytandes förfogande har vid ett flertal tillfällen varit föremål för översyn. Nu gällande anvisningar togs fram så sent som 2009 och innebar att utmärkelsesystemet genomarbetades helt. Nuvarande anvisningar är baserade på ett omfattande arbete och bygger på erfarenheter från tidigare tillämpning.
 
 Rikshemvärnsrådet anser därför att beslutsnivån idag är tillfyllest och nuvarande anvisningar skapar goda förutsättningar till att vårda utmärkelsernas status samt att bidra till att likformiga bedömningar ligger till grund för nomineringar och beslut.

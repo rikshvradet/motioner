@@ -19,11 +19,11 @@ Hemvärnet skall tillföras den utrustning (säkerhetsskåp) som krävs för att
 
 ## Motiv
 
-För att underlätta bl.a personaladministration bör försvarsmakten kunna tillhandahålla ett säkerhets- skåp för hemvärnsbefäl som sköter dessa uppgifter. Alla hemvärnsbefäl har inte nära till hemvärnsex- peditionen och det skulle underlätta mycket om berört befäl kunde förvara hemliga handlingar i hem- met och därmed även arbeta med administration i hemmet.
+För att underlätta bl.a personaladministration bör försvarsmakten kunna tillhandahålla ett säkerhetsskåp för hemvärnsbefäl som sköter dessa uppgifter. Alla hemvärnsbefäl har inte nära till hemvärnsexpeditionen och det skulle underlätta mycket om berört befäl kunde förvara hemliga handlingar i hemmet och därmed även arbeta med administration i hemmet.
 
 ## Hemvärnsrådets yttrande
 
-Hv-rådet tror inte att anskaffande av särskilda säkerhetsskåp är en praktisk och ekonomiskt möjlig väg att lösa frågan om förvaring av hemliga handlingar i bostaden. Däremot bör RIKSHV undersöka alter- nativa möjligheter till förvaring av hemliga handlingar under begränsad tid. Det kan exempelvis vara enklare och mindre säkerhetsväskor eller boxar som kan skruvas eller låsas fast. Sådana finns att in- köpa för en kostnad om cirka 200 kronor.
+Hv-rådet tror inte att anskaffande av särskilda säkerhetsskåp är en praktisk och ekonomiskt möjlig väg att lösa frågan om förvaring av hemliga handlingar i bostaden. Däremot bör RIKSHV undersöka alternativa möjligheter till förvaring av hemliga handlingar under begränsad tid. Det kan exempelvis vara enklare och mindre säkerhetsväskor eller boxar som kan skruvas eller låsas fast. Sådana finns att in- köpa för en kostnad om cirka 200 kronor.
 
 Hvtinget beslutade
 

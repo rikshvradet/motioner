@@ -27,7 +27,7 @@ Jag föreslår att bataljonstabens Stri/CBRN-befäl ska ”döpas om” till Und
 
 - S3 skall hantera egna förband/förmågor och S2 ansvarar för motståndaren/hotbilden. För mig är det uppenbart att CBRN är en del av hotbilden, oavsett om det handlar om en motståndare med ”CBRN-förmåga” eller t ex ROTA-objekt som kan påverka oss, t ex i anslutning till ett skyddsobjekt. Analogt med det så tillhör våra hundar självklart ”egna förband” och därför bör bataljonens hundtjänstbefäl tillhöra S3.
 
-- I övriga förband inom Försvarsmakten verkar ansvaret för CBRN ligga på S2. Här re- fererar jag bl a till nya FAL och jämför olika befattningshavares anropssignaler vid Bataljonstab resp Hv-bataljonstab
+- I övriga förband inom Försvarsmakten verkar ansvaret för CBRN ligga på S2. Här refererar jag bl a till nya FAL och jämför olika befattningshavares anropssignaler vid Bataljonstab resp Hv-bataljonstab
 
 - Det enda som skrivs i KFS14 angående CBRN står under rubriken ”Underrättelser”
 
@@ -41,6 +41,6 @@ Bifalles!
 
 Rikshemvärnsrådet uppskattar att motionären visar på att nya uppgifter för förbanden kan kräva omvärdering av bataljonsstabers indelning.
 
-I nu liggande KFS, som är en avvägd bedömning av de behov som finns hos krigsförbanden, har behovet bedömts på annat sätt. Inför nästa omarbetning av KFS efter kommande försvars- beslut kommer ny värdering av bataljonsstabens samtliga befattningar att genomföras. Då kan nya behov utifrån nya krigsuppgifter beaktas.
+I nu liggande KFS, som är en avvägd bedömning av de behov som finns hos krigsförbanden, har behovet bedömts på annat sätt. Inför nästa omarbetning av KFS efter kommande försvarsbeslut kommer ny värdering av bataljonsstabens samtliga befattningar att genomföras. Då kan nya behov utifrån nya krigsuppgifter beaktas.
 
 Rikshemvärnsrådet vill dock påtala att varje stabschef äger indela sin stab så att nödvändiga uppgifter löses. Detta kan exempelvis regleras i stående stabsorder.

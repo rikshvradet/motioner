@@ -6,7 +6,7 @@ Varje motion blir motioner/<år>/<beteckning>-<rubrik>/ med motion.md (metadata 
 och originalfilen. En fil vars namn innehåller "sammanställning" läses som tingets
 beslutslista och används för fältet `beslut`.
 """
-import re, shutil, subprocess, sys, unicodedata, zipfile
+import collections, functools, re, shutil, subprocess, sys, unicodedata, zipfile
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -319,6 +319,30 @@ def utan_telefon(text):
     return ut + ')' * (ut.count('(') - ut.count(')'))  # "(KompC Jan Ågren 08/502 639 02)" -> "(KompC Jan Ågren)"
 
 
+# Typsnittsrester ur PDF/Word: Calibris "ti"-ligatur blir "Ɵ", Symbol-typsnittets punkt blir U+F0B7.
+LIGATURER = str.maketrans({'Ɵ': 'ti', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬀ': 'ff', 'ﬃ': 'ffi', 'ﬄ': 'ffl', '': '•'})
+# Avstavning vid radbrytning som blivit "hemvär- net". Inte "bataljon- och kompanistab".
+AVSTAVNING = re.compile(r'\b([a-zåäö]{2,})- (?!(?:och|eller|samt|resp|respektive|som|till|men)\b)([a-zåäö]{2,})')
+
+
+@functools.cache
+def ordforrad():
+    """Alla ord i arkivets motioner, för att skilja avstavning ("innevå- nare") från tankstreck ("utbildning- digital")."""
+    return collections.Counter(w.lower() for f in (ROT / 'motioner').glob('*/*/motion.md')
+                               for w in re.findall(r'[A-Za-zÅÄÖåäö]+', f.read_text(encoding='utf-8')))
+
+
+def _avstavning(m):
+    ord_ = ordforrad()
+    if ord_[m[1] + m[2]] or not (ord_[m[1]] > 1 and ord_[m[2]] > 1):
+        return m[1] + m[2]
+    return m[0]  # båda delarna är egna ord men sammansättningen förekommer inte: troligen ett tankstreck
+
+
+def rensa_text(text):
+    return AVSTAVNING.sub(_avstavning, text.translate(LIGATURER)) if isinstance(text, str) else text
+
+
 MALLTEXT = re.compile(r'^\(?Förslags?ställarens/rådets nam\w*\s*', re.I)  # 2025 års mall: ledtexten följer med
 FORBANDSLIKT = re.compile(r'råd\b|komp|bat\b|bataljon|grupp|plut|NSG', re.I)
 
@@ -357,6 +381,8 @@ def skriv_ar(ar, motioner, varningar, beslutslista, tvinga):
         if b in sett:
             varningar.append(f'{mo["fil"].name}: beteckningen {b} finns redan (dubblett?) – hoppar över'); continue
         sett.add(b)
+        f = mo['falt'] = {k: rensa_text(v) for k, v in f.items()}
+        mo['rubrik'] = rensa_text(mo['rubrik'])
         rattelse = RATTELSER.get(f'{ar}-{b}', {})
         # Rubrikrutan kan ha fått med förslaget (2007, 2009): rubriken är första stycket, resten blir ingress.
         mo['rubrik'], _, ingress = (s.strip() for s in mo['rubrik'].partition('\n\n'))

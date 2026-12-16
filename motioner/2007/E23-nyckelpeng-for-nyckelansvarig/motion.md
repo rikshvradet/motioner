@@ -19,7 +19,7 @@ Någon form av ekonomisk ersättning till de nyckelansvariga inom förbanden.
 
 ## Motiv
 
-Ansvaret för nyckelförvaring åläggs några specifika personer inom förbanden, dessa personer måste vara anträffbara för ut- och inlämning av vapenlåsnycklar. Detta är ytter- ligare en pålaga utöver vad tjänsten kräver, varpå detta måste primeras på något sätt.
+Ansvaret för nyckelförvaring åläggs några specifika personer inom förbanden, dessa personer måste vara anträffbara för ut- och inlämning av vapenlåsnycklar. Detta är ytterligare en pålaga utöver vad tjänsten kräver, varpå detta måste primeras på något sätt.
 
 ## Hemvärnsrådets yttrande
 

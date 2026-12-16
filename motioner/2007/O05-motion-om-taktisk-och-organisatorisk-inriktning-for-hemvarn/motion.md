@@ -32,7 +32,7 @@ Ett antal av skärgårdskompanierna har nu övat efter Bassäks anvisningar de s
 
 - Lättare för förbandschefer att veta vad skärgårdsbataljonerna kan användas till.
 
-Med anledning av ovanstående hemställer kompanirådet vid 22. skärgårdshemvärnskompa- niet att bataljonsrådet bifaller följande motion till gruppråd att föra vidare till RiksHvting 2007.
+Med anledning av ovanstående hemställer kompanirådet vid 22. skärgårdshemvärnskompaniet att bataljonsrådet bifaller följande motion till gruppråd att föra vidare till RiksHvting 2007.
 
 Handen den 21 mars 2007
 

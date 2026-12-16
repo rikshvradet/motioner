@@ -32,6 +32,6 @@ Motionen tillstyrks och skickas till Rikshemvärnstinget.
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet anser att axelprydnaden fyller en viktig funktion genom att den märker ut musikkompetens och att den därför bör behållas. Däremot har kvalitet och tillgång på denna varit mycket varierande och Rikshemvärnsrådet anser att kvaliteten och tillgången borde för- bättras. Ett ramavtal har saknats för denna materiel men är under framtagande.
+Rikshemvärnsrådet anser att axelprydnaden fyller en viktig funktion genom att den märker ut musikkompetens och att den därför bör behållas. Däremot har kvalitet och tillgång på denna varit mycket varierande och Rikshemvärnsrådet anser att kvaliteten och tillgången borde förbättras. Ett ramavtal har saknats för denna materiel men är under framtagande.
 
 Axelprydnadens tendens att fastna i instrumentet vid upp- och nedtag är sannolikt kopplat till den enskilde musikerns personliga skicklighet i detta moment.

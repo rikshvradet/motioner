@@ -9,6 +9,8 @@ from mkdocs.structure.files import File
 
 MOTIONER = {}  # id -> (src_uri, meta)
 NOTISER = Path(__file__).parent.parent / 'arsnotiser.yml'  # luckor i underlaget, visas på årssidan
+# Årssidorna och taggsidan innehåller alla rubriker och skulle annars ge dubbla träffar i sökningen.
+UTAN_SOK = '---\nsearch:\n  exclude: true\n---\n\n'
 BESLUT_ORDNING = ['Bifall', 'Avslag', 'Besvarad', 'Överlämnad', None]
 
 
@@ -38,12 +40,12 @@ def on_files(files, config):
     files.append(File.generated(config, 'index.md', content=startsida(ar_lista, config['docs_dir'])))
     files.append(File.generated(config, 'sok.md', content='# Sökresultat\n\n<div id="sok-traffar"></div>\n'))
     files.append(File.generated(config, 'sok.js', abs_src_path=str(Path(__file__).with_name('sok.js'))))
-    files.append(File.generated(config, 'taggar.md', content='# Kategorier och beslut\n\n<!-- material/tags -->\n'))
+    files.append(File.generated(config, 'taggar.md', content=UTAN_SOK + '# Kategorier och beslut\n\n<!-- material/tags -->\n'))
     return files
 
 
 def beslut_text(b):
-    return b or 'Ej beslutad'
+    return b or 'Beslut saknas'  # tinget beslutade, men beslutet finns inte i arkivet
 
 
 def sammanfattning(motioner):
@@ -57,7 +59,7 @@ def cell(text):
 
 def arssida(ar, docs_dir):
     rader = sorted(((uri, m) for uri, m in MOTIONER.values() if m['ar'] == ar), key=lambda x: x[1]['beteckning'])
-    ut = [f'# Rikshemvärnstinget {ar}', '',
+    ut = [UTAN_SOK + f'# Rikshemvärnstinget {ar}', '',
           f'{len(rader)} motioner och propositioner. {sammanfattning([m for _, m in rader])}.', '']
     if notis := (yaml.safe_load(NOTISER.read_text(encoding='utf-8')) or {}).get(ar):
         ut += ['!!! warning "Luckor i underlaget"', f'    {notis}', '']
@@ -121,4 +123,5 @@ def on_page_markdown(markdown, page, config, files):
     if kedja:
         rader += ['', '??? note "Beslutskedja"', ''] + [f'    - **{namn.get(k, k)}:** {cell(v)}' for k, v in kedja.items()]
     rubrik, _, resten = markdown.partition('\n')
+    rubrik = rubrik.rstrip(' .') + f' ({meta["ar"]})'  # samma beteckning finns flera år; syns i sökträffar och på taggsidan
     return '\n'.join([rubrik, '', *rader, '', resten])

@@ -19,10 +19,10 @@ Vid deltagande i hemvärnsövningar skall ersättningen utgöra full täckning a
 
 ## Motiv
 
-Hemvärnsövningarna genomföres allt mer som längre sammanhängande övningar ”hem- värnsveckor”: Under dessa deltar bataljons- och kompaniledningar från måndag, plutonled- ning från onsdag, gruppchefer från torsdag och hemvärnslarm utlöses på fredag morgon som inledning på slutövningen under fredag – söndag.
+Hemvärnsövningarna genomföres allt mer som längre sammanhängande övningar ”hemvärnsveckor”: Under dessa deltar bataljons- och kompaniledningar från måndag, plutonledning från onsdag, gruppchefer från torsdag och hemvärnslarm utlöses på fredag morgon som inledning på slutövningen under fredag – söndag.
 
-En förutsättning för att kunna genomföra dessa övningar på ett meningsfullt sätt är att så många som möjligt har möjlighet att delta. Ett lönebortfall som kompenseras utifrån den sjuk- ersättningsgrundade inkomsten gör att privatekonomiska skäl gör deltagande omöjligt för åtskilliga hemvärnsmän.
+En förutsättning för att kunna genomföra dessa övningar på ett meningsfullt sätt är att så många som möjligt har möjlighet att delta. Ett lönebortfall som kompenseras utifrån den sjukersättningsgrundade inkomsten gör att privatekonomiska skäl gör deltagande omöjligt för åtskilliga hemvärnsmän.
 
 ## Hemvärnsrådets yttrande
 
-Bifalles, rådet anser att ersättningsformen i sig (dag- penning) är otidsenlig och bör ersättas med en ersättningsform som speglar dagens situation.
+Bifalles, rådet anser att ersättningsformen i sig (dagpenning) är otidsenlig och bör ersättas med en ersättningsform som speglar dagens situation.

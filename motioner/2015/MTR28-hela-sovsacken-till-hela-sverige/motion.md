@@ -24,7 +24,7 @@ Alla bataljoner i Hemvärnet tilldelas sovsäcksystemets båda säckar.
 
 ## Motiv
 
-Det är kallt även i södra Sverige. Hela sovsäcksystemet till hela landet skapar bättre funge- rande soldater. Stridvärdet ökar på soldaterna. En minskad värmesignatur uppstår, då valet kan bli att inte elda i kamin. Soldater som sover i ouppvärmda kvarter klarar bättre av att hålla värmen. Hela sovsäcksystemet är anpassat för den stridsmiljö Hemvärnet verkar i idag.
+Det är kallt även i södra Sverige. Hela sovsäcksystemet till hela landet skapar bättre fungerande soldater. Stridvärdet ökar på soldaterna. En minskad värmesignatur uppstår, då valet kan bli att inte elda i kamin. Soldater som sover i ouppvärmda kvarter klarar bättre av att hålla värmen. Hela sovsäcksystemet är anpassat för den stridsmiljö Hemvärnet verkar i idag.
 
 ## Hemvärnsrådets yttrande
 

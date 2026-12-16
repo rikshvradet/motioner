@@ -19,7 +19,7 @@ Motionären med stöd av övriga insatsplutonchefer Västerbotten föreslår att
 
 ## Motiv
 
-Instruktören har i första hand bäst möjlighet att utbilda vid eget förband, tas arvodesmöjligheten bort kan vi få tappat intresse från instruktör att utbilda vid eget förband samt att instruktör kan förlora viktig kompetens pga minimerade utbildningsuppdrag. En arvoderad instruktör bör känna större ansvar att prestera bra övning åt uppdragsgivaren. Större trygghet för förbandschef i säkerställande av instruktör till övningar vid möjlighet till arvode- ring. Arvodet är även en liten ”morot” för genomförd instruktörsutbildning och vidareutveckling av instruktören. Det kan skapa svårigheter vi nyrekrytering av Hv instruktörer vi ett allt för ”låst” beslut i arvodesfrågan.
+Instruktören har i första hand bäst möjlighet att utbilda vid eget förband, tas arvodesmöjligheten bort kan vi få tappat intresse från instruktör att utbilda vid eget förband samt att instruktör kan förlora viktig kompetens pga minimerade utbildningsuppdrag. En arvoderad instruktör bör känna större ansvar att prestera bra övning åt uppdragsgivaren. Större trygghet för förbandschef i säkerställande av instruktör till övningar vid möjlighet till arvodering. Arvodet är även en liten ”morot” för genomförd instruktörsutbildning och vidareutveckling av instruktören. Det kan skapa svårigheter vi nyrekrytering av Hv instruktörer vi ett allt för ”låst” beslut i arvodesfrågan.
 
 ## Hemvärnsrådets yttrande
 

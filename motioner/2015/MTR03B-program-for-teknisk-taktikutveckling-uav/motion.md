@@ -33,4 +33,4 @@ Bifall
 
 ## Rikshemvärnsrådets yttrande
 
-Rådet kan inte se några hinder för att Försvarsmakten studerar UAV i form av examensar- beten. I praktiken finns idag inget hinder att skapa ett examensarbete tillsammans med HvSS. Det bör emellertid vara en Försvarsmaktsangelägenhet och myndighetsuppgift att utöva mentorskap för dessa studier för att sedan implementera resultaten även i Hemvärnets verksamhet.
+Rådet kan inte se några hinder för att Försvarsmakten studerar UAV i form av examensarbeten. I praktiken finns idag inget hinder att skapa ett examensarbete tillsammans med HvSS. Det bör emellertid vara en Försvarsmaktsangelägenhet och myndighetsuppgift att utöva mentorskap för dessa studier för att sedan implementera resultaten även i Hemvärnets verksamhet.

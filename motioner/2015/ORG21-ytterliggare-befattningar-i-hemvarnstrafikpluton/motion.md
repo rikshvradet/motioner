@@ -42,6 +42,6 @@ I nu gällande KFS regleras samtliga förbandsenheters bemanning samt avtalstid.
 
 Under hösten 2015 kommer TrängR som har funktionsansvar att leda ett arbete med att göra en översyn av organisation, materiel och utbildning. Motionsställarens förslag kommer att beaktas i det arbetet.
 
-Hemvärnet består av ca 22.000 befattningar, om det ska tillföras nya befattningar i de befint- liga förbandsklossarna måste dessa flyttas från annan enhet.
+Hemvärnet består av ca 22.000 befattningar, om det ska tillföras nya befattningar i de befintliga förbandsklossarna måste dessa flyttas från annan enhet.
 
 Rikshemvärnsrådet kommer att beakta motionen i samband med arbetet med KFS 18.

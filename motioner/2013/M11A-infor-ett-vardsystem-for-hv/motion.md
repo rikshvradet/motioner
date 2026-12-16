@@ -21,11 +21,11 @@ original: original.pdf
 
 ## Förslag
 
-Utveckla nuvarande vårdsystem (ifrån materielinstruktioner fm (MVIF)) till ett nytt system som be- nämns exempelvis ”materiel sällan i bruk”.
+Utveckla nuvarande vårdsystem (ifrån materielinstruktioner fm (MVIF)) till ett nytt system som benämns exempelvis ”materiel sällan i bruk”.
 
 ## Motiv
 
-Det är väldigt tidskrävande och oekonomiskt att genomföra GT enligt nu gällande rutiner/MVIF på den mtrl vi använder. Utlandsstyrkan och Hemvärnet har samma vårdintervaller på sin mtrl. Detta är inte rimligt. Det vårdas mer i förråden än det används och det är stor tid som går åt för att flytta mate- riel från förråd till serviceförråd för GT.
+Det är väldigt tidskrävande och oekonomiskt att genomföra GT enligt nu gällande rutiner/MVIF på den mtrl vi använder. Utlandsstyrkan och Hemvärnet har samma vårdintervaller på sin mtrl. Detta är inte rimligt. Det vårdas mer i förråden än det används och det är stor tid som går åt för att flytta materiel från förråd till serviceförråd för GT.
 
 Ex en kikare som finns i ett Hvförråd blir inte trasig när den ligger på hyllan. Om den går sönder så lämnas den in enligt de bestämmelser som då finns på FUS/motsv. Idag skickas den på GT med jämna mellanrum trots att den kanske inte ens lämnat hyllan sedan förra GT.
 
@@ -35,7 +35,7 @@ Med ett nytt system har vi mer tid över för annat och en ökad tillgänglighet
 
 ## Hemvärnsrådets yttrande
 
-Blekinge Hemvärnsråd bifaller motionen. När Hemvärnet lämnar in sin mtrl till GT, blir förbanden ”av” med sin mtrl. Detta innebär att förban- den har gått ner i beredskap. Med externa utförare kan en GT ta flera månader innan mtrl är åter till förbandet. Med förslaget nedgår beredskapen mer sällan. Med ett utbytessystem skulle problemen ytterligare kunna begränsas.
+Blekinge Hemvärnsråd bifaller motionen. När Hemvärnet lämnar in sin mtrl till GT, blir förbanden ”av” med sin mtrl. Detta innebär att förbanden har gått ner i beredskap. Med externa utförare kan en GT ta flera månader innan mtrl är åter till förbandet. Med förslaget nedgår beredskapen mer sällan. Med ett utbytessystem skulle problemen ytterligare kunna begränsas.
 
 ## Rikshemvärnsrådets yttrande
 

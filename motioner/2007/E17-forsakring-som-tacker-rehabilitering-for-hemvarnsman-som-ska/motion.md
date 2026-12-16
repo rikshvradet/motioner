@@ -19,7 +19,7 @@ Att Rikshemvärnscentrum tecknar försäkring som täcker arbetsgivarens kostnad
 
 ## Motiv
 
-Undvika ”badwill” mellan arbetsgivare och Hemvärnssoldat vid rehabilitering vid skada un- der Hemvärnstjänstgöring.
+Undvika ”badwill” mellan arbetsgivare och Hemvärnssoldat vid rehabilitering vid skada under Hemvärnstjänstgöring.
 
 ## Hemvärnsrådets yttrande
 

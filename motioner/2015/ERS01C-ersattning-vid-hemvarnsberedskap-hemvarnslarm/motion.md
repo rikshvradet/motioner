@@ -24,7 +24,7 @@ original: original.pdf
 
 ## Förslag
 
-Rikshemvärnsrådet skall jobba för att klargöra och informera om vilken ersättning som hemvärns- soldater erhåller vid insats i samband med Hemvärnsberedskap och Hemvärnslarm samt arbeta för att ersättning är/blir skälig.
+Rikshemvärnsrådet skall jobba för att klargöra och informera om vilken ersättning som hemvärnssoldater erhåller vid insats i samband med Hemvärnsberedskap och Hemvärnslarm samt arbeta för att ersättning är/blir skälig.
 
 ## Motiv
 

@@ -10,7 +10,7 @@ motionar: Lt. Rickard Eklund. C11.komp/611 HvBat I19
 beslut: Avslag
 beslutskedja:
   rikshemvarnsradet: Att motionen därmed skall anses vara besvarad.
-  tinget: enligt rådet och utskottet, besvarad. Utskottets kommentar, vi konstaterar att materieluppfyllnaden varierar stort över landet. Bris- ter i inrapportering från utbildningsgrupper samt en undermålig logistisk kedja gör att utskot- tet riktar hård kritik mot de chefer som ej lyckats fullgöra sina uppgifter att om utrusta sin personal med den utlovade materielen. Utskottet hemställer till rikshemvärnstinget att upp- mana berörda chefer att snarast tillse att problemet blir löst.
+  tinget: enligt rådet och utskottet, besvarad. Utskottets kommentar, vi konstaterar att materieluppfyllnaden varierar stort över landet. Bris- ter i inrapportering från utbildningsgrupper samt en undermålig logistisk kedja gör att utskottet riktar hård kritik mot de chefer som ej lyckats fullgöra sina uppgifter att om utrusta sin personal med den utlovade materielen. Utskottet hemställer till rikshemvärnstinget att uppmana berörda chefer att snarast tillse att problemet blir löst.
   tingsprotokollet: 'Utskottets yttrande A med kommentar Beslut: Enl utskott'
 uppfoljning:
   redovisad: Rikshemvärnstinget 2011, bilaga 4
@@ -72,9 +72,9 @@ Vi förordar därför denna motion.
 
 Tillförseln av bärsystem 2000 är beordrad till all hemvärnspersonal, men har fördröjts på grund av besparingar och oväntat högt slitage på befintlig utrustning. Rikshemvärnsavdel- ningen följer ständigt upp tillförseln av personlig materiel och ser lika allvarligt på bristerna som Rikshemvärnsrådet och förslagsställaren.
 
-Tillförseln av personlig utrustning har påbörjats och fortsätter. I vissa delar av landet har den enskilde soldaten fått all utrustning. Det måste uppmärksammas att där det påbörjats utdel- ning av bärsystem 2000 så har inte alla soldater tagit ut sin utrustning och har då givetvis inte den nya utrustningen. Utbildningsgrupperna har inte heller rapporterat in när Hv- insatsförbanden fått sin utrustning och därmed har utdelning till övriga hemvärnet inte påbör- jats.
+Tillförseln av personlig utrustning har påbörjats och fortsätter. I vissa delar av landet har den enskilde soldaten fått all utrustning. Det måste uppmärksammas att där det påbörjats utdelning av bärsystem 2000 så har inte alla soldater tagit ut sin utrustning och har då givetvis inte den nya utrustningen. Utbildningsgrupperna har inte heller rapporterat in när Hv- insatsförbanden fått sin utrustning och därmed har utdelning till övriga hemvärnet inte påbörjats.
 
-I Tidningen Hemvärnet nr 2, 2009 har en noggrann rapport gjorts angående tillförseln av per- sonlig utrustning. Här framgår till exempel att närmast alla insatssoldater utrustats samt att
+I Tidningen Hemvärnet nr 2, 2009 har en noggrann rapport gjorts angående tillförseln av personlig utrustning. Här framgår till exempel att närmast alla insatssoldater utrustats samt att
 
 även 20-30 timmarsförbanden till övervägande del påbörjat sin omutrustning. Det läge som redovisades i tidningen gällde första kvartalet 2009 och borde nu, ett halvår senare, vara ännu närmare sin lösning.
 

@@ -23,7 +23,7 @@ original: original.pdf
 
 ## Förslag
 
-Att man tillför snöskotrar till båtpluton, MC-ordonnans samtinsats/underättelse- kompani.
+Att man tillför snöskotrar till båtpluton, MC-ordonnans samtinsats/underättelsekompani.
 
 ## Motiv
 

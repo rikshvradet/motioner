@@ -27,7 +27,7 @@ original: original.pdf
 
 ## Förslag
 
-Jag föreslår att: Möjligheten att utöka antalet kontraktsdagar för Hv bataljonsstabs personal, förutom batal- jonsledning, utreds.
+Jag föreslår att: Möjligheten att utöka antalet kontraktsdagar för Hv bataljonsstabs personal, förutom bataljonsledning, utreds.
 
 ## Motiv
 

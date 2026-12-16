@@ -26,7 +26,7 @@ Att höja nuvarande nivå på instruktörsarvodet
 
 ## Motiv
 
-Det blir allt svårare att få yrkesofficerare att ställa upp som instruktörer till hemvärns- förbanden därför att ersättningen är för låg. Samtidigt ställer FM och Livgardesgruppen allt större krav på hemvärnsförbanden som kräver vi genomför mer avancerade övningar, ex stridsskjutningar i plutons storlek eller stridsskjut- ningar med förflyttningsrörelser som en ingående del. Dessa övningar får inte hemvärnets egna instruktörer/skjutledare genomföra enl utbsäkbestämmelser, bla utgivna av Livgardes- gruppen, utan det krävs att de leds av en yrkesofficer. Efter att ha pratat med ett antal YO kan vi konstatera att ingen höjning av instruktörsarvodet har gjorts på 15-20 år. Att erhålla 130 kr/tim för att arbeta på helger är inte konkurrenskraftigt längre, dvs att erhålla en ersättning som idag motsvarar en vanlig grundlön för att arbeta dag- tid på en vardag. VI YRKAR DÄRFÖR ATT INSTRUKTÖRSARVODET HÖJS, MINST MED DET DUBBLA! Förutom en höjning av instruktörsarvodet behövs också ett nivåindelat arvodessystem. Att våra egna instruktörer och även funktionärer (kockar, chaufförer motsv) erhåller samma ar- vode som en YO som planlägger och leder en plutonstridsskjutning, är heller inte rätt.
+Det blir allt svårare att få yrkesofficerare att ställa upp som instruktörer till hemvärnsförbanden därför att ersättningen är för låg. Samtidigt ställer FM och Livgardesgruppen allt större krav på hemvärnsförbanden som kräver vi genomför mer avancerade övningar, ex stridsskjutningar i plutons storlek eller stridsskjutningar med förflyttningsrörelser som en ingående del. Dessa övningar får inte hemvärnets egna instruktörer/skjutledare genomföra enl utbsäkbestämmelser, bla utgivna av Livgardes- gruppen, utan det krävs att de leds av en yrkesofficer. Efter att ha pratat med ett antal YO kan vi konstatera att ingen höjning av instruktörsarvodet har gjorts på 15-20 år. Att erhålla 130 kr/tim för att arbeta på helger är inte konkurrenskraftigt längre, dvs att erhålla en ersättning som idag motsvarar en vanlig grundlön för att arbeta dagtid på en vardag. VI YRKAR DÄRFÖR ATT INSTRUKTÖRSARVODET HÖJS, MINST MED DET DUBBLA! Förutom en höjning av instruktörsarvodet behövs också ett nivåindelat arvodessystem. Att våra egna instruktörer och även funktionärer (kockar, chaufförer motsv) erhåller samma arvode som en YO som planlägger och leder en plutonstridsskjutning, är heller inte rätt.
 
 Arvoden skall återspegla svårighetsgraden, eget ansvar och egen utbildning/certifiering. Det behövs därför ett ersättningssystem som medger att vi kan betala ut olika arvoden beroende på typ av uppdrag.
 
@@ -36,7 +36,7 @@ Motion om instruktörsarvodets höjning
 
 I  motionen framförs att det är svårt att rekrytera yrkesofficerare pga den låga ersättningen. Det framförs även att vissa övningar endast får genomföras under ledning av yrkesofficerare.
 
-Den nuvarande ersättningen är 130 kronor per timme och motionärerna föreslår att ersättning- en höjs till minst det dubbla. Höjning av instruktörsarvodet har inte skett på många år (15?).
+Den nuvarande ersättningen är 130 kronor per timme och motionärerna föreslår att ersättningen höjs till minst det dubbla. Höjning av instruktörsarvodet har inte skett på många år (15?).
 
 Vidare föreslås att ersättningarna indelas i tre nivåer utifrån svårighetsgrad och att 130 kronor ska vara den lägsta nivån.
 
@@ -60,4 +60,4 @@ Inom ramen för denna översyn kommer bl a organisation, befattningar, personalf
 
 Ett flertal motioner anses kunna hänvisas till detta arbete och utgöra viktig kontrollfunktion vid aktuell utvärdering.
 
-Rikshemvärnsrådet föreslår att motionen överlämnas till FörbE Pers Vill för handläggning. En höj- ning av instruktörsarvodet för frivilliginstruktör (130:-) överlämnas till FörbE FRIV för handlägg- ning. Övriga prioriterade befattningar för ersättningsöversyn från ting 2003 ( ungdomsledare, stf gruppchef och maskinbefäl) överlämnas till RIKSHV att ingå i utvärdering av ”Hemvärnet efter 2004”och HvUP arbetet.
+Rikshemvärnsrådet föreslår att motionen överlämnas till FörbE Pers Vill för handläggning. En höjning av instruktörsarvodet för frivilliginstruktör (130:-) överlämnas till FörbE FRIV för handläggning. Övriga prioriterade befattningar för ersättningsöversyn från ting 2003 ( ungdomsledare, stf gruppchef och maskinbefäl) överlämnas till RIKSHV att ingå i utvärdering av ”Hemvärnet efter 2004”och HvUP arbetet.

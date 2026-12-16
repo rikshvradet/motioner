@@ -33,4 +33,4 @@ Men med tilläggsyrkandet att fotogenlamporna, kvarstannar i organisationen som 
 
 ## Rikshemvärnsrådets yttrande
 
-MoƟonären lyŌer en vikƟg säkerhetsfråga. Då resultatet av den pågående översynen av nyt förläggningssystem kan ligga långt fram i Ɵden så anser Rikshemvärnsrådet at Försvarsmakten ska ta deta i beaktande.
+Motionären lyŌer en viktig säkerhetsfråga. Då resultatet av den pågående översynen av nyt förläggningssystem kan ligga långt fram i tiden så anser Rikshemvärnsrådet at Försvarsmakten ska ta deta i beaktande.

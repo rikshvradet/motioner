@@ -25,7 +25,7 @@ I framtiden skall de frivilliga försvarsorganisationerna få ett utökat ansvar
 
 Detta är utomordentligt bra!
 
-För närvarande skall man vara medlem i den frivilliga försvarsorganisation som arrangerar utbildning- en för att kunna genomföra densamma. Det vill säga, skall en hemvärnssoldat genomföra komplette- ringsutbildning i t ex bandvagnskörning och den arrangeras av Bilkåren, så måste hemvärnsmannen bli medlem i Bilkåren för att kunna genomföra utbildningen!
+För närvarande skall man vara medlem i den frivilliga försvarsorganisation som arrangerar utbildningen för att kunna genomföra densamma. Det vill säga, skall en hemvärnssoldat genomföra kompletteringsutbildning i t ex bandvagnskörning och den arrangeras av Bilkåren, så måste hemvärnsmannen bli medlem i Bilkåren för att kunna genomföra utbildningen!
 
 Detta är naturligtvis helt fel!
 
@@ -33,7 +33,7 @@ Om FM ger Bilkåren i uppgift att hålla nämnda kurs och en hemvärnssoldat beh
 
 ## Motiv
 
-Det skapas här en situation där hemvärnssoldaten inte har föreningsfrihet utan tvingas in i en förening(Bilkåren). Konsekvensen med ett sådant avtal blir att Hemvärnet/Försvarsmakten tvingar hemvärnssoldaten att tillhöra och betala medlemsavgift i en organisation man inte valt själv att till- höra. Notera att Hemvärnet inte är en förening med krav på medlemskap. Man placeras i ett krigsförband efter ansökan, utbildning och avtalsskrivning.
+Det skapas här en situation där hemvärnssoldaten inte har föreningsfrihet utan tvingas in i en förening(Bilkåren). Konsekvensen med ett sådant avtal blir att Hemvärnet/Försvarsmakten tvingar hemvärnssoldaten att tillhöra och betala medlemsavgift i en organisation man inte valt själv att tillhöra. Notera att Hemvärnet inte är en förening med krav på medlemskap. Man placeras i ett krigsförband efter ansökan, utbildning och avtalsskrivning.
 
 Livgardesgruppens Hemvärnsråds yttrande och beslut:
 
@@ -41,9 +41,9 @@ Yttrande: Hemvärnsrådet instämmer helt i förslagsskrivarens förslag och mot
 
 ## Rikshemvärnsrådets yttrande
 
-Motionen bygger dessvärre på ett missförstånd. Det finns två personalkategorier i hemvärnet: de med militärgrundutbildning (vpl) alternativt GSU-hemvärn på tre månader, (hemvärnsmän) och de som tillhör en frivilligorganisation och gått TFU-G eller motsvarande utbildning, (avtalspersonal). Dessa båda kategorier soldater benämns gemensamt - hemvärnsoldater. För avtalspersonal är medlemskap i en frivilligorga- nisation ett krav för att få en befattning i Hemvärnet.
+Motionen bygger dessvärre på ett missförstånd. Det finns två personalkategorier i hemvärnet: de med militärgrundutbildning (vpl) alternativt GSU-hemvärn på tre månader, (hemvärnsmän) och de som tillhör en frivilligorganisation och gått TFU-G eller motsvarande utbildning, (avtalspersonal). Dessa båda kategorier soldater benämns gemensamt - hemvärnsoldater. För avtalspersonal är medlemskap i en frivilligorganisation ett krav för att få en befattning i Hemvärnet.
 
-Vid uppdragsutbildning anordnad av en frivillig försvarsorganisation behöver inte en hem- värnsman vara medlem i en frivilligorganisation för att kunna delta.
+Vid uppdragsutbildning anordnad av en frivillig försvarsorganisation behöver inte en hemvärnsman vara medlem i en frivilligorganisation för att kunna delta.
 
 För avtalspersonal, som genomför utbildning i en annan organisation än den han/hon tillhör, föreligger inget behov av att bli medlem i denna organisation. Det räcker med ett medlemskap i en frivilligorganisation, oavsett vilken utbildning som sedan genomförs. Som exempel kan nämnas att en person som tillhör Svenska Lottakåren ej behöver bli medlem i Bilkåren för att gå på en av Bilkårens utbildningar/kurser eller bli placerad på en förarbefattning.
 

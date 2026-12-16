@@ -20,11 +20,11 @@ original: original.pdf
 
 ## Förslag
 
-Jag föreslår att förbanden optimeras mot önskad förmåga så att fordon tilldelas för vissa förband med hög terrängframkomlighet företrädesvis i norra Sverige och för vissa för- band med hög vägframkomlighet företrädesvis i mellersta och södra Sverige. För att upprätthålla hög terrängframkomlighet även i södra Sverige kan enstaka förband inom vissa regioner organiseras som norrlandsförband.
+Jag föreslår att förbanden optimeras mot önskad förmåga så att fordon tilldelas för vissa förband med hög terrängframkomlighet företrädesvis i norra Sverige och för vissa förband med hög vägframkomlighet företrädesvis i mellersta och södra Sverige. För att upprätthålla hög terrängframkomlighet även i södra Sverige kan enstaka förband inom vissa regioner organiseras som norrlandsförband.
 
 ## Motiv
 
-Idag blandas bandvagnar och hjulfordon i samma förband. Det medför normalt att förbandet som helhet drabbas av de sämsta egenskaperna hos respektive fordonstyp, dvs för- bandet som helhet blir långsam som det långsammaste fordonet och har terrängframkomlighet som det sämsta fordonet. Framöver kommer hemvärnsförbanden utrustas med fordon med ännu sämre terräng framkomlighet men med högre framryckningshastighet på väg.
+Idag blandas bandvagnar och hjulfordon i samma förband. Det medför normalt att förbandet som helhet drabbas av de sämsta egenskaperna hos respektive fordonstyp, dvs förbandet som helhet blir långsam som det långsammaste fordonet och har terrängframkomlighet som det sämsta fordonet. Framöver kommer hemvärnsförbanden utrustas med fordon med ännu sämre terräng framkomlighet men med högre framryckningshastighet på väg.
 
 ## Hemvärnsrådets yttrande
 

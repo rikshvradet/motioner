@@ -32,4 +32,4 @@ Bifalles. Amfibieregementets (Södertörnsgruppen) hemvärnsråd tycker detta ä
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet uppskattar motionärens vilja att minska risker för soldaterna. Det ställs enligt KFS dock inga krav på att förbanden ska förläggas utomhus. Förbanden förläggs an- tingen i tält eller kvarter till vilket nuvarande sovsäck är fullt tillräcklig.
+Rikshemvärnsrådet uppskattar motionärens vilja att minska risker för soldaterna. Det ställs enligt KFS dock inga krav på att förbanden ska förläggas utomhus. Förbanden förläggs antingen i tält eller kvarter till vilket nuvarande sovsäck är fullt tillräcklig.

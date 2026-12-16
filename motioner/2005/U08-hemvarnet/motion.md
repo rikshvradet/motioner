@@ -28,7 +28,7 @@ Hemvärnskompani Västerort föreslår att det skall vara tillåtet att rekryter
 
 Med anledning av de beslutade strukturförändringarna inom Försvarsmakten kommer detta att innebära att endast ca 7 000 -10 000 kommer att få göra värnplikten. Rekryteringsbasen för Hemvärnet kommer därigenom att kraftigt reduceras. Idag står hemvärnet öppet för alla svenska medborgare med mer än 85 dagars fullgjord militärgrundutbildning.
 
-Många av de ungdomar som är med i FBU/hemvärnsungdom har betydligt fler dagar vapen- utbildning än de 85 dagar som ingår i den militära grundutbildningen. Ett av de viktigaste momenten är säker vapenhantering och många av dessa ungdomar har hunnit tillgodogöra sig dessa kunskaper. Utbildning avseende grundläggande militära kunskaper (om sådana saknas eller är bristfäl- liga) kan erhållas genom Hemvärnets försorg. Med förslagen åtgärd ökar möjligheten att behålla alt. ökar numerären och även rekryterings- basen till exempelvis internationella uppdrag. Hvkompani Västerort yrkar bifall för vårt förslag så motionen kan lämnas vidare till Riks- hemvärnstinget.
+Många av de ungdomar som är med i FBU/hemvärnsungdom har betydligt fler dagar vapenutbildning än de 85 dagar som ingår i den militära grundutbildningen. Ett av de viktigaste momenten är säker vapenhantering och många av dessa ungdomar har hunnit tillgodogöra sig dessa kunskaper. Utbildning avseende grundläggande militära kunskaper (om sådana saknas eller är bristfälliga) kan erhållas genom Hemvärnets försorg. Med förslagen åtgärd ökar möjligheten att behålla alt. ökar numerären och även rekryteringsbasen till exempelvis internationella uppdrag. Hvkompani Västerort yrkar bifall för vårt förslag så motionen kan lämnas vidare till Riks- hemvärnstinget.
 
 ## Hemvärnsrådets yttrande
 
@@ -40,7 +40,7 @@ Tidigare kunde hemvärnsungdomar, som inte genomfört grundutbildning, bli hemv�
 
 CFB/Rikshemvärnsavdelningen torde utan problem kunna ta fram ett lämpligt kompletterande utbildningsomfång som gör att en FBU alt hemvärnsungdom vid rätt åldersnivå kan antagas till hemvärnssoldat.
 
-Nuvarande utbildning är strukturerad och kännetecknas oftast av bra utbildning och uppfölj- ning som sannolikt är av avsevärt högre kvalité än vad som kännetecknade utbildningen vid den tiden då de gamla bestämmelserna gällde för att hemvärnsungdom kunde antagas till hemvärnsman.
+Nuvarande utbildning är strukturerad och kännetecknas oftast av bra utbildning och uppföljning som sannolikt är av avsevärt högre kvalité än vad som kännetecknade utbildningen vid den tiden då de gamla bestämmelserna gällde för att hemvärnsungdom kunde antagas till hemvärnsman.
 
 Nu och i framtiden behöver hemvärnet alla goda krafter som kan rekryteras varför rådet anser att ungdomar som genomfört föreslagen/framtagen utbildningsplan skall kunna antagas till hemvärnet efter genomförd grundkurs (introduktionsutbildning) hemvärnman.
 
@@ -52,4 +52,4 @@ Livgardesgruppens hemvärnting beslöt att godkänna motionen och att  överläm
 
 ## Rikshemvärnsrådets yttrande
 
-Personalförsörjningen av hemvärnsförbanden är en av de viktigaste faktorerna för att vid- makthålla hemvärnets förband och förmåga på lång sikt. Inom ramen för utredning ”Hem- värnet efter 2004” utarbetades alternativa utbildningsförslag till ordinarie vpl-utbildning. Aktuella förslag gavs dock ej utrymme i dåvarande FM-planeringsprocess. Efter detta har omstruktureringarna inom FM ytterligare accentuerat behovet av alternativa utbildningsfor- mer (färre vpl). Arbetet med dessa frågor har därmed återupptagits vid RIKSHV i kombinat- ion med en översyn av avtalsorganisationernas förmåga att personalförsörja enligt ställda utbildningsuppdrag.
+Personalförsörjningen av hemvärnsförbanden är en av de viktigaste faktorerna för att vidmakthålla hemvärnets förband och förmåga på lång sikt. Inom ramen för utredning ”Hem- värnet efter 2004” utarbetades alternativa utbildningsförslag till ordinarie vpl-utbildning. Aktuella förslag gavs dock ej utrymme i dåvarande FM-planeringsprocess. Efter detta har omstruktureringarna inom FM ytterligare accentuerat behovet av alternativa utbildningsformer (färre vpl). Arbetet med dessa frågor har därmed återupptagits vid RIKSHV i kombination med en översyn av avtalsorganisationernas förmåga att personalförsörja enligt ställda utbildningsuppdrag.

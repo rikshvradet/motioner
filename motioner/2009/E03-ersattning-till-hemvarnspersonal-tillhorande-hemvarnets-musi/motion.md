@@ -46,7 +46,7 @@ Vi förordar därför denna motion.
 
 Motionen behandlar den gamla ersättningsmodellen som vi förhoppningsvis nu är på väg att lämna. I ett reformerat ersättningssystem kan motionärens önskemål komma att beaktas.
 
-Motioner av denna art som behandlar villkor för hemvärnsmusiker bör först behandlas i det för hemvärnsmusiken särskilda organ för medinflytande - Musikstämma. Att förändra dagersättningens 6 timmarsregel, eller ge nya ersättningsformer, kräver föränd- ring av förmånsförordningen.
+Motioner av denna art som behandlar villkor för hemvärnsmusiker bör först behandlas i det för hemvärnsmusiken särskilda organ för medinflytande - Musikstämma. Att förändra dagersättningens 6 timmarsregel, eller ge nya ersättningsformer, kräver förändring av förmånsförordningen.
 
 I ett reformerat ersättningssystem är Hemvärnsmusiker, som i dag, att jämföra med soldat i insatsförband (för närvarande 60 timmars förband).
 

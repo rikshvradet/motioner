@@ -26,7 +26,7 @@ Stärk rekryteringsorganisationen vid hemvärnskompani med en rekryterings/perso
 
 ## Motiv
 
-Det behövs en befattning som är kopplad till rekrytering/personaltjänst. Befattningen ska fungerar som sammanhållande för rekrytering och skall vara en som driver mark- nadsföring, rekryteringsaktiviteter samt håller igång fadderverksamhet för de som ansökt till organisat- ionen men ännu inte hunnit gå sin introduktionsutbildning. Stärka rekryteringsorganisationen kommer att vara avgörande för att tillföra personal i framtiden.
+Det behövs en befattning som är kopplad till rekrytering/personaltjänst. Befattningen ska fungerar som sammanhållande för rekrytering och skall vara en som driver marknadsföring, rekryteringsaktiviteter samt håller igång fadderverksamhet för de som ansökt till organisationen men ännu inte hunnit gå sin introduktionsutbildning. Stärka rekryteringsorganisationen kommer att vara avgörande för att tillföra personal i framtiden.
 
 MD-grupprådets förslag Bifall
 
@@ -36,7 +36,7 @@ Tinget för Västerbottens Hemvärn beslutade 2005-04-09 att bifalla denna motio
 
 ## Rikshemvärnsrådets yttrande
 
-I Hv efter 2004 inrättades en ny befattning i hvbatstab – personalbefäl. För tidigt att nu dra slutsatser av erfarenheter hittills. Liknande befattning på kompaninivå bör därför övervägas i kommande orga- nisationsarbete. Rådet inser att behovet kan finnas och accepterar andemeningen i motionen men överlåter åt RIKSHV att ytterligare analysera behov och lämpliga organisatoriska lösningar.
+I Hv efter 2004 inrättades en ny befattning i hvbatstab – personalbefäl. För tidigt att nu dra slutsatser av erfarenheter hittills. Liknande befattning på kompaninivå bör därför övervägas i kommande organisationsarbete. Rådet inser att behovet kan finnas och accepterar andemeningen i motionen men överlåter åt RIKSHV att ytterligare analysera behov och lämpliga organisatoriska lösningar.
 
 Under senare del av 2005 kommer vidtagna åtgärder enligt utredning ”Hv efter 2004”  att utvärderas. Denna utvärdering kommer att utmynna i en åtgärdsplan som formellt kommer att kallas ”hemvärnets utvecklingsplan” (HvUP). Denna plan kommer att utgöra en del av Försvarsmaktens utvecklingsplan (FMUP).
 

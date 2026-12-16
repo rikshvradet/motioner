@@ -10,7 +10,7 @@ motionar: Major Anders Åhlgren Chef Jönköpings Hemvärnsbataljon
 beslut: Avslag
 beslutskedja:
   rikshemvarnsradet: Avslag
-  tinget: ': enligt utskottet, besvarad. Rikshemvärnsrådet bevakar kom- mande revidering av UniBestFM.'
+  tinget: ': enligt utskottet, besvarad. Rikshemvärnsrådet bevakar kommande revidering av UniBestFM.'
   tingsprotokollet: 'Utskottets yttrande Avslag Beslut: A'
 relaterade:
 - 2009-P03A
@@ -40,7 +40,7 @@ Bilaga: Kopia av sidan 254 i UniR FM 2003 angående ”Övriga tjänstetecken”
 
 ## Motiv
 
-En godkänd skyddsvaktsutbildning är oerhört viktig i Hemvärnet och i vissa insatser en absolut nöd- vändighet för genomförande. Skyddsvaktsutbildningen är en av Hemvärnets viktigaste förmågor. Detta kräver att en större andel av soldaterna än i dag är godkända skyddsvakter. Ett tjänstetecken som detta kan på ett diskret sätt visa vem som är godkänd.
+En godkänd skyddsvaktsutbildning är oerhört viktig i Hemvärnet och i vissa insatser en absolut nödvändighet för genomförande. Skyddsvaktsutbildningen är en av Hemvärnets viktigaste förmågor. Detta kräver att en större andel av soldaterna än i dag är godkända skyddsvakter. Ett tjänstetecken som detta kan på ett diskret sätt visa vem som är godkänd.
 
 ## Hemvärnsrådets yttrande
 
@@ -50,17 +50,17 @@ Rådet ställer sig bakom angivet motiv och tycker dessutom att erhållandet av 
 
 ## Rikshemvärnsrådets yttrande
 
-De motioner som inkommit om olika tecken och märken tjänar inte på att avgöras genom att beslut fattas var för sig i varje enskild fråga. Här måste en helhetssyn läggas på de olika för- slagen och stämmas av med gällande UniBestFM.
+De motioner som inkommit om olika tecken och märken tjänar inte på att avgöras genom att beslut fattas var för sig i varje enskild fråga. Här måste en helhetssyn läggas på de olika förslagen och stämmas av med gällande UniBestFM.
 
-Uniformsbestämmelserna för Försvarsmakten fastställs av ÖB och det är i dagsläget inte ak- tuellt att göra några justeringar i befintligt regelverket. Rikshemvärnsrådets bedömning är att förslaget därför inte kommer att kunna realiseras inom den kommande mandatperioden.
+Uniformsbestämmelserna för Försvarsmakten fastställs av ÖB och det är i dagsläget inte aktuellt att göra några justeringar i befintligt regelverket. Rikshemvärnsrådets bedömning är att förslaget därför inte kommer att kunna realiseras inom den kommande mandatperioden.
 
 Beträffande utbildningstecken för skyddsvakt finns detta dock redan reglerat och ger följande möjligheter enligt UniBest FM 2009:
 
-Utbildningslinjetecken Bågen skall vara olivgrön med svart text och kant, bärs: Textbåge som t.ex.: ”Jägare”, ”Stadsskytte” eller ”Förplägnad”beslutas lokalt. Avvikande utformning (användande av bild/symbol motsv.) skall underställas HKV för god- kännande före anskaffning.
+Utbildningslinjetecken Bågen skall vara olivgrön med svart text och kant, bärs: Textbåge som t.ex.: ”Jägare”, ”Stadsskytte” eller ”Förplägnad”beslutas lokalt. Avvikande utformning (användande av bild/symbol motsv.) skall underställas HKV för godkännande före anskaffning.
 
 - 30 mm under ärmsömmen på högra ärmen av fältjacka m/90
 
-- Endast ett utbildningslinjetecken får bäras och ersätter i förekommande fall annat ut- bildningstecken.
+- Endast ett utbildningslinjetecken får bäras och ersätter i förekommande fall annat utbildningstecken.
 
 - Tilldelning av utbildningslinjetecken får regleras genom lokalt utformad examination.
 

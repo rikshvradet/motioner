@@ -35,4 +35,4 @@ Hv rådet ser också ett behov av återtagande av möjligheten att skjuta med KS
 
 ## Rikshemvärnsrådets yttrande
 
-MoƟonärens förslag ﬁnns redan framfört Ɵll Materielområdesansvariga (MOA) Eldhandvapen om Ɵlldelning av beﬁntliga markstaƟv Ɵll KSP58 och är behov sat Ɵll Hemvärnet.
+Motionärens förslag finns redan framfört till Materielområdesansvariga (MOA) Eldhandvapen om tilldelning av befintliga markstativ till KSP58 och är behov sat till Hemvärnet.

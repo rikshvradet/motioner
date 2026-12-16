@@ -24,10 +24,10 @@ Utrusta Hv soldaterna med funktionsdugliga träningskläder som har försvarsmak
 
 ## Motiv
 
-Tilldelning av träningskläder bedöms vara en utmärkt morot att öka fysiska status och samti- digt göra reklam för Försvarsmakten och hemvärnets verksamhet.
+Tilldelning av träningskläder bedöms vara en utmärkt morot att öka fysiska status och samtidigt göra reklam för Försvarsmakten och hemvärnets verksamhet.
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet delar motionärens uppfattning, att det borde ingå i varje soldats utrust- ning. Trots att Hemvärnet inte har ett fastställt fyskrav kräver Hemvärnets uppgifter en viss fysisk förmåga. Utöver det måste främjande av en hälsosam livsstil vara i Hemvärnets intresse.
+Rikshemvärnsrådet delar motionärens uppfattning, att det borde ingå i varje soldats utrustning. Trots att Hemvärnet inte har ett fastställt fyskrav kräver Hemvärnets uppgifter en viss fysisk förmåga. Utöver det måste främjande av en hälsosam livsstil vara i Hemvärnets intresse.
 
-Träningskläder tilldelas idag till all fast anställd personal i FM. Det med utgångspunkt i fyskrav och fysisk aktivitet som en del av arbetstiden. Eftersom Hemvärnet inte har något av dessa vore detta ett skäl att avslå motionen. Men Rikshemvärnsrådet anser att det är en själv- klarhet att ett träningsklädespaket tas fram för Hemvärnet i rekryterings- och hälsofrämjande syfte.
+Träningskläder tilldelas idag till all fast anställd personal i FM. Det med utgångspunkt i fyskrav och fysisk aktivitet som en del av arbetstiden. Eftersom Hemvärnet inte har något av dessa vore detta ett skäl att avslå motionen. Men Rikshemvärnsrådet anser att det är en självklarhet att ett träningsklädespaket tas fram för Hemvärnet i rekryterings- och hälsofrämjande syfte.

@@ -37,4 +37,4 @@ Vi håller med om att den i dag ytterst begränsade tillgången på vit paradutr
 
 ## Rikshemvärnsrådets yttrande
 
-Nyt uniformssystem ska införas inom Försvarsmakten och där hanteras även vit paradutrustning. Förslaget kommer at beredas för det nya uniformssystem som kommer at börja införas inom Försvarsmakten 2024. Fram Ɵll det at det nya uniformssystemet införs bör vit utrustning vara personlig utrustning för musiker.
+Nyt uniformssystem ska införas inom Försvarsmakten och där hanteras även vit paradutrustning. Förslaget kommer at beredas för det nya uniformssystem som kommer at börja införas inom Försvarsmakten 2024. Fram till det at det nya uniformssystemet införs bör vit utrustning vara personlig utrustning för musiker.

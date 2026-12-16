@@ -30,8 +30,8 @@ Rekryteringsunderlaget för hemvärnet blir mindre och mindre särskilt efter de
 
 ## Hemvärnsrådets yttrande
 
-MD-grupptinget i Örebro 2005-04-09 tillstyrker motion- en.
+MD-grupptinget i Örebro 2005-04-09 tillstyrker motionen.
 
 ## Rikshemvärnsrådets yttrande
 
-Personalförsörjningen av hemvärnsförbanden är en av de viktigaste faktorerna för att vid- makthålla hemvärnets förband och förmåga på lång sikt. Inom ramen för utredning ”Hemvär- net efter 2004” utarbetades alternativa utbildningsförslag till ordinarie vpl-utbildning. Aktu- ella förslag gavs dock ej utrymme i dåvarande FM-planeringsprocess. Efter detta har omstruk- tureringarna inom FM ytterligare accentuerat behovet av alternativa utbildningsformer (färre vpl). Arbetet med dessa frågor har därmed återupptagits vid RIKSHV i kombination med en översyn av avtalsorganisationernas förmåga att personalförsörja enligt ställda utbildningsupp- drag.
+Personalförsörjningen av hemvärnsförbanden är en av de viktigaste faktorerna för att vidmakthålla hemvärnets förband och förmåga på lång sikt. Inom ramen för utredning ”Hemvär- net efter 2004” utarbetades alternativa utbildningsförslag till ordinarie vpl-utbildning. Aktu- ella förslag gavs dock ej utrymme i dåvarande FM-planeringsprocess. Efter detta har omstruktureringarna inom FM ytterligare accentuerat behovet av alternativa utbildningsformer (färre vpl). Arbetet med dessa frågor har därmed återupptagits vid RIKSHV i kombination med en översyn av avtalsorganisationernas förmåga att personalförsörja enligt ställda utbildningsuppdrag.

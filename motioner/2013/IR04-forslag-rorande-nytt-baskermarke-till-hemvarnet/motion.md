@@ -23,7 +23,7 @@ original: original.pdf
 
 Hemvärnet med nationella skyddsstyrkorna (”Hemvärnet”) bär idag på fält- uniformens vänstra axel antingen hemmaförbandets förbandsemblem, exvis CGXIV för HV-förband tillhörande Livgardet eller det förband för vilket man är traditionsbärare, exvis Dalregementets förbandsemblem. På kragspegeln bär man truppslagstecknet för Hemvärnet. På samma sätt bär man på uniform m/87 (A) sitt hemmaförbands eller traditionsförbands emblem på axeln i hemmaförbandets färg, dvs i silver för Livgardet och TrängR (samt HV i Östergötland) och för övriga i guld, samt på båda kragspeglarna Hemvärnets truppslagstecken. Samma princip gäller också för uniformsmössans träns och riksvapen. Avvikelsen från detta system utgörs av baskermärket, vilket för Hemvärnet skall vara det generiska Baskertecken 02 i guld.
 
-Idag, när Hemvärnet utgör majoriteten av förbanden på markarenan och axlar ett större ansvar vad avser den militära närvaron och beredskapen, är det viktigt att tydliggöra  både banden till hemmaförbandet, men också den historiska koppling till de i dag nedlagda landskapsregementena och hembygden, vilket är en hörn- stenarna i Hemvärnets kultur och historia
+Idag, när Hemvärnet utgör majoriteten av förbanden på markarenan och axlar ett större ansvar vad avser den militära närvaron och beredskapen, är det viktigt att tydliggöra  både banden till hemmaförbandet, men också den historiska koppling till de i dag nedlagda landskapsregementena och hembygden, vilket är en hörnstenarna i Hemvärnets kultur och historia
 
 ## Förslag
 

@@ -36,6 +36,6 @@ Motionären belyser en viktig fråga som Rikshemvärnsrådet ser som viktig att 
 
 Sjukvårdsdelen har fått en förhöjd vikt via t ex plutonsjukvårdare.
 
-Frågan omhändertas redan idag i den pågående konceptutvecklingen av Försmedicin vid Hemvärnsförbanden. Det pågår ett utvecklingsarbete vid Trängregementet av sjuktransport- fordon till hemvärnsförbanden. I arbete deltar PROD RIKSHV och kommer att bevaka denna viktiga fråga.
+Frågan omhändertas redan idag i den pågående konceptutvecklingen av Försmedicin vid Hemvärnsförbanden. Det pågår ett utvecklingsarbete vid Trängregementet av sjuktransportfordon till hemvärnsförbanden. I arbete deltar PROD RIKSHV och kommer att bevaka denna viktiga fråga.
 
-Utveckling av sjuktransportfordon till hemvärnsförbanden pågår vid Trängregementet. Militärregionläkare med ambulanskompetens och akutsjukvårdskompetens följer utvecklings- arbetet vid Trängregementet, med stöd av hemvärnssjukvårdare som civilt arbetar som ambu- lansförare. Detta i syfte att utveckla en sjuktransport som är anpassad till hemvärnets behov samt att den ska vara kvalitetssäkrad utifrån civila lagar och förordningar.
+Utveckling av sjuktransportfordon till hemvärnsförbanden pågår vid Trängregementet. Militärregionläkare med ambulanskompetens och akutsjukvårdskompetens följer utvecklingsarbetet vid Trängregementet, med stöd av hemvärnssjukvårdare som civilt arbetar som ambulansförare. Detta i syfte att utveckla en sjuktransport som är anpassad till hemvärnets behov samt att den ska vara kvalitetssäkrad utifrån civila lagar och förordningar.

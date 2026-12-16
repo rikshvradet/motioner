@@ -33,8 +33,8 @@ Bifalls.
 
 ## Rikshemvärnsrådets yttrande
 
-Inom ramen för nuvarande planering av materieltillförsel till hemvärnsförband har glasö- gonglas tvingats nedprioriterats av ekonomiska skäl. Åtgärden bedöms alltför kostnadsdri- vande för att konstant kunna hålla aktuell personal med rätt glasögoninsatser (omsättning av personal och kontinuerlig uppgradering ).
+Inom ramen för nuvarande planering av materieltillförsel till hemvärnsförband har glasögonglas tvingats nedprioriterats av ekonomiska skäl. Åtgärden bedöms alltför kostnadsdrivande för att konstant kunna hålla aktuell personal med rätt glasögoninsatser (omsättning av personal och kontinuerlig uppgradering ).
 
-Till viss personal främst ingående i hvinsatsplutoner kan, utbgrpch efter bedömning i det en- skilda fallet, överväga anskaffning. Till övriga hemvärnssoldater föreligger inte samma be- hov.
+Till viss personal främst ingående i hvinsatsplutoner kan, utbgrpch efter bedömning i det enskilda fallet, överväga anskaffning. Till övriga hemvärnssoldater föreligger inte samma behov.
 
-Slutsats: Med den militära hotbild som är aktuell samt Försvarsmaktens ekonomi gör att någon gene- rell anskaffning av skyddsmaskglasögon inte är aktuell. Anskaffning bör planeras att genomföras vid anpassning och beredskapshöjning.
+Slutsats: Med den militära hotbild som är aktuell samt Försvarsmaktens ekonomi gör att någon generell anskaffning av skyddsmaskglasögon inte är aktuell. Anskaffning bör planeras att genomföras vid anpassning och beredskapshöjning.

@@ -32,4 +32,4 @@ Hemvärnsrådets yttrande och beslut:  Livg. Hemvärnsråd beslutade att motione
 
 ## Rikshemvärnsrådets yttrande
 
-Det finns ett äskande till materielförsörjningsplanen om mörkermateriel till en volym som tillgodoser behovet. Förändringsförslaget innehåller anskaffande av 4200 enheter mörkerma- teriel. Motivet är att om inte mörkermateriel tillförs hemvärnet uppnås inte förmåga enligt KFS att kunna skydda/bevaka objekt under dygnets alla timmar under alla väderförhållanden. Ärendet är för närvarande under beredning.
+Det finns ett äskande till materielförsörjningsplanen om mörkermateriel till en volym som tillgodoser behovet. Förändringsförslaget innehåller anskaffande av 4200 enheter mörkermateriel. Motivet är att om inte mörkermateriel tillförs hemvärnet uppnås inte förmåga enligt KFS att kunna skydda/bevaka objekt under dygnets alla timmar under alla väderförhållanden. Ärendet är för närvarande under beredning.

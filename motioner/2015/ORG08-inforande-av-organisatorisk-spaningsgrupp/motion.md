@@ -26,7 +26,7 @@ Insatskompanierna tillförs en spaningsgrupp, i syfte att bedriva taktisk underr
 
 ”Utan spaning - ingen aning” är något som utbildas i hela Försvarsmakten för att våra förband skall kunna lösa sin uppgift. Denna möjlighet saknas på taktisk nivå i arméns största del, hemvärnet. Därför föreslår jag inrättandet av spaningsgrupp på samtliga insatskompanier. Underrättelsetjänst är själva kärnan i vårt insatsförsvar. För att hela idén skall fungera behövs både strategisk och taktisk underrättelsetjänst för att ge samtliga chefer ett gott beslutsunderlag.
 
-Hemvärnet har idag tre utpekade sensorer, utöver samtliga soldater. Dessa, flyggrupper, hund- ekipage och HvUndkompanier, är främst MR och bataljonsresurser, med undantag av hund- ekipage, som oftast inte kan stödja det enskilda kompaniet eller plutonen i sin uppgift. Främst vid tagande och försvar är spaning en grund för att förbandet skall kunna lösa sin uppgift på bästa sätt.
+Hemvärnet har idag tre utpekade sensorer, utöver samtliga soldater. Dessa, flyggrupper, hundekipage och HvUndkompanier, är främst MR och bataljonsresurser, med undantag av hundekipage, som oftast inte kan stödja det enskilda kompaniet eller plutonen i sin uppgift. Främst vid tagande och försvar är spaning en grund för att förbandet skall kunna lösa sin uppgift på bästa sätt.
 
 Med en spaningsgrupp ges kompanichefen ett instrument att exempelvis ha ögon på målet tidigare vilket gör ett tagande av objekt/knutpunkt mycket säkrare. Det ger också en ny möjlighet att tidigt få indirekt eld mot målet med framskjutna eldledare.
 
@@ -36,7 +36,7 @@ Med en spaningsgrupp ges kompanichefen ett instrument att exempelvis ha ögon p�
 
 ## Rikshemvärnsrådets yttrande
 
-Motionären tar upp en väsentlig fråga för att kunna verka på ett effektivt sätt. Rikshemvärnsrådet anser att det är tråkigt att en bataljonsresurs inte kan användas på kompa- nier som behöver denna förstärkning. En bataljonsresurs ska användas där den bäst behövs.
+Motionären tar upp en väsentlig fråga för att kunna verka på ett effektivt sätt. Rikshemvärnsrådet anser att det är tråkigt att en bataljonsresurs inte kan användas på kompanier som behöver denna förstärkning. En bataljonsresurs ska användas där den bäst behövs.
 
 KFS (Krigs Förbands Specifikation) 14 ställer krav på att ytövervakning ska kunna lösas. Så- väl fast som rörlig underrättelse och genomsök ska kunna utföras med hund av alla insats- och bevakningsplutoner.
 

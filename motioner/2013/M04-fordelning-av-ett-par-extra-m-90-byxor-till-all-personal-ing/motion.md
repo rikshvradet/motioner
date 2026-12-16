@@ -24,7 +24,7 @@ Jag föreslår att all personal ingående i hemvärnet tilldelas ett par extra m
 
 ## Motiv
 
-För att bibehålla ett högt stridsvärde på våra soldater är det av stor betydelse att de kan hålla sig varma och torra, samt att kunna byta kläder vid behov. En extra tilldelning gör detta möj- ligt
+För att bibehålla ett högt stridsvärde på våra soldater är det av stor betydelse att de kan hålla sig varma och torra, samt att kunna byta kläder vid behov. En extra tilldelning gör detta möjligt
 
 ## Hemvärnsrådets yttrande
 
@@ -32,4 +32,4 @@ Bifalles!
 
 ## Rikshemvärnsrådets yttrande
 
-Som motionären beskriver kan ett högt stridsvärde bibehållas om soldaten håller sig torr och varm. Därför är det angeläget att soldaten har ett extra uniformsbyte tilldelat. För Insatsorga- nisation IO 14 anger utrustningskortet att 2 par fältbyxor ska utdelas till alla hemvärnssolda- ter.
+Som motionären beskriver kan ett högt stridsvärde bibehållas om soldaten håller sig torr och varm. Därför är det angeläget att soldaten har ett extra uniformsbyte tilldelat. För Insatsorga- nisation IO 14 anger utrustningskortet att 2 par fältbyxor ska utdelas till alla hemvärnssoldater.

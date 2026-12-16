@@ -9,7 +9,7 @@ taggar: []
 motionar: Kjell Berggren
 beslut: Överlämnad
 beslutskedja:
-  rikshemvarnsradet: 'Att motionen överlämnas till rikshemvärnsrådet för handläggning med föreslagen förändrad inrikt- ning.
+  rikshemvarnsradet: 'Att motionen överlämnas till rikshemvärnsrådet för handläggning med föreslagen förändrad inriktning.
 
 
     Arbetsgruppen biträder rådets förslag.'
@@ -39,4 +39,4 @@ Tinget för Västerbottens Hemvärn beslutade 2005-04-09 att bifalla denna motio
 
 ## Rikshemvärnsrådets yttrande
 
-Regeringens inriktning i regleringsbrevet visar på att hemvärnet skall utgöra grund för internationell tjänstgöring. Möjligheter att få uppgradera sina GU betyg bedöms små. Däremot föreslås att ett me- ritvärderingssystem framtas så att tjänstgöring i hemvärnet kan värderas och bifogas ansökan till in- ternationell tjänst. Ett sådant system skulle sätta fokus på den sökandes prestationer i aktuell befatt- ning i hemvärnsförband.
+Regeringens inriktning i regleringsbrevet visar på att hemvärnet skall utgöra grund för internationell tjänstgöring. Möjligheter att få uppgradera sina GU betyg bedöms små. Däremot föreslås att ett meritvärderingssystem framtas så att tjänstgöring i hemvärnet kan värderas och bifogas ansökan till internationell tjänst. Ett sådant system skulle sätta fokus på den sökandes prestationer i aktuell befattning i hemvärnsförband.

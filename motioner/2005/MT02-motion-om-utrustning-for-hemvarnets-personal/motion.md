@@ -22,7 +22,7 @@ original: original.pdf
 
 ## Förslag
 
-För att ge hemvärnsmannen en mera ändamålsenlig valmöjlighet föreslås att fält- skjorta m/59 och grön t-tröja tilldelas.
+För att ge hemvärnsmannen en mera ändamålsenlig valmöjlighet föreslås att fältskjorta m/59 och grön t-tröja tilldelas.
 
 ## Motiv
 
@@ -30,7 +30,7 @@ Vid varmt väder kan man behöva göra lättnader i klädseln men hemvärnet har
 
 ## Hemvärnsrådets yttrande
 
-MD-grupptinget i Örebro 2005-04-09 tillstyrker motion- en.
+MD-grupptinget i Örebro 2005-04-09 tillstyrker motionen.
 
 ## Rikshemvärnsrådets yttrande
 

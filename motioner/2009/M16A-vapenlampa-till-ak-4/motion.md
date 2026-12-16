@@ -33,13 +33,13 @@ Motionen antagen på Attundalands bataljonsråd 2009-04-16.
 
 Livgardesgruppens Hemvärnsråds yttrande och beslut:
 
-Yttrande: Hemvärnsrådet instämmer i behovet av ett modernt belysningssystem till AK 4:an. Förslaget är möj- ligt att genomföra inom ramen för reglerna för befintlig utrustning och tilläggsmateriel. Hemvärnsrå- det föreslår ett stegvis införande.
+Yttrande: Hemvärnsrådet instämmer i behovet av ett modernt belysningssystem till AK 4:an. Förslaget är möjligt att genomföra inom ramen för reglerna för befintlig utrustning och tilläggsmateriel. Hemvärnsrå- det föreslår ett stegvis införande.
 
 Beslut: Hemvärnsrådet beslutar att bifalla motionen samt att överlämna den till rikshemvärnsrådet
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet delar förslagsställarens bild av bristerna i hemvärnsförbandens mörker- förmåga. Alla materielobjekt måste dock vägas av mot varandra och mot TOEM. Med föränd- rade uppgifter och ökad ambitionsnivå följer även en modernisering av hemvärnets mörker- materiel. Särskild hänsyn behöver tas till att vi har utökade uppgifter i bebyggelse och saknar nödvändig belysningsutrustning.  I linje med denna nya inriktning pågår det för närvarande ett försök med ett nytt handskydd vid HvSS. Handskyddet skall kunna bära både vapenlampa och laserpekare. I vilken omfattning och när en uppgradering kan ske är inte beräknat, men rådet föreslår att ett handskydd med vapenlampa tillförs hemvärnsförbanden i nuvarande materielplan i en omfatt- ning och takt som motsvarar våra ekonomiska förutsättningar.
+Rikshemvärnsrådet delar förslagsställarens bild av bristerna i hemvärnsförbandens mörkerförmåga. Alla materielobjekt måste dock vägas av mot varandra och mot TOEM. Med förändrade uppgifter och ökad ambitionsnivå följer även en modernisering av hemvärnets mörkermateriel. Särskild hänsyn behöver tas till att vi har utökade uppgifter i bebyggelse och saknar nödvändig belysningsutrustning.  I linje med denna nya inriktning pågår det för närvarande ett försök med ett nytt handskydd vid HvSS. Handskyddet skall kunna bära både vapenlampa och laserpekare. I vilken omfattning och när en uppgradering kan ske är inte beräknat, men rådet föreslår att ett handskydd med vapenlampa tillförs hemvärnsförbanden i nuvarande materielplan i en omfattning och takt som motsvarar våra ekonomiska förutsättningar.
 
 ## Uppföljning
 

@@ -28,11 +28,11 @@ I dagsläget så är hemvärntrafikplutonerna utrustade med Mc258 vilken förval
 
 Vid såväl metodförsöket inom Skaraborgsgruppen som vid utbildning och övning med 475. Hvtrfplut. Har det visat sig att Mc258 är en för trafiksoldatens uppgift olämplig mc. Mc258 utvecklades på 70-talet och den producerades 1979-80 vilket medför att motorcykeln är hopp- lös utdaterad, 35 år i år. Den räknas till och med som veteranfordon hos transport-styrelsen om man skulle civilt registrerat den.
 
-Det är allmänt känt att driftsäkerheten på Mc258 kan var högst varierande individerna emel- lan, dessutom så krävs det en rejäl verktygs- och reservdelssats för att vara hyffsat säker på att motorcyklarna skall kunna brukas en hel KFÖ. Exempelvis så medför FMCK flera reservmc, verkstadscontainer och ett stort reservdelslager vid FMCK Grundkurser.
+Det är allmänt känt att driftsäkerheten på Mc258 kan var högst varierande individerna emellan, dessutom så krävs det en rejäl verktygs- och reservdelssats för att vara hyffsat säker på att motorcyklarna skall kunna brukas en hel KFÖ. Exempelvis så medför FMCK flera reservmc, verkstadscontainer och ett stort reservdelslager vid FMCK Grundkurser.
 
 Chefer och inte minst trafiksoldaten/mc-föraren måste känna sig säker på att fordonet hen framför kommer att hålla hela insatsen. Dessutom så är packmöjligheterna på Mc258 milt uttryckt minimalistiska. Att byta växellådsolja efter tio timmars körning och vara tvungen tanka tvåtaktsdrivmedel (oljeblandat) underlättar inte heller.
 
-Till detta kommer trafiksäkerhets- och miljöaspekten. Mc258 är som sagt en 35 år gammal motorcykel. Den saknar körriktningsvisare, backspeglar (kan dock eftermonteras) och den är utrustad med trumbromsar dessvärre i vissa fall med tveksam funktion.  Mc258 saknar all form av avgasrening, detta kompenseras genom att man exempelvis vid FMCK kursverksam- het använder Alkylatbensin. Att använda sådant drivmedel vid Hvtrfplut skulle medföra en omständligare drivmedelshantering.
+Till detta kommer trafiksäkerhets- och miljöaspekten. Mc258 är som sagt en 35 år gammal motorcykel. Den saknar körriktningsvisare, backspeglar (kan dock eftermonteras) och den är utrustad med trumbromsar dessvärre i vissa fall med tveksam funktion.  Mc258 saknar all form av avgasrening, detta kompenseras genom att man exempelvis vid FMCK kursverksamhet använder Alkylatbensin. Att använda sådant drivmedel vid Hvtrfplut skulle medföra en omständligare drivmedelshantering.
 
 ## Hemvärnsrådets yttrande
 

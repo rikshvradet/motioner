@@ -18,7 +18,7 @@ original: original.pdf
 
 ## Förslag
 
-Behörighet för plutonchefer att genomföra rekryteringssamtal, bostadskontroll och vapenin- ventering..
+Behörighet för plutonchefer att genomföra rekryteringssamtal, bostadskontroll och vapeninventering..
 
 ## Motiv
 

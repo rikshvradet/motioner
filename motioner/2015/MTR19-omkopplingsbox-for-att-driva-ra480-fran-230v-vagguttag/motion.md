@@ -32,6 +32,6 @@ BIFALL
 
 ## Rikshemvärnsrådets yttrande
 
-Förläggning i kvarter är den normala grupperingen för en kompanistab och det är helt nöd- vändigt med ett bra samband till underställda förband och högre chef. En lösning är att grup- pera RATGB 1112/RABV 2062 på ett sådant sätt att det går att dra en förlängningskabel från fordonet till handmikrotelefonen och kvarteret. Fordonen är utrustade med laddare. Därför behövs inte den av motionären efterfrågade omkopplingsboxen.
+Förläggning i kvarter är den normala grupperingen för en kompanistab och det är helt nödvändigt med ett bra samband till underställda förband och högre chef. En lösning är att gruppera RATGB 1112/RABV 2062 på ett sådant sätt att det går att dra en förlängningskabel från fordonet till handmikrotelefonen och kvarteret. Fordonen är utrustade med laddare. Därför behövs inte den av motionären efterfrågade omkopplingsboxen.
 
 Det kan tilläggas att ett nytt radiosystem kommer att ersätta RA 180, där Ra480 är en del av det systemet. Det är Rådets uppfattning att tillgängliga ekonomiska resurser bör kraftsamlas till nya system och inte till ett system som ska utgå.

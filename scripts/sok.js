@@ -62,6 +62,6 @@ async function visaResultat(q) {
     lista.append(el('div', 'md-search-result__item', a));
   }
   ut.append(el('div', 'md-search-result',
-    el('div', 'md-search-result__meta', ord.length ? `${traffar.length} träffar på ”${q}”` : 'Skriv ett sökord i rutan uppe till höger och tryck Enter.'),
+    el('div', 'md-search-result__meta', ord.length ? `${traffar.length} ${traffar.length === 1 ? "träff" : "träffar"} på ”${q}”` : 'Skriv ett sökord i rutan uppe till höger och tryck Enter.'),
     lista));
 }

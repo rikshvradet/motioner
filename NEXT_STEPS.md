@@ -41,12 +41,13 @@ Läge 2026-12-16: 1 161 motioner från tingen 2005–2025, publicerade på [riks
 
 ## Granskning av webbplatsen 2026-12-16
 Viktigast först: punkterna som påverkar sökningen.
-- [ ] **Årtal i motionernas rubrik** – sökträffar och taggsidan visar "MTR12 – …" utan år, och samma beteckning finns flera år
-- [ ] **Sökningen visar årssidor och taggsidan som träffar** (de innehåller alla rubriker) – undanta dem från sökindexet
-- [ ] **"Ej beslutad" → "Beslut saknas"** – för 2007 (42 motioner) fattade tinget beslut, men arkivet saknar dem
-- [ ] **Avstavningsrester ur PDF:erna** ("hemvär- net", "möj- ligt"): 669 förekomster i 203 motioner, mest 2005–2015.
-      Orden hittas inte av sökningen. Rätta automatiskt i inläsningen.
-- [ ] **Teckenfel** i 7 motioner 2023–2025: "Ɵ" för "ti", "ﬁ"-ligaturer och punktsymbolen U+F0B7. Rätta i inläsningen.
+- [x] **Årtal i motionernas rubrik** – sökträffar och taggsidan visar "MTR12 – …" utan år, och samma beteckning finns flera år
+- [x] **Sökningen visar årssidor och taggsidan som träffar** (de innehåller alla rubriker) – undanta dem från sökindexet
+- [x] **"Ej beslutad" → "Beslut saknas"** – för 2007 (42 motioner) fattade tinget beslut, men arkivet saknar dem
+- [x] **Avstavningsrester ur PDF:erna** ("hemvär- net", "möj- ligt"): 669 förekomster i 203 motioner, mest 2005–2015.
+      Orden hittas inte av sökningen. Rättas i inläsningen (`rensa_text`); ett tankstreck som "utbildning- digital" lämnas,
+      eftersom båda delarna är egna ord men sammansättningen inte förekommer i arkivet.
+- [x] **Teckenfel** i 7 motioner 2023–2025: "Ɵ" för "ti", "ﬁ"-ligaturer och punktsymbolen U+F0B7. Rätta i inläsningen.
 - [ ] **Taggsidan "Kategorier och beslut"** blandar kategorier, beslut och gamla kategorinamn (Ersättning/Ersättningar,
       Administration, Information och rekrytering). Städa taggarna, eller ersätt sidan med en tabell med år och filter.
 - [ ] **Länkförhandsvisning**: sätt `site_description` och `site_url` i `mkdocs.yml` (blir tom i Slack/mejl annars)

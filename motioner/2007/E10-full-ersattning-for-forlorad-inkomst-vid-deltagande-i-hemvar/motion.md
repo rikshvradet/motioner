@@ -15,7 +15,7 @@ original: original.pdf
 
 ## Förslag
 
-Krav på att hemvärnssoldater får full ersättning för förlorad arbetsinkomst när man deltar i hemvärn- sövning eller kurser.
+Krav på att hemvärnssoldater får full ersättning för förlorad arbetsinkomst när man deltar i hemvärnsövning eller kurser.
 
 ## Motiv
 

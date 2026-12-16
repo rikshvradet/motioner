@@ -33,4 +33,4 @@ Hv-rådet är samstämmiga med förslaget
 
 ## Rikshemvärnsrådets yttrande
 
-Hemvärnets granatkastarammuniƟonsgrupps lasƞörmåga kommer at bestå av 2 st tung terränglastbil (TTLB?) med lyŌkran (5ton) och 2 st Ɵllhörande släpkärror enligt aviserad KrigsorganisaƟon24. Inget beslut är taget at granatkastarpjäsgrupp ska övergå från bandgående Ɵll hjulgående.
+Hemvärnets granatkastarammunitionsgrupps lasƞörmåga kommer at bestå av 2 st tung terränglastbil (TTLB?) med lyŌkran (5ton) och 2 st tillhörande släpkärror enligt aviserad Krigsorganisation24. Inget beslut är taget at granatkastarpjäsgrupp ska övergå från bandgående till hjulgående.

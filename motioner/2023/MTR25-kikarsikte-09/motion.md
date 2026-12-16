@@ -37,4 +37,4 @@ För att utöka förmågan i Hemvärnet så rekommenderar Hemvärnsrådet att pl
 
 ## Rikshemvärnsrådets yttrande
 
-Försök har genomförts med nyt kikarsikte för at ersäta kikarsikte 09 Ɵll AK4D. Nyt eldhandvapen är på gång. Rikshemvärnsstaben bevakar frågan.
+Försök har genomförts med nyt kikarsikte för at ersäta kikarsikte 09 till AK4D. Nyt eldhandvapen är på gång. Rikshemvärnsstaben bevakar frågan.

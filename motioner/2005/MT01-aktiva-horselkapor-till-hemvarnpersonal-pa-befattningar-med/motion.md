@@ -44,8 +44,8 @@ Livgardesgruppens hemvärnsråd föreslår att Livgardesgruppens hemvärnsting b
 
 att tillstyrka motionen och överlämna den till Rikshemvärnstinget
 
-Livgardesgruppens hemvärnsting beslöt att godkänna motionen och att översända mot- ionen till Rikshemvärnstinget.
+Livgardesgruppens hemvärnsting beslöt att godkänna motionen och att översända motionen till Rikshemvärnstinget.
 
 ## Rikshemvärnsrådets yttrande
 
-Sedan organisationsår 06 har behovssatts aktiva hörselkåpor till all personal inom hemvär- nets insatsorganisation. Dessa kommer från tidigare inköp eller är resultatet av överföringar från nedlagda förband enligt FB 04. Sedan tidigare finns aktiva hörselskydd anskaffade av MD/MD-grp för användning till i först hand skjutinstruktörer och för enskilda lån Att utrusta all personal inom hemvärnet med aktiva hörselkåpor finns det inte krav på i SäkI och det finns heller inte ekonomiska möjligheter för detta. Emellertid har inför organisat- ionsår 06 behovssatts passiva hörselkåpor på den personliga utrustningslistan för hemvärnets övriga delar. Med detta har FM uppfyllt de krav som rimligen kan ställas i frågan.
+Sedan organisationsår 06 har behovssatts aktiva hörselkåpor till all personal inom hemvärnets insatsorganisation. Dessa kommer från tidigare inköp eller är resultatet av överföringar från nedlagda förband enligt FB 04. Sedan tidigare finns aktiva hörselskydd anskaffade av MD/MD-grp för användning till i först hand skjutinstruktörer och för enskilda lån Att utrusta all personal inom hemvärnet med aktiva hörselkåpor finns det inte krav på i SäkI och det finns heller inte ekonomiska möjligheter för detta. Emellertid har inför organisationsår 06 behovssatts passiva hörselkåpor på den personliga utrustningslistan för hemvärnets övriga delar. Med detta har FM uppfyllt de krav som rimligen kan ställas i frågan.

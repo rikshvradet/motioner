@@ -152,9 +152,9 @@ Fyll på när du lägger in ett nytt år.
 |---|---|---|---|
 | 2005–2009 | Slack-canvas "Arkiv propositioner och motioner Rikshemvärnsting" | ihopslagna PDF:er per kategori | 2007 innehåller inga tingsbeslut |
 | 2011 | tingsprotokollet, bilaga 5 | förteckning (beteckning, rubrik, beslut, råd) | motionstexterna saknas; filerna som fanns var 2009 års |
-| Tingsprotokoll 1999–2021 | Slack-canvas "Protokoll från Rikshemvärnsting" (bl.a. i #hela-hv) | PDF, 2013/2019/2021 inskannade | 2023 och 2025 saknas |
+| Tingsprotokoll 1999–2021 | Slack-canvas "Protokoll från Rikshemvärnsting" | PDF, 2013/2019/2021 inskannade | 2023 och 2025 saknas |
 | 2013–2019 | Slack-canvas "Arkiv propositioner och motioner Rikshemvärnsting" | ihopslagna PDF:er per kategori | 2013 UTBILDNING s. 5–19 är en dubblerad äldre utgåva |
 | 2021–2023 | Slack-canvas "Arkiv propositioner och motioner Rikshemvärnsting" | en PDF per motion | 2023 har beslutslista |
-| 2025 | Slack-canvaser "Motioner Mtr", "Motioner Org", "Motioner Eko Per" och "Motioner Med Fre Övr Utb" (uppladdade av Simon Sjögren) | en Word-fil per motion | behandlade t.o.m. Rikshemvärnsrådet |
-| 2025 tingets beslut | Slack, #hv-hjälp-allmän, tråd (uppladdad av Simon Sjögren) | Excel `utfall motioner.xlsx`: beteckning, rådets förslag, tingets beslut | läst med `scripts/las_excel.py beslut` till `tingsbeslut/2025.yml`; tre beteckningar skrivna utan bokstav (EK02, FRE05, PER03) |
-| 2009–2019 sammanställning | Slack, #hemvärnet-medinflytande, tråd (uppladdad av Simon Sjögren) | Excel `motioner2.xlsx`: rubrik, år, kategori, rådets förslag, tingets beslut, beteckning | gav 2019 EK01A–EK07, MED01–02, PERS14B (`las_excel.py forteckning`). Följer ibland rådets förslag där tinget beslutade annat – tingsprotokollet gäller före |
+| 2025 | Slack-canvaser "Motioner Mtr", "Motioner Org", "Motioner Eko Per" och "Motioner Med Fre Övr Utb" | en Word-fil per motion | behandlade t.o.m. Rikshemvärnsrådet |
+| 2025 tingets beslut | Slack, tråd från kansliet | Excel `utfall motioner.xlsx`: beteckning, rådets förslag, tingets beslut | läst med `scripts/las_excel.py beslut` till `tingsbeslut/2025.yml`; tre beteckningar skrivna utan bokstav (EK02, FRE05, PER03) |
+| 2009–2019 sammanställning | Slack, tråd från kansliet | Excel `motioner2.xlsx`: rubrik, år, kategori, rådets förslag, tingets beslut, beteckning | gav 2019 EK01A–EK07, MED01–02, PERS14B (`las_excel.py forteckning`). Följer ibland rådets förslag där tinget beslutade annat – tingsprotokollet gäller före |

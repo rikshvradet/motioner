@@ -62,14 +62,19 @@ Viktigast först: punkterna som påverkar sökningen.
 - [x] 2013: e-postadress i motionärsfältet (resten av fältet hålls fritt från kontaktuppgifter)
 - [x] "Om arkivet": nämn att äldre blanketter (före 2017) ofta saknar datum och förband
 - [x] Skydda `main`: PR och grönt bygge krävs, även för administratörer (2026-12-16). Kräv godkännande när fler får skrivrätt.
+- [x] Säkerhet i repot och organisationen (2026-12-16): tvåstegsverifiering krävs, secret scanning med push protection,
+      Dependabot-varningar och säkerhetsuppdateringar, bara squash-merge, grenen tas bort efter merge
 
 ## Lansering (motioner.medinflytande.se)
 - [ ] Kontaktuppgifter på sidan "Om arkivet" (`motioner/om.md`) – helst en funktionsadress hos rådet
 - [ ] Minst en ägare till i organisationen `rikshvradet`; ev. byte till företagsvillkoren när rådet tar över
+- [ ] Byt organisationens visningsnamn (nu "Motionsarkivet – Rikshemvärnstinget") till rådets när rådet tar över
 - [ ] Domänen: lägg in `motioner.medinflytande.se` under Settings → Pages → Custom domain, be DNS-ansvarig om
-      CNAME `motioner` → `rikshvradet.github.io`, slå sedan på *Enforce HTTPS*
+      CNAME `motioner` → `rikshvradet.github.io`, slå sedan på *Enforce HTTPS*.
+      Verifiera också domänen i organisationen (Settings → Pages, en TXT-post), så att ingen annan kan ta över subdomänen
 - [ ] Ta bort `noindex: true` i `mkdocs.yml` så att sökmotorer hittar sidan
-- [ ] Byt `site_url` i `mkdocs.yml` till `https://motioner.medinflytande.se/`
+- [ ] Byt `site_url` i `mkdocs.yml` till `https://motioner.medinflytande.se/`, och den gamla adressen i README.md,
+      CONTRIBUTING.md och `.github/ISSUE_TEMPLATE/` (config.yml, fel-i-motion.yml) samt repots *Website*-fält
 - [ ] Länk från rådets sida "Motioner & protokoll"
 - [ ] Lämna över `underlag/` (fullständiga protokoll med bilagor, ca 140 MB) till rådet
 

@@ -1,0 +1,11 @@
+# Tillfälligt underlag för analys – checkas inte in
+underlag/
+~$*.docx
+.DS_Store
+.venv/
+__pycache__/
+site/
+
+# Hemligheter
+.env
+*.pem

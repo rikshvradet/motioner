@@ -1,0 +1,65 @@
+# Nästa steg
+
+Saker vi inte får glömma. Bocka av när de är klara.
+
+Läge 2026-12-01: 1 161 motioner inlästa från 2005–2025. 2011 är bara en förteckning (76 motioner utan motionstext), liksom 2019 EK01A–EK07, MED01–02 och PERS14B (ur Excel).
+
+## Underlag att samla in
+- [ ] Hämta **2003** (och ev. äldre) från den andra datorn
+- [ ] Leta upp de riktiga **2011**-motionerna (finns nu bara som förteckning ur protokollet) – mappen `underlag/motioner/2011/` innehåller 2009 års motioner
+      (rubrikerna säger "Motion 2009", 1438 av 1443 textrader identiska) och läses inte in
+- [ ] **Tingsprotokoll** som saknas (lägg i `underlag/protokoll/<år>/`, se [NYTT_TINGSAR.md](NYTT_TINGSAR.md)):
+  - [x] **2025** – tingets beslut ur Excel-sammanställningen `utfall motioner.xlsx` (Slack). Tingsprotokollet saknas fortfarande.
+  - [ ] **2023** (har redan beslutslistan, men protokollet behövs för uppföljningen)
+  - [ ] **2005 bilaga 3–4** – sammanställningen av motioner med tingsbeslut
+  - [ ] **Uppföljningsbilagorna** – redovisningen av förra tingets motioner (finns inlagd för 2009 och 2019, se `uppfoljning/`):
+        2001 (för 1999), 2009 bil 2 (2007), 2013 U-bil 3 (2011), 2015 och 2017 U-bil 3 (2013, 2015), 2019 bilaga 3 (2017),
+        2023 (2021). Tidigare ting redovisade muntligt enligt protokollen.
+- [ ] **Motioner som saknas i arkivet** men finns i tingsprotokollet:
+  - [ ] **2021** – 65 av 124, i alla kategorier. Arkivet har bara bifallna motioner (59); saknas gör bl.a. alla 35 besvarade och 16 avslagna. Underlaget verkar ha varit bara bifallna – fråga efter hela motionsunderlaget.
+  - [ ] **2019** – motionstexterna till EK01A–EK07, MED01–02 och PERS14B (finns nu bara som förteckningsposter)
+  - [ ] 2009 MI01–MI04 (Medinflytande), 2013 M32 och M35, 2007 MI01 och IR06 (behandlade i protokollet)
+
+## Beslut att ta
+- [x] **Personuppgifter**: motionärernas namn får visas (2026-12-01).
+      Telefonnummer tas bort ur fältet `motionar` vid inläsningen (2026-12-01). De står kvar i motionstexten och i original.pdf.
+- [x] **Var webbplatsen ska ligga** (2026-12-16): GitHub Pages från ett publikt repo i organisationen `rikshvradet`,
+      senare på motioner.medinflytande.se. Inget lösenord. Nytt repo med ren historik; hv-develop/hv-motion blir privat arkiv.
+- [x] Hemadressen i 2019-MTR16A maskerad i original.pdf och källfilen (2026-12-16)
+- [x] Originalfilerna ligger i git (2026-11-27)
+- [x] Kategori följer kansliets prefix i beteckningen före motionärens val i formuläret (2026-11-27)
+
+## Att granska
+- [x] 2007-MT03 – rubriken "TS9000 kompatibelt hemvärn" ur sidans fot och kansliets sammanställning
+- [ ] **2007 års beslut** – 30 av 72 handmatchade mot protokollet, se kommentaren i [tingsbeslut/2007.yml](tingsbeslut/2007.yml).
+      Kvar: alla E (24, tematiska grupper utan ledtrådar), IR01, IR07, IR08, MT01, MT04–06, MT09–13, P13, U01–U04.
+      Kräver 2007 års RiksHvR-yttranden eller utskottens handlingar, där motionerna står med protokollets nummer.
+- [x] 2011-E09B – förteckningen (bilaga 5) säger avslag, tingsprotokollet besvarad
+- [ ] 2009 – protokollet skriver "B" för både bifall och besvarad; där gäller motionens egen kryssruta.
+- Rättelser görs i `rattelser.yml`.
+
+## Lansering (motioner.medinflytande.se)
+- [ ] Kontaktuppgifter på sidan "Om arkivet" (`motioner/om.md`) – helst en funktionsadress hos rådet
+- [ ] Minst en ägare till i organisationen `rikshvradet`; ev. byte till företagsvillkoren när rådet tar över
+- [ ] Domänen: lägg in `motioner.medinflytande.se` under Settings → Pages → Custom domain, be DNS-ansvarig om
+      CNAME `motioner` → `rikshvradet.github.io`, slå sedan på *Enforce HTTPS*
+- [ ] Ta bort `noindex: true` i `mkdocs.yml` så att sökmotorer hittar sidan
+- [ ] Länk från rådets sida "Motioner & protokoll"
+- [ ] Lämna över `underlag/` (fullständiga protokoll med bilagor, ca 140 MB) till rådet
+
+## Att bygga senare
+- [ ] Koppla motioner över år (`relaterade`) – samma fråga som återkommer ting efter ting
+- [ ] Taggar per motion
+- [ ] MkDocs Material når end of life 2027-05-05 – efterföljaren Zensical ska kunna läsa samma `mkdocs.yml` (ej provat)
+
+## Klart
+- [x] Inläsning 2021–2025 (`scripts/importera.py`) och 2005–2019 (`scripts/importera_samlad.py`)
+- [x] Sökbar webbplats lokalt (MkDocs Material, `mkdocs serve`)
+- [x] Tingsprotokollen 2009–2021 inlästa som facit för `beslut` (`scripts/las_protokoll.py`, 2026-12-01).
+      Kontroll mot motionerna: 2013 94/95, 2015 130/130, 2017 103/103, 2019 124/124, 2021 53/53 lika;
+      2009 32/36 (de 4 avvikande + 2009-P02 rättade efter protokollet). Gav beslut till 2009-P02, 2015-MTR35,
+      2019-MTR43 och 2019-ÖVR13.
+
+## Övrigt
+- [x] Pushat till GitHub (privat repo hv-develop/hv-motion, 2026-11-27; finns kvar som arkiv med full historik)
+- [x] Publikt repo rikshvradet/motioner med ren historik och webbplatsen på GitHub Pages (2026-12-16)

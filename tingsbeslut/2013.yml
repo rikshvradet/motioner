@@ -1,0 +1,305 @@
+# Tingets beslut per motion ur Protokoll fört Vid rikshemvärnsting 2013.pdf. Skapad av scripts/las_protokoll.py – rätta inte här,
+# utan i rattelser.yml.
+E01:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+E02:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+E03:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+E04:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag med utskottets tillägg att det är viktigt att upphandlingar genomförs på ett korrekt sätt.
+E05:
+  beslut: Avslag
+  text: 'Beslut enligt rådet och utskottet, avslag:'
+E06:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+E07:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+E08B:
+  beslut: Avslag
+  text: 'Beslut enligt rådet och utskottet, avslag:'
+E08C:
+  beslut: Bifall
+  text: 'Beslut enligt utskottet, bifall med följande tillägg: Rådet uppdras att arbeta för att ta fram en annan ersättningsform som är bättre anpassad till dagens utbildningssystem, och att en sådan ersättningsform tillämpas likadant över hela landet.'
+E08D:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+E09:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+IR01:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+IR02:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+IR03:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+IR04:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M01:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad med utskottets tillägg att rikshemvärnsrådet uppdras bevaka att frågan tas upp i arbetet med
+M02:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M03:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M04:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M05:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M06:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M07A:
+  beslut: Bifall
+  text: Proposition att M 7.1-7.3 behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+M07B:
+  beslut: Bifall
+  text: Proposition att M 7.1-7.3 behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+M07C:
+  beslut: Bifall
+  text: Proposition att M 7.1-7.3 behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+M08:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+M09:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M10:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M11A:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+M11B:
+  beslut: Bifall
+  text: Beslut enligt rådet, bifall.
+M12:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+M13:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+M14:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag
+M15A:
+  beslut: Bifall
+  text: Proposition att M 15.1-15.2 behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+M15B:
+  beslut: Bifall
+  text: Proposition att M 15.1-15.2 behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+M16:
+  beslut: Besvarad
+  text: Beslut enligt utskottet, besvarad med tillägget att frågan ska beaktas i arbetet med KFS18.
+M17A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M17B:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall.
+M18:
+  beslut: Avslag
+  text: 'Beslut enligt rådet och utskottet, avslag med tillägget att: Utskottet anser i likhet med rikshemvärnsrådet att motionen ska avslås. Hjärtstartare/ Automated External Defibrillator är fredsmässig materiel och bör ej ingå i krigsorganisationen. Dock har förslagsställaren rätt i att AED bör finnas tillgänglig vid behov och utskottet ser med tillfredsställelse att rikshemvärnsrådet påbörjat införskaffandet.'
+M19:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M20:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M21:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M22:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M23:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M24:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M25:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M26:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall, med tillägget att all personal i FM ska behandlas lika.
+M27:
+  beslut: Besvarad
+  text: Beslut enligt utskottet, besvarad, med tillägget att Rikshemvärnsrådet bevakar att frågan tas upp i arbetet med KFS18.
+M28:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M29:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M30:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+M31:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad
+M32:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall, med tillägget att all personal ska ha vapnet lätt gripbart.
+M33:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad
+M34:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+M35:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall, med utskottets tillägg att det är av stor vikt att FM har samma syn på all personal. ill
+MI01:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MI02:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+O01:
+  beslut: null
+  osaker: två beslut i samma stycke – en beteckning saknas troligen
+  text: Beslut enligt rådet och utskottet, avslag. Beslut enligt rådet och utskottet, avslag med utskottets tillägg att frågan är viktig och bör beaktas i kommande utredningar.
+O03A:
+  beslut: Avslag
+  text: Proposition att O 3.1-3.3 behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, avslag.
+O03B:
+  beslut: Avslag
+  text: Proposition att O 3.1-3.3 behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, avslag.
+O03C:
+  beslut: Avslag
+  text: Proposition att O 3.1-3.3 behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, avslag.
+O04:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+O05:
+  beslut: Avslag
+  text: Beslut enligt utskottet, avslag med tillägget att frågan bör beaktas i kommande utredningar gällande hundtjänstbefälens utbildningsgång och rekrytering av dessa.
+O06:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+O07:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag med tillägget att utskottet vill trycka på sista meningen i rådets yttrande att frågan bör vara vägledande i kommande utredningar.
+O08A:
+  beslut: Besvarad
+  text: Proposition att O 8.1-8.2 behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, besvarad.
+O08B:
+  beslut: Besvarad
+  text: Proposition att O 8.1-8.2 behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, besvarad.
+O09:
+  beslut: Avslag
+  text: Beslut enligt utskottet, avslag med tillägget att behovet av utbildningstid för båtplutonerna bör utredas.
+O10:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+O11:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+O12:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+P01:
+  beslut: null
+  osaker: två beslut i samma stycke – en beteckning saknas troligen
+  text: Beslut enligt rådet och utskottet, besvarad, med utskottets tillägg att det är viktigt att alla utbildningsgrupper känner till dessa bestämmelser. Beslut enligt utskottet, bifall med noteringen att kostnaden inte alls är omotiverad hög. Det är viktigt att vi visar att vi är samma Försvarsmakt. Beslut enligt rådet och utskottet, besvarad.
+P04A:
+  beslut: Bifall
+  text: Proposition att P 4.1-4.2 behandlas gemensamt, bifall. Beslut enligt utskottet, bifall med tillägget att rikshemvärnsrådet åläggs arbeta för en lösning på frågeställningen då detta är ett rikstäckande problem.
+P04B:
+  beslut: Bifall
+  text: Proposition att P 4.1-4.2 behandlas gemensamt, bifall. Beslut enligt utskottet, bifall med tillägget att rikshemvärnsrådet åläggs arbeta för en lösning på frågeställningen då detta är ett rikstäckande problem.
+P04C:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+P05A:
+  beslut: Avslag
+  text: 'Proposition att P 5.1-5.2 behandlas gemensamt, bifall. Beslut enligt utskottet, avslag med följande tillägg: utskottet anser att rikshemvärnsrådets yttrande "att drivkraften inte sker mot bakgrund av möjlighet till ekonomisk ersättning" är felaktig och att frågan är viktig men för komplex för att direkt kunna bifalla motionen. Utskottet anser att nuvarande system är väldigt fyrkantigt vilket leder till flertalet avarter vilka skiljer sig från utbildningsgrupp till utbildningsgrupp.'
+P05B:
+  beslut: Avslag
+  text: 'Proposition att P 5.1-5.2 behandlas gemensamt, bifall. Beslut enligt utskottet, avslag med följande tillägg: utskottet anser att rikshemvärnsrådets yttrande "att drivkraften inte sker mot bakgrund av möjlighet till ekonomisk ersättning" är felaktig och att frågan är viktig men för komplex för att direkt kunna bifalla motionen. Utskottet anser att nuvarande system är väldigt fyrkantigt vilket leder till flertalet avarter vilka skiljer sig från utbildningsgrupp till utbildningsgrupp.'
+P06:
+  beslut: Besvarad
+  text: 'Beslut enligt utskottet, besvarad med följande tillägg: rikshemvärnsrådet uppdras att arbeta för att ta fram ett kontrakt som medger placering på hemvärnsförband under befattningsutbildning.'
+P07:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+P08:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+P09:
+  beslut: Besvarad
+  text: 'Beslut enligt utskottet, besvarad med följande tillägg: rättssäkerheten för personal inom Hemvärnet måste förbättras. RiksHvrådet uppdras att aktivt jobba med frågan samt avrapporterar till kommande ting hur arbetet har fortskridit.'
+P10:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+P11:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+U01:
+  beslut: Avslag
+  text: 'Beslut enligt utskottet, avslag med följande tillägg: utskottet förordar att största delen av GMU genomförs under sommarperioden.'
+U02:
+  beslut: null
+  osaker: två beslut i samma stycke – en beteckning saknas troligen
+  text: 'Beslut enligt utskottet, avslag med följande tillägg: det finns redan möjlighet att gå gruppchef 2. Personlig utvecklingsplan styr utbildningsbehov. Beslut enligt utskottet, besvarad genom att utvärdering av provet pågår. Tinget kräver att nya direktiv levereras under 2014.'
+U04:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+U05:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+U06:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+U07:
+  beslut: Bifall
+  text: 'Beslut enligt utskottet, bifall med följande tillägg: rikshemvärnsrådets yttrande besvarar inte frågan att kursbeskrivningen bör vara lättförståelig för att den enskilde och arbetsgivaren skall se nytta och bevilja ledighet för utbildningen.'
+U08:
+  beslut: Avslag
+  text: Beslut enligt utskottet, avslag med tillägget att rikshemvärnsrådet ges i uppdrag att analysera förutsättningarna för en gemensam utbildningsportal.
+U09:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+U10:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+U11:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+U12:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+U13:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+U14:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+U15:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall med tillägget att rikshemvärnsrådet uppdras att tillsätta en arbetsgrupp som driver frågan.
+U16A:
+  beslut: Bifall
+  text: Proposition att U 16.1-16.2 behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+U16B:
+  beslut: Bifall
+  text: Proposition att U 16.1-16.2 behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+U17:
+  beslut: Besvarad
+  text: 'Beslut enligt utskottet, besvarad med följande tillägg: rikshemvärnsrådet uppdras att aktivt delta i arbetet med utformande av distansutbildning och nyttjande av modern teknik.'

@@ -1,0 +1,194 @@
+# Tingets beslut per motion ur Protokoll fört Vid rikshemvärnsting 2009.pdf. Skapad av scripts/las_protokoll.py – rätta inte här,
+# utan i rattelser.yml.
+E01A:
+  beslut: Avslag
+  text: 'Utskottets yttrande: Avslag Beslut: Avslag'
+E01B:
+  beslut: Avslag
+  text: 'Utskottets yttrande: Avslag Beslut:Avslag'
+E01C:
+  beslut: Avslag
+  text: 'Utskottets yttrande: Avslag Beslut: Avslag'
+E02:
+  beslut: null
+  text: 'Utskottets yttrande: Enl rådet Beslut: enl rådet'
+E03:
+  beslut: null
+  text: Utskottets yttrande Beslut
+E04:
+  beslut: Avslag
+  text: 'Utskottets yttrande. Avslag Beslut: Avslag'
+E05:
+  beslut: null
+  text: Utskottets yttrande Beslut
+E06:
+  beslut: Besvarad
+  text: 'Utskottets yttrande: Frågan besvarad Beslut: Enl utskottet'
+E07:
+  beslut: null
+  text: 'Utskottets yttrandeB Beslut: B'
+E08:
+  beslut: null
+  text: 'Utskottets yttrande: Beslut:'
+IR01:
+  beslut: Besvarad
+  text: Utskottets yttrande besvarad Beslut enl ovan
+IR02:
+  beslut: Bifall
+  text: 'Utskottets yttrande: Bifalles Beslut: B'
+IR03:
+  beslut: null
+  text: 'Utskottets yttrande: B Beslut: B'
+IR04:
+  beslut: null
+  text: 'Utskottets yttrande: B Beslut: B'
+IR05:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A Beslut: A'
+M01:
+  beslut: null
+  text: 'Utskottets yttrande.B Beslut: B'
+M02:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A Beslut:A'
+M03:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A Beslut: A'
+M04A:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A med kommentar Beslut:'
+M04B:
+  beslut: Besvarad
+  text: 'Utskottets yttrande: anses besvarad Beslut: B'
+M05:
+  beslut: Bifall
+  text: 'Utskottets yttrande: bifalles med kommentar Beslut:B utskott'
+M06:
+  beslut: Bifall
+  text: 'Utskottets yttrande: ändras till bifall med kommentar Beslut:  B enl utskott'
+M07:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A BeslutA'
+M08A:
+  beslut: Avslag
+  text: 'Utskottets yttrande A med kommentar Beslut: Enl utskott'
+M08B:
+  beslut: null
+  text: 'Utskottets yttrande:  enl 8,1 Beslut: enl 8,1'
+M08C:
+  beslut: null
+  text: 'Utskottets yttrande: enl 8.1 Beslut Enl 8,1'
+M09A:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A Beslut: A M 9,2: A Utskottets yttrande: A BeslutA'
+M10:
+  beslut: Besvarad
+  text: Utskottets yttrandeBesv Beslut Besv
+M11:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A Beslut: A'
+M12:
+  beslut: Besvarad
+  text: 'Utskottets yttrande: Besvarad med kommentar Beslut: enl ovan'
+M13:
+  beslut: Besvarad
+  text: 'Utskottets yttrande: Besvarad Beslut: besv'
+M14:
+  beslut: Besvarad
+  text: 'Utskottets yttrande: Besvarad med kommentar Beslut: enl ovan'
+M15A:
+  beslut: Besvarad
+  text: 'Utskottets yttrande: besv Beslut: besv'
+M15B:
+  beslut: Besvarad
+  text: 'Utskottets yttrande. Besv Beslut: besv'
+M16A:
+  beslut: Bifall
+  text: 'Utskottets yttrande: bifall Beslut'
+M16B:
+  beslut: null
+  text: Utskottets yttrande Beslut
+M17:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A Beslut: A'
+M18:
+  beslut: null
+  text: 'Utskottets yttrande: B med kommentar Beslut: enl utskott'
+MI01:
+  beslut: null
+  text: Utskottets yttrande Beslut
+MI02:
+  beslut: null
+  text: Utskottets yttrande Beslut u
+MI03:
+  beslut: Avslag
+  text: Utskottets yttrande Beslutskotteta avslag tillägg
+MI04:
+  beslut: Avslag
+  text: 'Utskottets yttrande Beslut: avslag'
+O01:
+  beslut: null
+  text: 'Utskottets yttrande: B Beslut: B'
+O02:
+  beslut: null
+  text: 'Utskottets yttrande: B Beslut: B'
+O03:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A Beslut: A'
+O04:
+  beslut: null
+  text: 'Utskottets yttrande: B med kommentar Beslut: B'
+O05:
+  beslut: null
+  text: 'Utskottets yttrande: B Beslut: B'
+O06A:
+  beslut: null
+  text: 'Utskottets yttrande: B med kommentar Beslut: B'
+O06B:
+  beslut: null
+  text: 'Utskottets yttrande: B med kommentar Beslut: B'
+P01:
+  beslut: null
+  text: 'Utskottets yttrande: B Beslut: B'
+P02:
+  beslut: Avslag
+  text: 'Utskottets yttrande: BeslutA'
+P03A:
+  beslut: Avslag
+  text: 'Utskottets yttrande: Beslut:AV'
+P03B:
+  beslut: Avslag
+  text: 'Utskottets yttrande Avslag Beslut: A'
+P03C:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A Beslut A'
+P04:
+  beslut: null
+  text: 'Utskottets yttrande: Beslut: enl utskott'
+P05:
+  beslut: Bifall
+  text: 'Utskottets yttrande: Bifall Beslut: B'
+U01:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A Beslut: A'
+U02:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A Beslut: A'
+U03:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A Beslut: A'
+U04:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A Beslut: A'
+U05:
+  beslut: Avslag
+  text: 'Utskottets yttrande: A Beslut: A'
+U06A:
+  beslut: Besvarad
+  text: 'Utskottets yttrande:d Besvara Beslut: enl ovan'
+U06B:
+  beslut: null
+  text: Utskottets yttrande Beslut
+U07A:
+  beslut: Besvarad
+  text: 'Utskottets yttrande: Besvarad Beslut: enl ovan'

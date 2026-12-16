@@ -1,0 +1,5 @@
+# Låsta versioner så att bygget på GitHub blir likadant som lokalt. Uppdatera medvetet.
+mkdocs==1.6.1
+mkdocs-material==9.8.2
+pymupdf==2.2
+PyYAML==6.0.4

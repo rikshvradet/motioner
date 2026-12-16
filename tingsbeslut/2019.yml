@@ -1,0 +1,445 @@
+# Tingets beslut per motion ur Protokoll fört Vid rikshemvärnsting 2019.pdf. Skapad av scripts/las_protokoll.py – rätta inte här,
+# utan i rattelser.yml.
+EK01A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+EK01B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+EK02:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall.
+EK03:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+EK04:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+EK06:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+EK07:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+FRU01:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+FRU02:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MED01:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MED02:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR01:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR02A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR02B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR03A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR03B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR03C:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR03D:
+  beslut: null
+  osaker: två beslut i samma stycke – en beteckning saknas troligen
+  text: Beslut enligt rådet och utskottet, besvarad. Beslut enligt rådet och utskottet, besvarad. Beslut enligt rådet och utskottet, bifall.
+MTR06:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR07:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR08A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR08B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR09A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR09B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR10:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR11:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR12:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR13A:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR13B:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR14A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR14B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR15:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR16A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR16B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR17A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR17B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR17C:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR18:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR19:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR20:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR21:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR22A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR22B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR23:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR24A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR24B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR24C:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR24D:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR25A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR25B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR25C:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR26:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR27:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR28A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR28B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR29:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR30:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR31A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR31B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR32:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR33:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR34A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR34B:
+  beslut: null
+  osaker: två beslut i samma stycke – en beteckning saknas troligen
+  text: Beslut enligt rådet och utskottet, besvarad. Beslut enligt rådet och utskottet, besvarad. Med tillägg om redaktionell ändring.
+MTR34D:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR35:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag. Med tillägg om redaktionell ändring.
+MTR36:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR37A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR37B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR37C:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR38:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR39:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR40:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR41:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR42:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR43:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR44:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR45:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR46:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR47:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR48:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR49:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR50:
+  beslut: null
+  osaker: två beslut i samma stycke – en beteckning saknas troligen
+  text: Beslut enligt rådet och utskottet, besvarad. MIR S1 Beslut enligt rådet och utskottet, bifall.
+ORG01:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG02A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG02B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG03:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG04:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG05:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+ORG06:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG07A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG07B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG08A:
+  beslut: null
+  osaker: två beslut i samma stycke – en beteckning saknas troligen
+  text: Beslut enligt rådet och utskottet, besvarad. Beslut enligt rådet och utskottet, besvarad.
+ORG08C:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG08D:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG09:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG10:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG11:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+PERS01:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+PERS02A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS02B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS03A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS03B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS03C:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS03D:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS03E:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS04A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS04B:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+PERS04C:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS05B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS06:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS07:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+PERS08:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS09A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS09B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS10:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS11:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS12:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+PERS13:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+PERS14A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS14B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+PERS15:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+PERS16:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+UTB01:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+UTB02:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+UTB03:
+  beslut: null
+  osaker: två beslut i samma stycke – en beteckning saknas troligen
+  text: Beslut enligt rådet och utskottet, bifall. UTB 04-05 Beslut enligt rådet och utskottet, bifall. Beslut enligt rådet och utskottet, bifall.
+UTB07A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+UTB07B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+UTB07C:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ÖVR01:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ÖVR02:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ÖVR03:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ÖVR04:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ÖVR05:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ÖVR06:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ÖVR07:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ÖVR08:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall.
+ÖVR09:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+ÖVR10A:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall.
+ÖVR10B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ÖVR10C:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ÖVR11:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ÖVR12:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ÖVR13:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ÖVR14:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ÖVR15:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ÖVR16:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.

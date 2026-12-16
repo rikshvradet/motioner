@@ -1,0 +1,45 @@
+# Tingets beslut 2007, HANDMATCHADE mot Protokoll fört Vid rikshemvärnsting 2007.pdf (§ 6). Kör inte
+# scripts/las_protokoll.py 2007 – det skriver över filen. Rätta i rattelser.yml.
+#
+# Protokollet anger bara nummer, utan rubriker, och grupperar likartade motioner (E 1.1–1.5, MT 3.1–3.3 …).
+# Numren följer blanketternas beteckningar (arkivets), där grupperade motioner flyttats fram. Med här är bara
+# motioner där matchningen är säker eller där alla möjliga kandidater fick samma beslut:
+#   MI   protokollets MI 3 "utgår då beslut tagits angående proposition nr 1" (ombudsmannen) = MI03.
+#   P    P 1–P 12 i ordning: P 8 "regeln föråldrad" (bostadskontroll) och P 12 "delegation … utbgrp" stämmer. P13 saknas i protokollet.
+#   IR   IR 2 "avser hela riket … rekryteringskampanj" = IR02, IR 5 "inhämta denna info" = IR05; IR 3.1–IR 4 är alla bifall.
+#   MT   MT 2.1 (debatt om infanteriets uppgifter) = MT02, Ra 180-gruppen MT 3.1–3.3 = MT03/MT08 m.fl.,
+#        MT 6 (Södertörn yrkar bifall "30-40", dvs. tlb 30/40) = MT07 fordon.
+#   O    O 2.1–2.4 = de fyra stabsmotionerna (O02, O03, O04, O07), O 3 = O05.
+#   U    U 3.1–3.2 "KFÖ-vecka" = U05, U06.
+# Inte med: E (24 motioner i tematiska grupper utan ledtrådar), IR01, IR07, IR08, MT01, MT04–06, MT09–13,
+# MI03 (utgick), P13, U01–U04.
+P01: {beslut: Besvarad, text: 'P 1: RiksHvr besvarad, tinget enligt rikshemvärnsrådets förslag'}
+P02: {beslut: Bifall, text: 'P 2: RiksHvr bifalles, tinget enligt rikshemvärnsrådets förslag'}
+P03: {beslut: Avslag, text: 'P 3: RiksHvr avslag, tinget enligt rikshemvärnsrådets förslag'}
+P04: {beslut: Avslag, text: 'P 4: RiksHvr avslag, tinget enligt rikshemvärnsrådets förslag'}
+P05: {beslut: Bifall, text: 'P 5: RiksHvr bifall, tinget enligt rikshemvärnsrådets förslag'}
+P06: {beslut: Avslag, text: 'P 6: RiksHvr avslag, tinget enligt rikshemvärnsrådets förslag'}
+P07: {beslut: Bifall, text: 'P 7: RiksHvr bifall, tinget enligt rikshemvärnsrådets förslag'}
+P08: {beslut: Bifall, text: 'P 8: RiksHvr avslag. Utskottets förslag: Bifall. Motiv: Regeln föråldrad mht Kompch. Beslut: enl utskott'}
+P09: {beslut: Avslag, text: 'P 9: RiksHvr avslag, tinget enligt rikshemvärnsrådets förslag'}
+P10: {beslut: Besvarad, text: 'P 10: RiksHvr besvarad, tinget enligt rikshemvärnsrådets förslag'}
+P11: {beslut: Besvarad, text: 'P 11: RiksHvr besvarad, tinget enligt rikshemvärnsrådets förslag'}
+P12: {beslut: Besvarad, text: 'P 12: RiksHvr avslag. Utskottets förslag: Motionen besvarad med tillägg: beslut delegation utbgrpc, ansvar kompch, batch som idag. Uppgift kan delegeras vid resp utbgrupp. Beslut: enl utskott'}
+IR02: {beslut: Avslag, text: 'IR 2: RiksHvr avslag. Utskottet: motionen avser hela riket; uppdra åt rådet att centralt publicera en professionell rekryteringskampanj. Beslut: avslag'}
+IR03: {beslut: Bifall, text: 'IR 3.1/3.2: RiksHvr bifall, tinget enligt rikshemvärnsrådets förslag'}
+IR04: {beslut: Bifall, text: 'IR 3.2/IR 4: RiksHvr bifall, tinget enligt rikshemvärnsrådets förslag'}
+IR05: {beslut: Bifall, text: 'IR 5: RiksHvr bifall. Utskottet: enl HvR med ändring, inhämta denna info. Beslut: enl HvR och utskottets ändringsförslag'}
+MI02: {beslut: Besvarad, text: 'MI 2: RiksHvr besvarad, utskottet enl HR, beslut enl HR'}
+MI04: {beslut: Avslag, text: 'MI 4: RiksHvr avslag, utskottet enl HR, beslut enl HR'}
+MT02: {beslut: Avslag, text: 'MT 2.1: RiksHvr avslag, utskottet enl HR. Sven Vingbro tillstyrker (infanteriuppgifter). Beslut: enl HR'}
+MT03: {beslut: Besvarad, text: 'MT 3.1–3.3: RiksHvr bifall, utskottet besvarad. Beslut: enl utskottets yttrande, besvarad'}
+MT07: {beslut: Besvarad, text: 'MT 6: RiksHvr besvarad, utskottet besvarad. Södertörn yrkar bifall (30-40). Beslut: enl HR'}
+MT08: {beslut: Besvarad, text: 'MT 3.1–3.3: RiksHvr bifall, utskottet besvarad. Beslut: enl utskottets yttrande, besvarad'}
+O01: {beslut: Avslag, text: 'O 1: RiksHvr avslag, tinget enligt rikshemvärnsrådets förslag'}
+O02: {beslut: Avslag, text: 'O 2.1–2.4: RiksHvr avslag, tinget enligt rikshemvärnsrådets förslag'}
+O03: {beslut: Avslag, text: 'O 2.1–2.4: RiksHvr avslag, tinget enligt rikshemvärnsrådets förslag'}
+O04: {beslut: Avslag, text: 'O 2.1–2.4: RiksHvr avslag, tinget enligt rikshemvärnsrådets förslag'}
+O05: {beslut: Besvarad, text: 'O 3: RiksHvr avslag. Utskottet: med rikshemvärnsrådets yttrande bör motionen anses som besvarad. Beslut: enligt utskottets förslag'}
+O07: {beslut: Avslag, text: 'O 2.1–2.4: RiksHvr avslag, tinget enligt rikshemvärnsrådets förslag'}
+U05: {beslut: Besvarad, text: 'U 3.1/3.2: RiksHvr avslag. Utskottet: samma princip, går ej att fatta beslut då de är föremål för studier; HR uppdras följa studierna. Motionen besvarad. Beslut: besvarad enligt utskottet'}
+U06: {beslut: Besvarad, text: 'U 3.1/3.2: RiksHvr avslag. Utskottet: samma princip, går ej att fatta beslut då de är föremål för studier; HR uppdras följa studierna. Motionen besvarad. Beslut: besvarad enligt utskottet'}

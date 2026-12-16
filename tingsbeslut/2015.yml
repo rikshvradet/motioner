@@ -1,0 +1,395 @@
+# Tingets beslut per motion ur Protokoll fört Vid rikshemvärnsting 2015.pdf. Skapad av scripts/las_protokoll.py – rätta inte här,
+# utan i rattelser.yml.
+ADM01A:
+  beslut: Besvarad
+  text: Proposition om att ADM 01A-C behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, besvarad.
+ADM01B:
+  beslut: Besvarad
+  text: Proposition om att ADM 01A-C behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, besvarad.
+ADM01C:
+  beslut: Besvarad
+  text: Proposition om att ADM 01A-C behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, besvarad.
+ADM02:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ADM03:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ADM04:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ADM05:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ERS01A:
+  beslut: Bifall
+  text: Proposition om att ERS 01A-C behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+ERS01B:
+  beslut: Bifall
+  text: Proposition om att ERS 01A-C behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+ERS01C:
+  beslut: Bifall
+  text: Proposition om att ERS 01A-C behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+ERS01D:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ERS02A:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag med tillägg att Rikshemvärnstinget anser att det är principiellt fel att hemvärnspersonal, genom inkomstbortfall, betalar för sin hemvärnstjänstgöring.
+ERS02B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad enligt yttrande.
+ERS02C:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag med tillägg att Rikshemvärnstinget anser att det är principiellt fel att hemvärnspersonal, genom inkomstbortfall, betalar för sin hemvärnstjänstgöring.
+ERS02D:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+ERS03A:
+  beslut: Besvarad
+  text: Proposition om att ERS 03A-B behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, besvarad.
+ERS03B:
+  beslut: Besvarad
+  text: Proposition om att ERS 03A-B behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, besvarad.
+ERS03C:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+ERS04:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad med tillägg att Rikshemvärnstinget anser att det är orimligt att befattningshavare i Hemvärnet ska behöva ta ledigt från sina ordinarie arbeten för att sköta fredsadministration.
+ERS05:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+ERS06:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ERS07:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+ERS08:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag med tillägg att det är viktigt att rådet följer upp de problem som beskrivs i motionen.
+MED01A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad med betoning på vikten av att ersättarna involveras i större utsträckning än idag.
+MED01B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad med betoning på vikten av att ersättarna involveras i större utsträckning än idag.
+MED02A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MED02B:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MED03:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MED04:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MED05:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag med tillägg om att förtydliga hemvärnsombudsmannens roll.
+MTR01A:
+  beslut: Bifall
+  text: Proposition att MTR 01A-C behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+MTR01B:
+  beslut: Bifall
+  text: Proposition att MTR 01A-C behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+MTR01C:
+  beslut: Bifall
+  text: Proposition att MTR 01A-C behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+MTR02A:
+  beslut: Bifall
+  text: Proposition att MTR 02A-B behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+MTR02B:
+  beslut: Bifall
+  text: Proposition att MTR 02A-B behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+MTR03A:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR03B:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR04A:
+  beslut: Bifall
+  text: Proposition att MTR 04A-C behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+MTR04B:
+  beslut: Bifall
+  text: Proposition att MTR 04A-C behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+MTR04C:
+  beslut: Bifall
+  text: Proposition att MTR 04A-C behandlas gemensamt, bifall. Beslut enligt rådet och utskottet, bifall.
+MTR05A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR05B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR05C:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR06A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR06B:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR07:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR08:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR09:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR10:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR11:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR12:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall.
+MTR13:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR14:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR15:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR16A:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR16B:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall.
+MTR16C:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR17:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR18:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR19:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall.
+MTR20:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR21:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR22:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall.
+MTR23:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR24:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+MTR25:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR26:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR27:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR28:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR29:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR30:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR31:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag med ändring avseende formuleringen ”privat dator” i yttrande.
+MTR32:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad med tillägg om att belysa vikten av soldatens förslag och att skyndsamt arbeta med frågan.
+MTR33:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+MTR34:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR35:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+MTR36:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG01A:
+  beslut: Besvarad
+  text: Beslut enligt utskottet, besvarad med tillägg att antalet befattningar bestäms av riksdagen, förbandsklossarnas storlek och sammansättning regleras i KFS.
+ORG01B:
+  beslut: Besvarad
+  text: Beslut enligt utskottet, besvarad med tillägg att antalet befattningar bestäms av riksdagen, förbandsklossarnas storlek och sammansättning regleras i KFS.
+ORG02:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ORG03:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall med tillägg att genomlysning av hela hemvärnet, inte bara Hvund kompanier, bör ske.
+ORG04:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG05:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG06:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG07:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG08:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG09:
+  beslut: Besvarad
+  text: Beslut enligt utskottet, besvarad med tillägg att antalet befattningar bestäms av riksdagen, förbandsklossarnas storlek och sammansättning regleras i KFS.
+ORG10:
+  beslut: Besvarad
+  text: Beslut enligt utskottet, besvarad med tillägg att antalet befattningar bestäms av riksdagen, förbandsklossarnas storlek och sammansättning regleras i KFS.
+ORG11:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ORG12:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG13:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ORG14:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ORG15:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG16:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG17:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ORG18:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG19:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG20:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG21:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG22:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG23:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ORG24:
+  beslut: Besvarad
+  text: Beslut enligt utskottet, besvarad.
+ORG25:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ORG26:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall med tillägg om att ändra formuleringen plutonssjukvårdare till stridssjukvårdare.
+ORG27:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall med tillägg om att ändra formuleringen plutonssjukvårdare till stridssjukvårdare.
+ORG28:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ORG29:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad med tillägg om att Rikshemvärnsrådet ska se över sambandsläget för hemvärnsflyget.
+ORG30:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag men med tillägg att Rikshemvärnsrådet får i uppdrag att verka för att avtalet mellan FM och FFK blir föremål för översyn.
+ORG31:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad men med tillägg att Rikshemvärnsrådet får i uppdrag att verka för att avtalet mellan FM och FFK blir föremål för översyn.
+ORG32:
+  beslut: Besvarad
+  text: Beslut enligt utskottet, besvarad.
+ORG33:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ORG34:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag men med tillägg att Rikshemvärnsrådet får i uppdrag att verka för att avtalet mellan FM och FFK blir föremål för översyn.
+ORG35:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+ORG36:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+UTB01:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+UTB02:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall.
+UTB03:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+UTB04:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+UTB05:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+UTB06:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+UTB07:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+UTB08:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ÖVR01:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+ÖVR02:
+  beslut: Bifall
+  text: Beslut enligt utskottet, bifall.
+ÖVR03:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+ÖVR04:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+ÖVR05:
+  beslut: Bifall
+  text: Beslut enligt rådet och utskottet, bifall.
+ÖVR06:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ÖVR07:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad.
+ÖVR08:
+  beslut: Avslag
+  text: Beslut enligt rådet och utskottet, avslag.
+ÖVR09:
+  beslut: Besvarad
+  text: Beslut enligt rådet och utskottet, besvarad med tillägg att motionen tas med i utvecklingsarbetet av krigsförbanden.

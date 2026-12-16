@@ -15,7 +15,7 @@ original: original.pdf
 
 ## Förslag
 
-Hemvärnet övertar infanteriets symbol, de korslagda gevären. Denna symbol gestaltar idag Hemvär- nets inriktning, den väpnade striden. Vidare för denna symbol Hemvärnet närmare den övriga FM. Ett bra sätt att föra infanteriets tradition vidare och för oss Hemvärnssoldater att också känna en viss stolthet över vår symbol.
+Hemvärnet övertar infanteriets symbol, de korslagda gevären. Denna symbol gestaltar idag Hemvärnets inriktning, den väpnade striden. Vidare för denna symbol Hemvärnet närmare den övriga FM. Ett bra sätt att föra infanteriets tradition vidare och för oss Hemvärnssoldater att också känna en viss stolthet över vår symbol.
 
 ## Motiv
 

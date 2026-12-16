@@ -33,7 +33,7 @@ Motionen antagen på Attundalands bataljonsråd 2009-04-16.
 
 Livgardesgruppens Hemvärnsråds yttrande och beslut:
 
-Yttrande: Hemvärnsrådet instämmer i behovet av ett modernt belysningssystem till AK 4:an. Förslaget är möjligt att genomföra inom ramen för reglerna för befintlig utrustning och tilläggsmateriel. Hemvärnsrå- det föreslår ett stegvis införande.
+Yttrande: Hemvärnsrådet instämmer i behovet av ett modernt belysningssystem till AK 4:an. Förslaget är möjligt att genomföra inom ramen för reglerna för befintlig utrustning och tilläggsmateriel. Hemvärnsrådet föreslår ett stegvis införande.
 
 Beslut: Hemvärnsrådet beslutar att bifalla motionen samt att överlämna den till rikshemvärnsrådet
 

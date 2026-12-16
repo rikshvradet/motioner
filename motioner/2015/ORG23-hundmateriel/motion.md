@@ -36,8 +36,8 @@ Motionären tar upp frågor om hundens säkerhet t ex tasskydd och sjukvårdsats
 
 Förändringsförslag är inlämnat för att säkerställa att tasskydd kommer att finnas på förbandets U-lista som krigsplacerad materiel så snart detta är hanterat och upphandlat av FMV.
 
-PROD RIKSHV har redan initierat ett arbete med att se över på vilka nivåer som sjukvårdsmateriel ska tillföras och vilken utbildning som måste till i nära samarbete med Försvarsmak- tens chefsveterinär.
+PROD RIKSHV har redan initierat ett arbete med att se över på vilka nivåer som sjukvårdsmateriel ska tillföras och vilken utbildning som måste till i nära samarbete med Försvarsmaktens chefsveterinär.
 
 Redan idag finns det materiel/utrutning i förråd. Hundskor till hund finns att beställa av övningsledningen. Första förband, lika det som soldaten har, finns att hämta ut. Det handlar om planering inför en övning då dessa specialkomponenter måste beställas i tid av övningsledningen.
 
-Vid Rikshemvärnsting 2013 fanns en motion om hundsjukvårdare. Motionen bifölls. Rik- shemvärnsrådet stödjer inrättande av en arbetsgrupp för utredning av hundsjukvårdare. Rikshemvärnsrådet kommer att beakta motionen i samband med arbetet med KFS 18.
+Vid Rikshemvärnsting 2013 fanns en motion om hundsjukvårdare. Motionen bifölls. Rikshemvärnsrådet stödjer inrättande av en arbetsgrupp för utredning av hundsjukvårdare. Rikshemvärnsrådet kommer att beakta motionen i samband med arbetet med KFS 18.

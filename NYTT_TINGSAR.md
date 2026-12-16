@@ -104,6 +104,8 @@ Skriptet skriver ut en sammanfattning:
 - **Stämmer antalet** med beslutslistan eller med hur många motioner du laddade ner?
 - **`utan beslut`** – väntat om du saknar beslutslistan och motionerna inte är behandlade. Annars: titta på dem.
 - **`⚠`-rader** – läs dem. Dubbletter och utkast som hoppas över är normalt.
+- **Ändrades motioner från andra år?** Avstavningar ("hemvär- net") slås ihop med hjälp av orden i hela arkivet,
+  så ett nytt år kan göra att några fler rättas i äldre motioner. Det är väntat, men titta på dem.
 - **Öppna webbplatsen** ([Visa webbplatsen](README.md#visa-webbplatsen)) och titta på några motioner: stämmer rubrik,
   motionär och beslut med originalet?
 

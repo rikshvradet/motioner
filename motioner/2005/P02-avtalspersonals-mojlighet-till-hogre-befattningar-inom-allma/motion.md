@@ -24,7 +24,7 @@ original: original.pdf
 
 1 Vi vill att Livgardesgruppen aktivt arbetar för en öppnare syn på de militära men också civila kompetenser som finns hos all personal inom hemvärnsförbanden och att dessa kan tas tillvara fullt ut så att vi inte tappar kunskap, kompetens och framförallt intresse för att vara med om att föra hemvärnet framåt.
 
-2 Vi vill att Livgardesgruppens hemvärnsting skickar denna motion vidare till Rikshemvärn- stinget för att på riksplanet ta ställning till frågeställningen om inte all personal inom hemvärnet borde betraktas som lika när det gäller befattningar, givet rätt och likvärdig kompetens enligt ovan.
+2 Vi vill att Livgardesgruppens hemvärnsting skickar denna motion vidare till Rikshemvärnstinget för att på riksplanet ta ställning till frågeställningen om inte all personal inom hemvärnet borde betraktas som lika när det gäller befattningar, givet rätt och likvärdig kompetens enligt ovan.
 
 ## Motiv
 
@@ -58,4 +58,4 @@ Livgardesgruppens hemvärnsting beslöt  att godkänna motionen enligt hemvärns
 
 I huvudsak har MD-grptinget besvarat motionären i enlighet med i dag gällande bestämmelser.
 
-Personalförsörjningen av hemvärnsförbanden är en av de viktigaste faktorerna för att vidmakthålla hemvärnets förband och förmåga på lång sikt. Inom ramen för utredning ”Hem- värnet efter 2004” utarbetades alternativa utbildningsförslag till ordinarie vpl-utbildning. Aktuella förslag gavs dock ej utrymme i dåvarande FM-planeringsprocess. Efter detta har omstruktureringarna inom FM ytterligare accentuerat behovet av alternativa utbildningsformer (mindre vpl). Arbetet med dessa frågor har därmed återupptagits vid RIKSHV i kombination med en översyn av avtalsorganisationernas förmåga att personalförsörja enligt ställda utbildningsuppdrag.
+Personalförsörjningen av hemvärnsförbanden är en av de viktigaste faktorerna för att vidmakthålla hemvärnets förband och förmåga på lång sikt. Inom ramen för utredning ”Hemvärnet efter 2004” utarbetades alternativa utbildningsförslag till ordinarie vpl-utbildning. Aktuella förslag gavs dock ej utrymme i dåvarande FM-planeringsprocess. Efter detta har omstruktureringarna inom FM ytterligare accentuerat behovet av alternativa utbildningsformer (mindre vpl). Arbetet med dessa frågor har därmed återupptagits vid RIKSHV i kombination med en översyn av avtalsorganisationernas förmåga att personalförsörja enligt ställda utbildningsuppdrag.

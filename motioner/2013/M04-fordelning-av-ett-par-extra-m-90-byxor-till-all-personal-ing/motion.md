@@ -32,4 +32,4 @@ Bifalles!
 
 ## Rikshemvärnsrådets yttrande
 
-Som motionären beskriver kan ett högt stridsvärde bibehållas om soldaten håller sig torr och varm. Därför är det angeläget att soldaten har ett extra uniformsbyte tilldelat. För Insatsorga- nisation IO 14 anger utrustningskortet att 2 par fältbyxor ska utdelas till alla hemvärnssoldater.
+Som motionären beskriver kan ett högt stridsvärde bibehållas om soldaten håller sig torr och varm. Därför är det angeläget att soldaten har ett extra uniformsbyte tilldelat. För Insatsorganisation IO 14 anger utrustningskortet att 2 par fältbyxor ska utdelas till alla hemvärnssoldater.

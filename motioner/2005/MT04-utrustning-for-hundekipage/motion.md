@@ -26,7 +26,7 @@ Anskaffa och tilldela adekvat utrustning för hemvärnets hundekipage
 
 ## Motiv
 
-I dagsläget måste hundförarna själva bekosta utrustning som är nödvändig för militär tjänstgöring, t ex mat- och vattenskålar av plast, spårlinor, spårselar, värmefällar m m. Dessu- tom är hundförarens dricksflaska helt otillräcklig för att försörja både förare och hund under t ex ett patrulluppdrag. Många hundekipage ser ut som julgranar i mörkret eftersom de inte har utrustning som är anpassad för militärt bruk. Dessutom kan det inte vara meningen att denna personalkategori ska betala nödvändig utrustning själva.
+I dagsläget måste hundförarna själva bekosta utrustning som är nödvändig för militär tjänstgöring, t ex mat- och vattenskålar av plast, spårlinor, spårselar, värmefällar m m. Dessutom är hundförarens dricksflaska helt otillräcklig för att försörja både förare och hund under t ex ett patrulluppdrag. Många hundekipage ser ut som julgranar i mörkret eftersom de inte har utrustning som är anpassad för militärt bruk. Dessutom kan det inte vara meningen att denna personalkategori ska betala nödvändig utrustning själva.
 
 ## Hemvärnsrådets yttrande
 

@@ -24,7 +24,7 @@ original: original.pdf
 
 Godkänd skyddsvaktutbildning bör kunna markeras med ett ”ett övrigt tjänstetecken” enligt UniR FM 2003 sidan 254.
 
-Tecknet kan gärna kombineras med en färgkod, så att det tydligt framgår när behörigheten gäller. Ex- empelvis blått märke mellan 2009-2014. En sådan typ av tjänstetecken har bland annat använts av FRO för att markera utbildning och behörighet på TS 9000.
+Tecknet kan gärna kombineras med en färgkod, så att det tydligt framgår när behörigheten gäller. Exempelvis blått märke mellan 2009-2014. En sådan typ av tjänstetecken har bland annat använts av FRO för att markera utbildning och behörighet på TS 9000.
 
 Att i stället använda ett tygmärke på exempelvis vänster ärm har många nackdelar. Dels kan det ge intrycket av ett ständigt förordnande till skyddsvakt, vilket är fel, och dels kan det vara svårare att markera behörighetsperioden. Dessutom markeras en skyddsvakt i tjänst just med tyg i form av en armbindel, vid ett skyddsobjekt.
 

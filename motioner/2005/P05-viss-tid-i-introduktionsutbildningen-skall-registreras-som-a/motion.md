@@ -32,7 +32,7 @@ Rekryteras hvsoldaten i slutet av året blir den praktiska konsekvensen av detta
 
 Hemvärnsbataljon Stockholm hemställer att all tid som fullgörs under introduktionsutbildningen och som syftar till att ge kunskaper och färdigheter för att kunna verka som hemvärnssoldat skall registreras som avtalstid.
 
-Med utgångspunkt i vad som anförts här ovan, yrkar Hemvärnsbataljon Stockholm stöd för denna motion i Livgardesgruppens Hemvärnsråd, så den kan föras vidare till Rikshemvärn- stinget för beslut.
+Med utgångspunkt i vad som anförts här ovan, yrkar Hemvärnsbataljon Stockholm stöd för denna motion i Livgardesgruppens Hemvärnsråd, så den kan föras vidare till Rikshemvärnstinget för beslut.
 
 ## Hemvärnsrådets yttrande
 
@@ -48,7 +48,7 @@ Livgardesgruppens hemvärnsting beslöt att godkänna motionen och att överläm
 
 ## Rikshemvärnsrådets yttrande
 
-Beräkning av olika former av tid vid tjänstgöring i hemvärnet har givits en översyn under 2004—2005 inom ramen för årliga MD-grupp möten och regelbundna sk J7 möten.  Un- derlag har tagits fram genom AG PLIS  HV/FRIV med stöd från PLIKTVERKET och formulerades i remiss från HKV till bla MD staber och samtliga MD -grp skr 2004-05-03 23250:675 57). Skrivelsen behandlade gemensam rikssyn på tidredovisning i PLIS för maximering av dagers/år för musiker, intro och skyddsvaktsutbildning, redovisning av 100-tim avtal.
+Beräkning av olika former av tid vid tjänstgöring i hemvärnet har givits en översyn under 2004—2005 inom ramen för årliga MD-grupp möten och regelbundna sk J7 möten.  Underlag har tagits fram genom AG PLIS  HV/FRIV med stöd från PLIKTVERKET och formulerades i remiss från HKV till bla MD staber och samtliga MD -grp skr 2004-05-03 23250:675 57). Skrivelsen behandlade gemensam rikssyn på tidredovisning i PLIS för maximering av dagers/år för musiker, intro och skyddsvaktsutbildning, redovisning av 100-tim avtal.
 
 Senast presenterades dessa samordningspunkter vid MD-gruppmöte 2005 på HvSS varvid samtliga punkter utom redovisning av 100 tim avtal fastställdes för likformig tillämpning.
 

@@ -52,4 +52,4 @@ Befattningsbeskrivningen bör gås igenom om motionären anser att arbetsuppgift
 
 Generellt i Hemvärnet anses att avtalstiden inte räcker för de uppgifter vi ska utföra. I chefsrollen ligger en befattningspeng som ska täcka den tid som läggs ner på b la planering utöver avtalstid. Avtalstid och tid för befattning måste särskiljas.
 
-Rikshemvärnsrådet kommer attbeakta motionen i samband med arbete med KFS (Krigs För- bands Specifikation) 18.
+Rikshemvärnsrådet kommer attbeakta motionen i samband med arbete med KFS (Krigs Förbands Specifikation) 18.

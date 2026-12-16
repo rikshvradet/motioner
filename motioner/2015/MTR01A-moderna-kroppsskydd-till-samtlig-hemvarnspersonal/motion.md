@@ -22,7 +22,7 @@ original: original.pdf
 
 ## Förslag
 
-Att Rikshemvärnstinget beslutar att Rikshemvärnsrådet ska uppvakta Försvarsmakten i syfte att så snart som möjligt få till en tilldelning av moderna kroppsskydd med hög skyddsklass till samtliga hemvärnssoldater. Företrädesvis samma skydd som övriga soldater inom För- svarsmakten har.
+Att Rikshemvärnstinget beslutar att Rikshemvärnsrådet ska uppvakta Försvarsmakten i syfte att så snart som möjligt få till en tilldelning av moderna kroppsskydd med hög skyddsklass till samtliga hemvärnssoldater. Företrädesvis samma skydd som övriga soldater inom Försvarsmakten har.
 
 ## Motiv
 

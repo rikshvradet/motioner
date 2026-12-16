@@ -322,9 +322,11 @@ def utan_telefon(text):
 # Typsnittsrester ur PDF/Word: Calibris "ti"-ligatur blir "Ɵ", Symbol-typsnittets punkt blir U+F0B7.
 LIGATURER = str.maketrans({'Ɵ': 'ti', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬀ': 'ff', 'ﬃ': 'ffi', 'ﬄ': 'ffl', '': '•'})
 # Avstavning vid radbrytning som blivit "hemvär- net". Inte "bataljon- och kompanistab".
-AVSTAVNING = re.compile(r'\b([a-zåäö]{2,})- (?!(?:och|eller|samt|resp|respektive|som|till|men)\b)([a-zåäö]{2,})')
+AVSTAVNING = re.compile(r'\b([A-ZÅÄÖa-zåäö][a-zåäö]+)- (?!(?:och|eller|samt|resp|respektive|som|till|men)\b)([a-zåäö]{2,})')
 
 
+# shortcut: ordförrådet växer med varje inläsning, så en ny inläsning kan rätta fler avstavningar i andra år;
+# läs in alla år två gånger om diffen ska vara stabil.
 @functools.cache
 def ordforrad():
     """Alla ord i arkivets motioner, för att skilja avstavning ("innevå- nare") från tankstreck ("utbildning- digital")."""
@@ -333,8 +335,8 @@ def ordforrad():
 
 
 def _avstavning(m):
-    ord_ = ordforrad()
-    if ord_[m[1] + m[2]] or not (ord_[m[1]] > 1 and ord_[m[2]] > 1):
+    ord_, a, b = ordforrad(), m[1].lower(), m[2]
+    if ord_[a + b] or not (ord_[a] > 1 and ord_[b] > 1):
         return m[1] + m[2]
     return m[0]  # båda delarna är egna ord men sammansättningen förekommer inte: troligen ett tankstreck
 
@@ -385,10 +387,10 @@ def skriv_ar(ar, motioner, varningar, beslutslista, tvinga):
         if b in sett:
             varningar.append(f'{mo["fil"].name}: beteckningen {b} finns redan (dubblett?) – hoppar över'); continue
         sett.add(b)
-        # rattelser.yml kan rätta textavsnitt under nyckeln falt (t.ex. forslag som stod i en ruta inläsningen missade).
-        f = mo['falt'] = {k: rensa_text(v) for k, v in f.items()} | RATTELSER.get(f'{ar}-{b}', {}).get('falt', {})
-        mo['rubrik'] = rensa_text(mo['rubrik'])
         rattelse = RATTELSER.get(f'{ar}-{b}', {})
+        # rattelser.yml kan rätta textavsnitt under nyckeln falt (t.ex. forslag som stod i en ruta inläsningen missade).
+        f = mo['falt'] = {k: rensa_text(v) for k, v in f.items()} | rattelse.get('falt', {})
+        mo['rubrik'] = rensa_text(mo['rubrik'])
         # Rubrikrutan kan ha fått med förslaget (2007, 2009): rubriken är första stycket, resten blir ingress.
         mo['rubrik'], _, ingress = (s.strip() for s in mo['rubrik'].partition('\n\n'))
         mo['rubrik'] = rattelse.get('rubrik', mo['rubrik'])

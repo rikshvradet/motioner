@@ -38,7 +38,7 @@ Med en spaningsgrupp ges kompanichefen ett instrument att exempelvis ha ögon p�
 
 Motionären tar upp en väsentlig fråga för att kunna verka på ett effektivt sätt. Rikshemvärnsrådet anser att det är tråkigt att en bataljonsresurs inte kan användas på kompanier som behöver denna förstärkning. En bataljonsresurs ska användas där den bäst behövs.
 
-KFS (Krigs Förbands Specifikation) 14 ställer krav på att ytövervakning ska kunna lösas. Så- väl fast som rörlig underrättelse och genomsök ska kunna utföras med hund av alla insats- och bevakningsplutoner.
+KFS (Krigs Förbands Specifikation) 14 ställer krav på att ytövervakning ska kunna lösas. Såväl fast som rörlig underrättelse och genomsök ska kunna utföras med hund av alla insats- och bevakningsplutoner.
 
 En av underrättelseplutonerna är förstärkt med fyra tilldelade hundekipage. Hundekipagen ska vara utbildade och övade för att kunna samverka med plutonerna vid genomförandet av sina huvuduppgifter. Utbildning och övning bör fokusera på huvuduppgifter som skydda, bevaka och ytövervaka. Detta kompletteras med flyggrupperna
 

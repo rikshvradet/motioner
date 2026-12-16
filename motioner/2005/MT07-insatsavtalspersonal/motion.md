@@ -18,7 +18,7 @@ original: original.pdf
 
 ## Förslag
 
-Idag borde Plusavtalspersonal kunna likställas med Insatsavtalspersonal. Jag vill därför att även Plus- avtalspersonal skall tilldelas likvärdig utrustning, samtidigt som Insatsavtalspersonal.
+Idag borde Plusavtalspersonal kunna likställas med Insatsavtalspersonal. Jag vill därför att även Plusavtalspersonal skall tilldelas likvärdig utrustning, samtidigt som Insatsavtalspersonal.
 
 ## Motiv
 

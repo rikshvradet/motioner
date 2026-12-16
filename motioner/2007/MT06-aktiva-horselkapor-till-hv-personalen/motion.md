@@ -17,7 +17,7 @@ original: original.pdf
 
 Samtliga som deltar i övning och utbildning där hörselskydd krävs skall av försvarsmakten tilldelas aktiva sådana. Modellförslag: Com Tac, M7343-222011 Norrtälje den 18 februari 2007
 
-Motionen tillstyrkt vid kompanistämma enligt protokoll 2007-02-24 § 16 Motionen tillstyrkt vid HvBatRåd  enligt protokoll 2007-03-22 § 13 A och översänd till Sö- dertörnsgruppens hemvärnsråd
+Motionen tillstyrkt vid kompanistämma enligt protokoll 2007-02-24 § 16 Motionen tillstyrkt vid HvBatRåd  enligt protokoll 2007-03-22 § 13 A och översänd till Södertörnsgruppens hemvärnsråd
 
 ## Motiv
 

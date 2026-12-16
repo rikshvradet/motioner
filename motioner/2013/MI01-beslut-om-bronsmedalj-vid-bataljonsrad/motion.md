@@ -24,7 +24,7 @@ original: original.pdf
 
 ## Motiv
 
-Hemvärnsråd hanterar ofta flera bataljoners medaljförslag och där processen kan bli omfattande. I syfte att förenkla denna process samt medge utdelning i mera närtid till premie- rad verksamhet föreslås att beslut om utdelning av bronsmedalj skall tas av bataljonsråd. Sy- stemet ökar förutsättningen att tidigt utnyttja bronsmedaljen som erkänsla för extra ordinära insatser under utbildning, övning eller insatser för stöd till samhället.
+Hemvärnsråd hanterar ofta flera bataljoners medaljförslag och där processen kan bli omfattande. I syfte att förenkla denna process samt medge utdelning i mera närtid till premie- rad verksamhet föreslås att beslut om utdelning av bronsmedalj skall tas av bataljonsråd. Systemet ökar förutsättningen att tidigt utnyttja bronsmedaljen som erkänsla för extra ordinära insatser under utbildning, övning eller insatser för stöd till samhället.
 
 ## Hemvärnsrådets yttrande
 

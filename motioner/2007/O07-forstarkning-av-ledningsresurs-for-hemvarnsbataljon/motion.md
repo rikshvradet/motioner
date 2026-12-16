@@ -37,7 +37,7 @@ original: original.pdf
 
 ## Förslag
 
-Att en till två befattningshavare ur Hemvärnsbataljon anställs på befälsförstärkningsavtal eller motsvarande, exempelvis 5 – 20% för planering/genomförande/uppföljning av Hemvärnsbataljo- nens verksamhet. Med förtydligande till arbetsgivaren (förklaring, intyg) som behövs.
+Att en till två befattningshavare ur Hemvärnsbataljon anställs på befälsförstärkningsavtal eller motsvarande, exempelvis 5 – 20% för planering/genomförande/uppföljning av Hemvärnsbataljonens verksamhet. Med förtydligande till arbetsgivaren (förklaring, intyg) som behövs.
 
 ## Motiv
 

@@ -28,7 +28,7 @@ Vi upplever idag att det finns en negativ bild av benämningen signalist, vilket
 
 För att förtydliga uppgiften för sambandspersonalen och sin roll i systemet samt tydliggöra för chefer på hemvärnsförbanden att sambandspersonal bidrar med ledningsstöd.
 
-Öka rekryteringsfaktorn till sambandsbefattningar vid kompani- och bataljonsstab. Plutons- signalist påverkas inte nämnvärt av detta då det har en annan status. Ledningssystemoperatör är dessutom en mer rättvis benämning, eftersom ledningsförmågan idag omfattar telefoni-, rakel-, radio-, krypto- och IT-system. Alla är olika ledningssystem eller samverkansmedel. Antalet materielsystem har ökat drastiskt och krävs en simultanförmåga för att lösa uppgiften. Dessutom blir det rätt nomenklatur från ledningssystemsektionen S6, ledningssystembefäl, ledningssystemoperatör.
+Öka rekryteringsfaktorn till sambandsbefattningar vid kompani- och bataljonsstab. Plutonssignalist påverkas inte nämnvärt av detta då det har en annan status. Ledningssystemoperatör är dessutom en mer rättvis benämning, eftersom ledningsförmågan idag omfattar telefoni-, rakel-, radio-, krypto- och IT-system. Alla är olika ledningssystem eller samverkansmedel. Antalet materielsystem har ökat drastiskt och krävs en simultanförmåga för att lösa uppgiften. Dessutom blir det rätt nomenklatur från ledningssystemsektionen S6, ledningssystembefäl, ledningssystemoperatör.
 
 Vi har testat att rekrytera signalister och ledningssystemoperatörer med ökat resultat när man använt den senare nomenklaturen. Vi vill därför att det officiellt ändras till det senare
 

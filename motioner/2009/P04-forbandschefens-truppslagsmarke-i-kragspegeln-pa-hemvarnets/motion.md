@@ -59,7 +59,7 @@ Ett starkt motiv till att översynen genomförs borde vara att Hemvärnet är en
 
 ## Rikshemvärnsrådets yttrande
 
-Hemvärnet med de Nationella Skyddsstyrkorna står inför stora utmaningar i framtiden. Riks- dagens bifall till regeringens proposition om en ny inriktning av Försvarsmakten, ställer stora krav och förväntningar även på omformningen av Hemvärnet. Sällan, eller aldrig, har Hem- värnet fått så stor betydelse i någon tidigare proposition, som den i juni antagna propositionen. Vi vet genom kontinuerliga mätningar att varumärket Hemvärnet är ett av landets starkaste varumärken. Detta har med säkerhet också haft stor betydelse vid regeringens ställningstagande till de nya uppgifterna för Hemvärnet.
+Hemvärnet med de Nationella Skyddsstyrkorna står inför stora utmaningar i framtiden. Riksdagens bifall till regeringens proposition om en ny inriktning av Försvarsmakten, ställer stora krav och förväntningar även på omformningen av Hemvärnet. Sällan, eller aldrig, har Hemvärnet fått så stor betydelse i någon tidigare proposition, som den i juni antagna propositionen. Vi vet genom kontinuerliga mätningar att varumärket Hemvärnet är ett av landets starkaste varumärken. Detta har med säkerhet också haft stor betydelse vid regeringens ställningstagande till de nya uppgifterna för Hemvärnet.
 
 En viktig princip i marknadsföring är att slå vakt om symboler som är förknippande med varumärket. Förutom kostnadsaspekten är detta skälet till att företagen slår vakt om de symboler som förknippas med varumärket och ändrar ogärna i inkörda logotyper.
 

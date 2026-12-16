@@ -17,7 +17,7 @@ original: original.pdf
 
 Bakgrund
 
-Nyligen redovisades vid HvSS att nyrekryterad Frivilligpersonal skall genomgå samma Intro- duktionsutbildning som Hemvärnsmän genomgår. Detta faktum är glädjande. Dock innebär det att Frivilligpersonalen först  skall genomgå TFU. Erfarenheten visar att det ofta uppstår en lång väntan för den nyrekryterade innan TFU och introduktion vid förbandet är genomförda. Den långa väntan innebär i flera fall att intresset falnar och den nyrekryterade avbryter det hela.
+Nyligen redovisades vid HvSS att nyrekryterad Frivilligpersonal skall genomgå samma Introduktionsutbildning som Hemvärnsmän genomgår. Detta faktum är glädjande. Dock innebär det att Frivilligpersonalen först  skall genomgå TFU. Erfarenheten visar att det ofta uppstår en lång väntan för den nyrekryterade innan TFU och introduktion vid förbandet är genomförda. Den långa väntan innebär i flera fall att intresset falnar och den nyrekryterade avbryter det hela.
 
 Förslag Motionen föreslår att ordningen kastas om så att den nyrekryterade, efter att ha fått träffa sin blivande chef och blivit introducerad, går Introduktionsutbildningen. Därefter han denne person deltaga i sitt nya förband i avvaktan på närmaste TFU. Personkontroll mm skall självfallet genomföras enligt nu gällande regler och rutiner.
 

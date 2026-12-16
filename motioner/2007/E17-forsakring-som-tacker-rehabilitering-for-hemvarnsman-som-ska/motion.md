@@ -15,7 +15,7 @@ original: original.pdf
 
 ## Förslag
 
-Att Rikshemvärnscentrum tecknar försäkring som täcker arbetsgivarens kostnader i samband med rehabilitering av Hemvärnssoldat efter olycka under Hemvärnstjänstgöring. Enligt den princip som finns idag avseende fordonsförsäkring där Hemvärnet har tecknat en tilläggsförsäkring för Hem- värnssoldaten.
+Att Rikshemvärnscentrum tecknar försäkring som täcker arbetsgivarens kostnader i samband med rehabilitering av Hemvärnssoldat efter olycka under Hemvärnstjänstgöring. Enligt den princip som finns idag avseende fordonsförsäkring där Hemvärnet har tecknat en tilläggsförsäkring för Hemvärnssoldaten.
 
 ## Motiv
 

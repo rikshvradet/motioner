@@ -30,8 +30,8 @@ Johannes Jeppsson 117 Hvbat stab.
 
 ## Hemvärnsrådets yttrande
 
-AU föreslår: Avslag. Motivering till avslag: Godtycklig bedömning av den enskilde. Södra Skånska Regementets Hemvärnsråd beslutade att motionen går upp till Rikshemvärns- rådet.
+AU föreslår: Avslag. Motivering till avslag: Godtycklig bedömning av den enskilde. Södra Skånska Regementets Hemvärnsråd beslutade att motionen går upp till Rikshemvärnsrådet.
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet instämmer helt i uppfattningen att antagningsprocessen skall genomföras så fort som möjligt, så att den sökande ej går förlorad under resans gång. Den sökande bör därför orienteras om antagningsförfarandet i ett tidigt skede och därtill hörande introduktionsutbildning, handläggningstider mm. Rikshemvärnsrådet delar AU:s i Södra Skånska Rege- mentes uppfattning, att bedömningen av den sökandes status på intet sätt får bli godtycklig. Risken för detta har bedömts vara stor och därför har en ensad introduktionsutbildning utarbetats att i framtiden gälla all Hemvärnspersonal. Undantagen från denna utbildning är den personal som genomgått GSU Hemvärn -3 mån, vars innehåll helt riktar sig mot tjänst i Hemvärnet.
+Rikshemvärnsrådet instämmer helt i uppfattningen att antagningsprocessen skall genomföras så fort som möjligt, så att den sökande ej går förlorad under resans gång. Den sökande bör därför orienteras om antagningsförfarandet i ett tidigt skede och därtill hörande introduktionsutbildning, handläggningstider mm. Rikshemvärnsrådet delar AU:s i Södra Skånska Regementes uppfattning, att bedömningen av den sökandes status på intet sätt får bli godtycklig. Risken för detta har bedömts vara stor och därför har en ensad introduktionsutbildning utarbetats att i framtiden gälla all Hemvärnspersonal. Undantagen från denna utbildning är den personal som genomgått GSU Hemvärn -3 mån, vars innehåll helt riktar sig mot tjänst i Hemvärnet.

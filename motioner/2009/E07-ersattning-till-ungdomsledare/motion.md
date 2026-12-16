@@ -53,7 +53,7 @@ Ingenting har hänt under flera år och man kan inte hänvisa till utredningar, 
 
 ## Rikshemvärnsrådets yttrande
 
-Inom ramen för reformering av ersättningssystemet var denna kategori tidigt prioriterad i linje med relaterade motioner till tidigare ting och prioriteringar av rikshemvärnsrådet. I anslutning till detta arbete framgick att en sådan åtgärd kräver översyn av ungdomsledares ersättning inom hela FM inklusive frivilliga försvarsorganisationer. Befattnings- penning eller annan ersättning till ungdomsledare diskuterades som angelägen reform redan i samband med utredningen ”Hemvärnet efter 2004”. Ungdomsledare kan emel- FÖRSLAG
+Inom ramen för reformering av ersättningssystemet var denna kategori tidigt prioriterad i linje med relaterade motioner till tidigare ting och prioriteringar av rikshemvärnsrådet. I anslutning till detta arbete framgick att en sådan åtgärd kräver översyn av ungdomsledares ersättning inom hela FM inklusive frivilliga försvarsorganisationer. Befattningspenning eller annan ersättning till ungdomsledare diskuterades som angelägen reform redan i samband med utredningen ”Hemvärnet efter 2004”. Ungdomsledare kan emel- FÖRSLAG
 
 Motion 2009: E 7
 

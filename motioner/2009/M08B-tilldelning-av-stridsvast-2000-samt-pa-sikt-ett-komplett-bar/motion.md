@@ -42,7 +42,7 @@ Hemvärnsrådet beslutade att bifalla motionen i sin helhet samt att överlämna
 
 ## Rikshemvärnsrådets yttrande
 
-Tillförseln av bärsystem 2000 är beordrad till all hemvärnspersonal, men har fördröjts på grund av besparingar och oväntat högt slitage på befintlig utrustning. Rikshemvärns- avdelningen följer ständigt upp tillförseln av personlig materiel och ser lika allvarligt på bristerna som Rikshemvärnsrådet och förslagsställaren.
+Tillförseln av bärsystem 2000 är beordrad till all hemvärnspersonal, men har fördröjts på grund av besparingar och oväntat högt slitage på befintlig utrustning. Rikshemvärnsavdelningen följer ständigt upp tillförseln av personlig materiel och ser lika allvarligt på bristerna som Rikshemvärnsrådet och förslagsställaren.
 
 Tillförseln av personlig utrustning har påbörjats och fortsätter. I vissa delar av landet har den enskilde soldaten fått all utrustning. Det måste uppmärksammas att där det påbörjats utdelning av bärsystem 2000 så har inte alla soldater tagit ut sin utrustning och har då givetvis inte den nya utrustningen. Utbildningsgrupperna har inte heller rapporterat in när Hv- insatsförbanden fått sin utrustning och därmed har utdelning till övriga hemvärnet inte påbörjats.
 

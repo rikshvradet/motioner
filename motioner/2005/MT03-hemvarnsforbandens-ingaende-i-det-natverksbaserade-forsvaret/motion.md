@@ -22,7 +22,7 @@ original: original.pdf
 
 ## Förslag
 
-Att en central utredning ser över den beslutade tilldelningen av datorer, programvaror, kringutrustningar, utbildningsanordningar och utbildningsmetodik och ger förslag. Inriktningen bör vara att öka tilldelningen av datorer, radiosystem och övrig kringutrustning i syfte att effektivisera Hemvärnsför- bandens ledningsförmåga och på ett verkligt sätt ingå i det nätverksbaserade försvaret.
+Att en central utredning ser över den beslutade tilldelningen av datorer, programvaror, kringutrustningar, utbildningsanordningar och utbildningsmetodik och ger förslag. Inriktningen bör vara att öka tilldelningen av datorer, radiosystem och övrig kringutrustning i syfte att effektivisera Hemvärnsförbandens ledningsförmåga och på ett verkligt sätt ingå i det nätverksbaserade försvaret.
 
 ## Motiv
 

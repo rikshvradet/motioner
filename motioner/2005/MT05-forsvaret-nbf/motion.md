@@ -30,8 +30,8 @@ Hemvärnet bör dels förses med bättre radiokommunikationsmöjligheter i allm�
 
 ## Hemvärnsrådets yttrande
 
-Motionen kommer från Skånska Dragongruppens hemvärnsting. Då Skånska Dragongruppen går upp i Södra Skånska gruppen har motionen på uppdrag av Södra Skånska Gruppens Hem- värnsting behandlats på Södra Skånska gruppens Hemvärnsråd  2005-06-12, varvid beslut fattades att tillstyrka motionen och att skicka in den till Rikshemvärnstinget.
+Motionen kommer från Skånska Dragongruppens hemvärnsting. Då Skånska Dragongruppen går upp i Södra Skånska gruppen har motionen på uppdrag av Södra Skånska Gruppens Hemvärnsting behandlats på Södra Skånska gruppens Hemvärnsråd  2005-06-12, varvid beslut fattades att tillstyrka motionen och att skicka in den till Rikshemvärnstinget.
 
 ## Rikshemvärnsrådets yttrande
 
-Hemvärnsinsatskompaniledningar är sedan organisationsår 06 behovssatta med det Tetraba- serade Rakelsystemet i syfte att kunna kommunicera med ”blåljusmyndigheter”. Behov/önskemål att förse övriga förband (hemvärnsbataljoner- kompanier) kan inte prioriteras medhänsyn till nuvarande tillgängliga medel för materiell förnyelse.
+Hemvärnsinsatskompaniledningar är sedan organisationsår 06 behovssatta med det Tetrabaserade Rakelsystemet i syfte att kunna kommunicera med ”blåljusmyndigheter”. Behov/önskemål att förse övriga förband (hemvärnsbataljoner- kompanier) kan inte prioriteras medhänsyn till nuvarande tillgängliga medel för materiell förnyelse.

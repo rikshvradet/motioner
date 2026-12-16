@@ -30,7 +30,7 @@ De två ovan angivna befattningarna i batstaben är de två som bataljonschefen 
 
 ## Hemvärnsrådets yttrande
 
-Motionen kommer från Skånska Dragongruppens hemvärnsting. Då Skånska Dragongruppen går upp i Södra Skånska gruppen har motionen på uppdrag av Södra Skånska Gruppens Hem- värnsting behandlats på Södra Skånska gruppens Hemvärnsråd  2005-06-12, varvid beslut fattades att tillstyrka motionen och att skicka in den till Rikshemvärnstinget.
+Motionen kommer från Skånska Dragongruppens hemvärnsting. Då Skånska Dragongruppen går upp i Södra Skånska gruppen har motionen på uppdrag av Södra Skånska Gruppens Hemvärnsting behandlats på Södra Skånska gruppens Hemvärnsråd  2005-06-12, varvid beslut fattades att tillstyrka motionen och att skicka in den till Rikshemvärnstinget.
 
 ## Rikshemvärnsrådets yttrande
 

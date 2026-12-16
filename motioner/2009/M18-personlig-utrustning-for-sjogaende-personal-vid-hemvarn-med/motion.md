@@ -40,7 +40,7 @@ Hemvärnsrådet uttalar också angelägenheten av att Sjöstridsdräkten tillfö
 
 ## Rikshemvärnsrådets yttrande
 
-Rikshemvärnsrådet förstår viljan att utveckla utrustningen för det båtburna hemvärnet. Mate- rielfrågor för marint hemvärn hanteras av den framtidsutredning som tillsatts angående ”Hemvärn med marina uppgifter” och som administreras av AG-Marin. Rikshemvärnsrådet är dock av den uppfattningen att det även framgent är fältuniform M/90 som är den uniform som skall bäras av hemvärnets personal då hemvärnet med marina uppgifter har uppgifter liknande Amfibieförbanden. Amfibieförband i svenska försvarsmakten bär M/90.
+Rikshemvärnsrådet förstår viljan att utveckla utrustningen för det båtburna hemvärnet. Materielfrågor för marint hemvärn hanteras av den framtidsutredning som tillsatts angående ”Hemvärn med marina uppgifter” och som administreras av AG-Marin. Rikshemvärnsrådet är dock av den uppfattningen att det även framgent är fältuniform M/90 som är den uniform som skall bäras av hemvärnets personal då hemvärnet med marina uppgifter har uppgifter liknande Amfibieförbanden. Amfibieförband i svenska försvarsmakten bär M/90.
 
 ## Uppföljning
 

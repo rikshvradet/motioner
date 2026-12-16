@@ -10,7 +10,7 @@ motionar: Peter Backéus, Jönköping Hemvärnskompani, Stabsbefäl
 beslut: Besvarad
 beslutskedja:
   rikshemvarnsradet: Att motionen därmed skall anses vara besvarad.
-  tinget: enligt rådet och utskottet, besvarad. Utskottets kommentar, vi konstaterar att materieluppfyllnaden varierar stort över landet. Bris- ter i inrapportering från utbildningsgrupper samt en undermålig logistisk kedja gör att utskottet riktar hård kritik mot de chefer som ej lyckats fullgöra sina uppgifter att om utrusta sin personal med den utlovade materielen. Utskottet hemställer till rikshemvärnstinget att uppmana berörda chefer att snarast tillse att problemet blir löst.
+  tinget: enligt rådet och utskottet, besvarad. Utskottets kommentar, vi konstaterar att materieluppfyllnaden varierar stort över landet. Brister i inrapportering från utbildningsgrupper samt en undermålig logistisk kedja gör att utskottet riktar hård kritik mot de chefer som ej lyckats fullgöra sina uppgifter att om utrusta sin personal med den utlovade materielen. Utskottet hemställer till rikshemvärnstinget att uppmana berörda chefer att snarast tillse att problemet blir löst.
   tingsprotokollet: 'Utskottets yttrande: enl 8.1 Beslut Enl 8,1'
 uppfoljning:
   redovisad: Rikshemvärnstinget 2011, bilaga 4
@@ -28,7 +28,7 @@ Jag yrkar att Hemvärnstinget 2009 ger i uppdrag åt RiksHv-avdelningen inom Hö
 
 ## Motiv
 
-Under föregående år, 2008, uppdagades skillnader mellan olika utbildningsgrupper vad avser tilldelning av materiel som jag har svårt att förstå. Det gäller då personlig utrustning i 90-systemet och Bär- system 2000, samt sådan utrustning som är ren skyddsutrustning.
+Under föregående år, 2008, uppdagades skillnader mellan olika utbildningsgrupper vad avser tilldelning av materiel som jag har svårt att förstå. Det gäller då personlig utrustning i 90-systemet och Bärsystem 2000, samt sådan utrustning som är ren skyddsutrustning.
 
 När skyddsutrustning (aktiva hörselskydd) delas ut som en ”belöning” för fullgjort kontrakt är man fel ute. Jag tror alla som deltager vid ett skjutmoment utsätts för amma risk oavsett om man fullgjort kontrakt eller ej. På annat håll får ut aktiva hörselskydd för att skydda den enskildes hörsel oavsett om han/hon har fullgjort kontrakt eller ej.
 
@@ -48,7 +48,7 @@ Rådet anser att alla Hemvärnssoldater som tilldelas utrustning efter genomför
 
 ## Rikshemvärnsrådets yttrande
 
-Tillförseln av bärsystem 2000 är beordrad till all hemvärnspersonal, men har fördröjts på grund av besparingar och oväntat högt slitage på befintlig utrustning. Rikshemvärnsavdel- ningen följer ständigt upp tillförseln av personlig materiel och ser lika allvarligt på bristerna som Rikshemvärnsrådet och förslagsställaren.
+Tillförseln av bärsystem 2000 är beordrad till all hemvärnspersonal, men har fördröjts på grund av besparingar och oväntat högt slitage på befintlig utrustning. Rikshemvärnsavdelningen följer ständigt upp tillförseln av personlig materiel och ser lika allvarligt på bristerna som Rikshemvärnsrådet och förslagsställaren.
 
 Tillförseln av personlig utrustning har påbörjats och fortsätter. I vissa delar av landet har den enskilde soldaten fått all utrustning. Det måste uppmärksammas att där det påbörjats utdelning av bärsystem 2000 så har inte alla soldater tagit ut sin utrustning och har då givetvis inte den nya utrustningen. Utbildningsgrupperna har inte heller rapporterat in när Hv- insatsförbanden fått sin utrustning och därmed har utdelning till övriga hemvärnet inte påbörjats.
 

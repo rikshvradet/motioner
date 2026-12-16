@@ -32,4 +32,4 @@ Bifalles. Amfibieregementets (Södertörnsgruppen) hemvärnsråd tycker detta ä
 
 ## Rikshemvärnsrådets yttrande
 
-Fordonstilldelning till Hemvärnets förband sker efter Krigförbandsspecifikation (KFS). Rik- shemvärnsrådet är av den uppfattningen att motionärens förslag redan är tillgodosett i KFS 2014.
+Fordonstilldelning till Hemvärnets förband sker efter Krigförbandsspecifikation (KFS). Rikshemvärnsrådet är av den uppfattningen att motionärens förslag redan är tillgodosett i KFS 2014.

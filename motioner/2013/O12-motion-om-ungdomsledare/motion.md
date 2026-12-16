@@ -30,7 +30,7 @@ Kompanirådet hemställer att bataljonsrådet via Amfibieregementes Hemvärnsrå
 
 Ungdomsverksamheten inom Hemvärnet är en friluftsbetonad allmänt utvecklande ungdomsverksamhet och har en allmänt försvars- och samhällsinformerande funktion. Hemvärnets ungdomsverksamhet är inte minst rekryterande till Försvarsmakten i allmänhet och Hemvärnet i synnerhet. Många av de som i dag driver hemvärnsförbandens utveckling framåt har sina rötter i ungdomsverksamheten.
 
-Försvarsmaktens personalförsörjningssystem har ändrats. Information om Försvarsmakten och Hemvärnet inför mönstringen finns inte längre. Möjligheterna att under den första värnpliktstjänstgöringen informera om Hemvärnet finns inte heller. Den självskydds-utbildning som tidigare nått varannan skolungdom med information om Totalförsvaret inklusive För- svarsmakten finns inte heller.
+Försvarsmaktens personalförsörjningssystem har ändrats. Information om Försvarsmakten och Hemvärnet inför mönstringen finns inte längre. Möjligheterna att under den första värnpliktstjänstgöringen informera om Hemvärnet finns inte heller. Den självskydds-utbildning som tidigare nått varannan skolungdom med information om Totalförsvaret inklusive Försvarsmakten finns inte heller.
 
 Möjligheterna till information om Hemvärnet genom de tidigare kanalerna har drastiskt minskat vilket i sin tur påverkar möjligheterna att rekrytera personal till Hemvärnet.
 
@@ -50,6 +50,6 @@ Ungdomsverksamheten är angelägen och viktig för Hemvärnet och rikshemvärnsr
 
 Hemvärnets förband är dock rena krigsförband. Detta betyder att det inte finns utrymme eller möjlighet för fredsbefattningar som ungdomsledare i förbandet.
 
-Frågan har diskuterats vid tidigare ting och har under lång tid varit under utredning av För- svarsmakten. Rikshemvärnsrådet anser att det är anmärkningsvärt att något slutligt ställningstagande ännu inte framkommit under så lång utredningstid.
+Frågan har diskuterats vid tidigare ting och har under lång tid varit under utredning av Försvarsmakten. Rikshemvärnsrådet anser att det är anmärkningsvärt att något slutligt ställningstagande ännu inte framkommit under så lång utredningstid.
 
 Rådet anser att motionen skall avslås, då befattning inte kan tillskapats i systemet som ovan beskrivits. Rådet kommer dock att bevaka frågan om pågående utredning och om inte denna kan påskyndas.

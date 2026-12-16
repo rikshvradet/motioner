@@ -37,6 +37,6 @@ Förslaget utarbetat av Sörmlands hemvärnsråd.
 
 Rikshemvärnsrådet delar motionärens uppfattning om att det är önskvärt att fler hemvärnssoldater kvarstannar en längre tid. Avtalsuppfyllnaden bör närma sig de målsättningar på 85 % som finns.
 
-Det genomförs en uppföljning av avgångarna i Hemvärnet av HRC och svarsfrekvensen är ca 20%.  Analys av detta underlag pågår och resultatet kommer att redovisa första halvåret 2014. Det är vidare reglerat i HvH hur avgångsuppföljning skall genomföras inom Hemvärnsför- banden. Erfarenheter från årens inspektioner förbandsbesök mm ger dock inga indikationer på att avgångarna skulle vara kopplade till ersättningsfrågor.
+Det genomförs en uppföljning av avgångarna i Hemvärnet av HRC och svarsfrekvensen är ca 20%.  Analys av detta underlag pågår och resultatet kommer att redovisa första halvåret 2014. Det är vidare reglerat i HvH hur avgångsuppföljning skall genomföras inom Hemvärnsförbanden. Erfarenheter från årens inspektioner förbandsbesök mm ger dock inga indikationer på att avgångarna skulle vara kopplade till ersättningsfrågor.
 
 Rikshemvärnsrådet är tveksam till premiens värde utan vill istället framhålla att den enskildes engagemang, bra verksamhet, god kamratskap och bra anda som framgångsfaktorer när det gäller att behålla personalen.

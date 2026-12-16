@@ -26,7 +26,7 @@ All tjänstgöring inom hemvärnet under s.k avtalstid och med minsta tjänstgö
 
 ## Motiv
 
-Ersättning vid tjänstgöring under avtalstid utgörs av dagpenning som har en beräkningsgrund enligt SGI 90 % respektive dagersättning vars beräkningsgrund är den ersättning som vpl-personal erhåller f.n 72 kr/dygn. Dessa ersättningar får enligt tolkning av regelverket inte blandas. Då de inte kan blandas (vilket innebär att de inte kan följa på varandra) medför detta att många hemvärnssoldater vid längre övningar t.ex. KFÖ, inte erhåller ersättning för alla tjänstgöringsdagar. Resul- tatet är att del av tjänstgöringen (ofta lördag-söndag) sker helt utan ersättning. Förhållandet är märkligt då andra personalkategorier inom Försvarsmakten (t.ex. anställd personal och vpl personal) har ersättning för all tjänstgöringstid. Särbehandling av hemvärnets personal är otidsenlig och svårmotiverad.
+Ersättning vid tjänstgöring under avtalstid utgörs av dagpenning som har en beräkningsgrund enligt SGI 90 % respektive dagersättning vars beräkningsgrund är den ersättning som vpl-personal erhåller f.n 72 kr/dygn. Dessa ersättningar får enligt tolkning av regelverket inte blandas. Då de inte kan blandas (vilket innebär att de inte kan följa på varandra) medför detta att många hemvärnssoldater vid längre övningar t.ex. KFÖ, inte erhåller ersättning för alla tjänstgöringsdagar. Resultatet är att del av tjänstgöringen (ofta lördag-söndag) sker helt utan ersättning. Förhållandet är märkligt då andra personalkategorier inom Försvarsmakten (t.ex. anställd personal och vpl personal) har ersättning för all tjänstgöringstid. Särbehandling av hemvärnets personal är otidsenlig och svårmotiverad.
 
 ## Hemvärnsrådets yttrande
 

@@ -6,11 +6,12 @@ Läge 2026-12-16: 1 161 motioner från tingen 2005–2025, publicerade på [riks
 (softlaunch). 2011 är bara en förteckning (76 motioner utan motionstext), liksom 2019 EK01A–EK07, MED01–02 och PERS14B (ur Excel).
 
 ## Underlag att samla in
-- [ ] Hämta **2003** (och ev. äldre) från den andra datorn
-- [ ] Leta upp de riktiga **2011**-motionerna (finns nu bara som förteckning ur protokollet) – mappen `underlag/motioner/2011/` innehåller 2009 års motioner
+Det här ber vi Rikshemvärnsrådet om. Viktigast är 2021 (ger fel bild av året) och 2011 (alla motionstexter saknas).
+- [ ] **2003 och äldre ting** – motioner och tingsprotokoll (arkivet börjar 2005)
+- [ ] Be om de riktiga **2011**-motionerna (finns nu bara som förteckning ur protokollet) – mappen `underlag/motioner/2011/` innehåller 2009 års motioner
       (rubrikerna säger "Motion 2009", 1438 av 1443 textrader identiska) och läses inte in
 - [ ] **Tingsprotokoll** som saknas (lägg i `underlag/protokoll/<år>/`, se [NYTT_TINGSAR.md](NYTT_TINGSAR.md)):
-  - [x] **2025** – tingets beslut ur Excel-sammanställningen `utfall motioner.xlsx` (Slack). Tingsprotokollet saknas fortfarande.
+  - [ ] **2025** – besluten finns ur Excel-sammanställningen, men tingsprotokollet saknas
   - [ ] **2023** (har redan beslutslistan, men protokollet behövs för uppföljningen)
   - [ ] **2005 bilaga 3–4** – sammanställningen av motioner med tingsbeslut
   - [ ] **Uppföljningsbilagorna** – redovisningen av förra tingets motioner (finns inlagd för 2009 och 2019, se `uppfoljning/`):
@@ -37,6 +38,7 @@ Läge 2026-12-16: 1 161 motioner från tingen 2005–2025, publicerade på [riks
       Kräver 2007 års RiksHvR-yttranden eller utskottens handlingar, där motionerna står med protokollets nummer.
 - [x] 2011-E09B – förteckningen (bilaga 5) säger avslag, tingsprotokollet besvarad
 - [ ] 2009 – protokollet skriver "B" för både bifall och besvarad; där gäller motionens egen kryssruta.
+      Be rådet om en beslutslista för 2009 som skiljer bifall från besvarad.
 - Rättelser görs i `rattelser.yml`.
 
 ## Granskning av webbplatsen 2026-12-16

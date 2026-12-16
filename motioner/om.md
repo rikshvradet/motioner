@@ -29,7 +29,10 @@ motionen själv. *Besvarad* betyder att tinget ansåg frågan besvarad av Rikshe
 
 Har du motioner, protokoll eller bilagor som saknas här, eller ser du ett fel? Hör av dig.
 
-Kontaktuppgifter kommer.
+- **Med GitHub-konto:** öppna ett ärende under [Issues](https://github.com/rikshvradet/motioner/issues/new/choose).
+- **Utan konto:** kontaktuppgifter kommer.
+
+Mer om hur du kan bidra står i [CONTRIBUTING.md](https://github.com/rikshvradet/motioner/blob/main/CONTRIBUTING.md).
 
 ## Personuppgifter
 

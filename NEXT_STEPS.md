@@ -1,8 +1,9 @@
 # Nästa steg
 
-Saker vi inte får glömma. Bocka av när de är klara.
+Saker vi inte får glömma. Bocka av när de är klara. Hittar du ett fel i en enskild motion, se [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Läge 2026-12-01: 1 161 motioner inlästa från 2005–2025. 2011 är bara en förteckning (76 motioner utan motionstext), liksom 2019 EK01A–EK07, MED01–02 och PERS14B (ur Excel).
+Läge 2026-12-16: 1 161 motioner från tingen 2005–2025, publicerade på [rikshvradet.github.io/motioner](https://rikshvradet.github.io/motioner/)
+(softlaunch). 2011 är bara en förteckning (76 motioner utan motionstext), liksom 2019 EK01A–EK07, MED01–02 och PERS14B (ur Excel).
 
 ## Underlag att samla in
 - [ ] Hämta **2003** (och ev. äldre) från den andra datorn
@@ -37,6 +38,26 @@ Läge 2026-12-01: 1 161 motioner inlästa från 2005–2025. 2011 är bara en f�
 - [x] 2011-E09B – förteckningen (bilaga 5) säger avslag, tingsprotokollet besvarad
 - [ ] 2009 – protokollet skriver "B" för både bifall och besvarad; där gäller motionens egen kryssruta.
 - Rättelser görs i `rattelser.yml`.
+
+## Granskning av webbplatsen 2026-12-16
+Viktigast först: punkterna som påverkar sökningen.
+- [ ] **Årtal i motionernas rubrik** – sökträffar och taggsidan visar "MTR12 – …" utan år, och samma beteckning finns flera år
+- [ ] **Sökningen visar årssidor och taggsidan som träffar** (de innehåller alla rubriker) – undanta dem från sökindexet
+- [ ] **"Ej beslutad" → "Beslut saknas"** – för 2007 (42 motioner) fattade tinget beslut, men arkivet saknar dem
+- [ ] **Avstavningsrester ur PDF:erna** ("hemvär- net", "möj- ligt"): 669 förekomster i 203 motioner, mest 2005–2015.
+      Orden hittas inte av sökningen. Rätta automatiskt i inläsningen.
+- [ ] **Teckenfel** i 7 motioner 2023–2025: "Ɵ" för "ti", "ﬁ"-ligaturer och punktsymbolen U+F0B7. Rätta i inläsningen.
+- [ ] **Taggsidan "Kategorier och beslut"** blandar kategorier, beslut och gamla kategorinamn (Ersättning/Ersättningar,
+      Administration, Information och rekrytering). Städa taggarna, eller ersätt sidan med en tabell med år och filter.
+- [ ] **Länkförhandsvisning**: sätt `site_description` och `site_url` i `mkdocs.yml` (blir tom i Slack/mejl annars)
+- [ ] **Startsidan**: "1161" → "1 161", märk 2021 som ofullständigt i tabellen, källa för 2025 års beslut
+- [ ] **Sidfoten**: kontaktlänk och "Om arkivet" i stället för bara "Made with Material for MkDocs"
+- [ ] Logga och flikikon (rådets logga kräver rådets tillåtelse)
+- [ ] Rubriker att rätta för hand i `rattelser.yml`: 6 i versaler, 2 kortare än 6 tecken; 7 motioner saknar avsnittet *Förslag*
+      (2025-EK04, 2025-MTR09, 2007-E02, 2007-P01, 2009-M15A, 2009-E02, 2019-ORG08B)
+- [ ] 2013: e-postadress i motionärsfältet (resten av fältet hålls fritt från kontaktuppgifter)
+- [ ] "Om arkivet": nämn att äldre blanketter (före 2017) ofta saknar datum och förband
+- [ ] Skydda `main` och kräv pull request med granskning när fler får skrivrätt
 
 ## Lansering (motioner.medinflytande.se)
 - [ ] Kontaktuppgifter på sidan "Om arkivet" (`motioner/om.md`) – helst en funktionsadress hos rådet

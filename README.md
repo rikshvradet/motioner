@@ -193,6 +193,8 @@ eller tinget fyllt i något saknas `beslut` – Rikshemvärnsrådets *förslag* 
 
 Nya motioner läggs in av den som underhåller arkivet. Instruktionen, och var underlaget hittats tidigare, finns i [NYTT_TINGSAR.md](NYTT_TINGSAR.md).
 
+Hur man rapporterar fel, skickar in material eller själv ändrar i arkivet står i [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ---
 
 ## Licens

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Om arkivet och kontakt
+    url: https://rikshvradet.github.io/motioner/om.html
+    about: Vem som står bakom arkivet och hur du når oss utan GitHub-konto

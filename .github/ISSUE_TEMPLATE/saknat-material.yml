@@ -1,0 +1,24 @@
+name: Saknat material
+description: Motioner, tingsprotokoll, bilagor eller uppföljningar som saknas i arkivet
+labels: [underlag]
+body:
+  - type: input
+    id: vad
+    attributes:
+      label: Vad har du?
+      placeholder: "Tingsprotokollet 2023 med bilagor"
+    validations:
+      required: true
+  - type: textarea
+    id: kalla
+    attributes:
+      label: Var kommer det ifrån?
+      description: Var du hittade det, och vem som skrev eller skickade ut det
+  - type: textarea
+    id: fil
+    attributes:
+      label: Filen
+      description: Dra in PDF- eller Word-filen här, om den får vara publik. Annars, skriv hur vi kan få den.
+  - type: markdown
+    attributes:
+      value: "Allt som laddas upp här blir publikt. Ladda inte upp handlingar med personnummer eller hemadresser."

@@ -124,14 +124,18 @@ Motioner som skriptet tycker behöver ses över för hand har fältet `granska` 
 
 ### 6. Spara och publicera
 
+Arbeta i en egen gren (se [CONTRIBUTING.md](CONTRIBUTING.md)):
+
 ```sh
+git switch -c tinget-2027        # en gång, innan du börjar
 git add -A
 git commit -m "Läs in tinget 2027"
-git push
+git push -u origin tinget-2027
 ```
 
-Efter `git push` byggs webbplatsen om och publiceras automatiskt, efter några minuter. Om något gick fel
-syns det under fliken *Actions* på GitHub (röd markering), och då är den gamla versionen kvar.
+Öppna sedan en pull request mot `main` på GitHub och beskriv vad som lagts in och vad som saknas.
+Testerna och bygget körs automatiskt. När PR:en slagits ihop publiceras webbplatsen efter några minuter;
+gick något fel syns det under fliken *Actions* (röd markering), och då är den gamla versionen kvar.
 
 Uppdatera **Innehåll nu** överst i [README.md](README.md) och bocka av i [NEXT_STEPS.md](NEXT_STEPS.md).
 

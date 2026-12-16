@@ -11,7 +11,7 @@ use_directory_urls: false  # länkar till original.pdf bredvid motion.md fungera
 
 theme:
   name: material
-  custom_dir: overrides  # noindex-taggen (overrides/main.html)
+  custom_dir: overrides  # noindex-taggen, sidfoten och besöksstatistiken
   language: sv
   font: false  # inga anrop till Google Fonts; sidan fungerar offline
   features:
@@ -50,3 +50,6 @@ markdown_extensions:
 
 extra:
   noindex: true  # softlaunch: be sökmotorer låta bli. Ta bort vid lanseringen.
+  analytics:  # besöksstatistik utan kakor, se overrides/partials/integrations/analytics/goatcounter.html
+    provider: goatcounter
+    property: rikshvradet  # https://rikshvradet.goatcounter.com

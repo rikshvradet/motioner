@@ -42,6 +42,10 @@ Mer om hur du kan bidra står i [CONTRIBUTING.md](https://github.com/rikshvradet
 Motionärernas namn och förband visas som de står i motionerna. Telefonnummer visas inte i sammanfattningen
 överst på sidan, men kan finnas kvar i originalet. Vill du att något om dig tas bort, hör av dig.
 
+Sidan räknar besök med [GoatCounter](https://www.goatcounter.com/), utan kakor och utan att spara IP-adresser.
+Statistiken visar bara antal sidvisningar, vilka sidor som läses, varifrån besökarna kom (till exempel en länk i
+Slack eller en sökmotor), webbläsare, skärmstorlek och land. Den går inte att koppla till enskilda personer.
+
 ## Upphovsrätt
 
 Motionerna, yttrandena och protokollen är skrivna av motionärerna, råden och tinget. Arkivets egen programkod
